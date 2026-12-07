@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>生词本 · 印尼语学习笔记</title>
+<meta name="theme-color" content="#7c2d1b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>印尼语学习笔记</b><small>Catatan Belajar Bahasa Indonesia</small></a>
+  <nav class="nav" aria-label="主导航"><a href="index.html">文章</a><a href="notebook.html" aria-current="page">生词本</a></nav>
+</div></header>
+<main class="sec"><div class="wrap">
+  <div class="sechead"><h2>我的生词本</h2><p id="count"></p></div>
+  <p class="muted" style="margin:0 0 16px">生词本只保存在这台设备的浏览器里。换手机或清理浏览器数据前，记得先复制或下载。</p>
+  <div class="nbtools">
+    <input id="q" type="search" placeholder="搜索单词或中文" autocomplete="off" aria-label="搜索生词">
+    <button class="sm" id="cp" type="button">复制全部</button>
+    <button class="sm" id="dl" type="button">下载 TXT</button>
+    <button class="sm" id="clr" type="button">清空</button>
+  </div>
+  <p class="empty" id="empty" hidden>还没有生词。读文章时点一个词，再点「加入生词本」就会出现在这里。<a href="index.html">去读文章 →</a></p>
+  <div id="wrapT"><table class="nbt"><thead><tr><th>单词</th><th>意思</th><th>出处</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></main>
+<footer class="foot"><div class="wrap" id="foot"></div></footer>
+<div id="toast" role="status"></div>
+<script src="assets/config.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/notebook.js"></script>
+</body>
+</html>
