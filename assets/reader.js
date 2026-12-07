@@ -1,26 +1,26 @@
 (function () {
-  var Y = window.Y, $ = Y.$, esc = Y.esc;
+  var Y = window.Y, $ = Y.$, esc = Y.esc, I = window.I18N, t = I.t, vi = I.lang === 'vi';
   var CAT = Array.isArray(window.CATALOG) ? window.CATALOG : [];
-  var SITE = (window.SITE_CONFIG && window.SITE_CONFIG.name) || '印尼语学习笔记';
+  var SITE = t('site.name');
   var R = $('art');
   var id = '';
   try { id = new URLSearchParams(location.search).get('a') || ''; } catch (e) {}
   if (!id) id = location.hash.slice(1);
 
   function fail(m) {
-    R.innerHTML = '<p class="empty">' + esc(m) + '，<a href="index.html">返回文章列表</a></p>';
+    R.innerHTML = '<p class="empty">' + esc(m) + (vi ? ', ' : '，') + '<a href="index.html">' + esc(t('read.back')) + '</a></p>';
     $('side').hidden = true;
   }
   var known = CAT.some(function (c) { return c.id === id; });
-  if (!/^[a-z0-9-]{1,60}$/.test(id) || !known) { fail('没有找到这篇文章'); return; }
+  if (!/^[a-z0-9-]{1,60}$/.test(id) || !known) { fail(t('read.notFound')); return; }
   var s = document.createElement('script');
   s.src = 'data/articles/' + id + '.js';
   s.onload = function () {
     var a = window.ARTICLE;
-    if (!a || a.id !== id || !Array.isArray(a.paras)) { fail('文章数据加载失败'); return; }
+    if (!a || a.id !== id || !Array.isArray(a.paras)) { fail(t('read.loadFail')); return; }
     init(a);
   };
-  s.onerror = function () { fail('文章数据加载失败，请刷新重试'); };
+  s.onerror = function () { fail(t('read.loadRetry')); };
   document.body.appendChild(s);
 
   /* ---------- tokenising and rendering ---------- */
@@ -35,7 +35,7 @@
     a.dict = a.dict && typeof a.dict === 'object' ? a.dict : {};
     a.phrases = Array.isArray(a.phrases) ? a.phrases : [];
     PH = a.phrases.map(function (p, i) {
-      return { i: i, w: str(Array.isArray(p) ? p[0] : '').toLowerCase().split(/\s+/).filter(Boolean), z: str(p && p[1]), k: truthy(p && p[2]) };
+      return { i: i, w: str(Array.isArray(p) ? p[0] : '').toLowerCase().split(/\s+/).filter(Boolean), z: str(p && ((vi && p[3]) || p[1])), k: truthy(p && p[2]) };
     }).filter(function (p) { return p.w.length > 1; });
     PHS = PH.slice().sort(function (x, y) { return y.w.length - x.w.length; });
   }
@@ -69,41 +69,46 @@
     return out;
   }
   function numInfo(n) {
-    if (/^\d+\/\d+\/\d+$/.test(n)) { var d = n.split('/'); return { z: d[2] + ' 年 ' + d[1] + ' 月 ' + d[0] + ' 日', r: '印尼日期顺序：日/月/年' }; }
+    if (/^\d+\/\d+\/\d+$/.test(n)) { var d = n.split('/'); return { z: t('num.date', { y: d[2], m: d[1], d: d[0] }), r: t('num.dateNote') }; }
     var usd = n.indexOf('US$') === 0;
+    if (vi) return { z: n.replace('US$', '') + (usd ? t('num.usd') : ''), r: t('num.note') };
     var en = n.replace('US$', '').split('–').map(function (x) {
       var v = parseFloat(x.replace(/\./g, '').replace(',', '.'));
       return isNaN(v) ? x : v.toLocaleString('en-US', { maximumFractionDigits: 4 });
     });
-    return { z: (usd ? 'US$' : '') + en.join('–') + (usd ? '（美元）' : ''), r: '印尼写法：. 是千分位，, 是小数点' };
+    return { z: (usd ? 'US$' : '') + en.join('–') + (usd ? t('num.usd') : ''), r: t('num.note') };
   }
 
   /* ---------- page ---------- */
   var allZh = false;
   function init(a) {
     A = a; prep(a);
-    document.title = (a.titleZh || a.title) + ' · ' + SITE;
+    var TR = vi ? (a.titleVi || a.titleZh) : a.titleZh;
+    document.title = (TR || a.title) + ' · ' + SITE;
     var c = null;
     CAT.forEach(function (x) { if (x.id === a.id) c = x; });
     var meta = [];
-    if (a.topic) meta.push('<span class="tag">' + esc(a.topic) + '</span>');
-    if (a.level) meta.push('<span>' + esc(a.level) + '</span>');
-    if (c && c.words) meta.push('<span>' + c.words + ' 词</span>');
-    if (a.date) meta.push('<span>' + esc(a.date) + '</span>');
-    var h = '<p class="crumb"><a href="index.html">← 全部文章</a></p><div class="meta">' + meta.join('') + '</div>' +
-      '<h1 class="hl">' + render(a.title || '') + '</h1>' + (a.titleZh ? '<p class="hlzh">' + esc(a.titleZh) + '</p>' : '');
+    var tp = vi ? (a.topicVi || a.topic) : a.topic;
+    if (tp) meta.push('<span class="tag">' + esc(tp) + '</span>');
+    if (a.level) meta.push('<span>' + esc(I.level(a.level)) + '</span>');
+    if (c && c.words) meta.push('<span>' + esc(t('read.words', { n: c.words })) + '</span>');
+    if (a.date) meta.push('<span>' + esc(I.date(a.date)) + '</span>');
+    var h = '<p class="crumb"><a href="index.html">' + esc(t('read.crumb')) + '</a></p><div class="meta">' + meta.join('') + '</div>' +
+      '<h1 class="hl" lang="id">' + render(a.title || '') + '</h1>' + (TR ? '<p class="hlzh">' + esc(TR) + '</p>' : '');
     var src = [];
-    if (a.srcNote) src.push(esc(a.srcNote));
-    if (a.src && /^https:\/\//.test(a.src)) src.push('<a href="' + esc(a.src) + '" target="_blank" rel="noopener noreferrer">原文链接</a>');
+    var sn = vi ? (a.srcNoteVi || a.srcNote) : a.srcNote;
+    if (sn) src.push(esc(sn));
+    if (a.src && /^https:\/\//.test(a.src)) src.push('<a href="' + esc(a.src) + '" target="_blank" rel="noopener noreferrer">' + esc(t('read.src')) + '</a>');
     if (src.length) h += '<p class="src">' + src.join(' · ') + '</p>';
-    h += '<div class="tools"><button class="tg" id="tgKey" type="button" aria-pressed="true">重点词高亮</button>' +
-      '<button class="tg" id="tgZh" type="button" aria-pressed="false">显示全部译文</button>' +
-      '<button class="tg say" id="tgAll" type="button" aria-pressed="false">朗读全文</button></div>' +
-      '<p class="how">电脑上鼠标悬停看词义，点击可固定；手机上点一下词就能看。<span class="d-ph">虚线</span>是固定搭配，<span class="d-key">黄色下划线</span>是重点词，数字和日期也能点。</p>';
+    h += '<div class="tools"><button class="tg" id="tgKey" type="button" aria-pressed="true">' + esc(t('read.keys')) + '</button>' +
+      '<button class="tg" id="tgZh" type="button" aria-pressed="false">' + esc(t('read.zhAll')) + '</button>' +
+      '<button class="tg say" id="tgAll" type="button" aria-pressed="false">' + esc(t('read.sayAll')) + '</button></div>' +
+      '<p class="how">' + t('read.how') + '</p>';
     h += a.paras.map(function (p, i) {
+      var tx = vi ? (p.vi || p.zh) : p.zh;
       return '<div class="para" data-i="' + i + '"><p class="id" lang="id">' + render(p.id) + '</p><div class="pbar">' +
-        (p.zh ? '<button class="pb" type="button" data-act="zh">译文</button>' : '') +
-        '<button class="pb say" type="button" data-act="say">朗读</button></div><p class="zh">' + esc(p.zh || '') + '</p></div>';
+        (tx ? '<button class="pb" type="button" data-act="zh">' + esc(t('read.zh')) + '</button>' : '') +
+        '<button class="pb say" type="button" data-act="say">' + esc(t('read.say')) + '</button></div><p class="zh">' + esc(tx || '') + '</p></div>';
     }).join('');
     h += prevNext(a.id);
     R.innerHTML = h;
@@ -114,20 +119,20 @@
     var i = -1;
     CAT.forEach(function (x, n) { if (x.id === cur) i = n; });
     var p = CAT[i - 1], n = CAT[i + 1], h = '';
-    if (p) h += '<a class="prev" href="read.html?a=' + encodeURIComponent(p.id) + '">← 上一篇<b>' + esc(p.titleZh || p.title) + '</b></a>';
-    if (n) h += '<a class="next" href="read.html?a=' + encodeURIComponent(n.id) + '">下一篇 →<b>' + esc(n.titleZh || n.title) + '</b></a>';
-    return h ? '<nav class="pn" aria-label="其他文章">' + h + '</nav>' : '';
+    if (p) h += '<a class="prev" href="read.html?a=' + encodeURIComponent(p.id) + '">' + esc(t('read.prev')) + '<b>' + esc((vi ? p.titleVi : p.titleZh) || p.titleZh || p.title) + '</b></a>';
+    if (n) h += '<a class="next" href="read.html?a=' + encodeURIComponent(n.id) + '">' + esc(t('read.next')) + '<b>' + esc((vi ? n.titleVi : n.titleZh) || n.titleZh || n.title) + '</b></a>';
+    return h ? '<nav class="pn" aria-label="' + esc(t('read.others')) + '">' + h + '</nav>' : '';
   }
   function wireTools() {
     $('tgKey').addEventListener('click', function () {
       var on = document.body.classList.toggle('keys'); this.setAttribute('aria-pressed', on);
     });
     $('tgZh').addEventListener('click', function () {
-      allZh = !allZh; this.setAttribute('aria-pressed', allZh); this.textContent = allZh ? '收起全部译文' : '显示全部译文';
+      allZh = !allZh; this.setAttribute('aria-pressed', allZh); this.textContent = allZh ? t('read.zhAllOff') : t('read.zhAll');
       var ps = R.querySelectorAll('.para');
       for (var i = 0; i < ps.length; i++) {
         ps[i].classList.toggle('open', allZh);
-        var z = ps[i].querySelector('[data-act=zh]'); if (z) z.textContent = allZh ? '收起译文' : '译文';
+        var z = ps[i].querySelector('[data-act=zh]'); if (z) z.textContent = allZh ? t('read.zhOff') : t('read.zh');
       }
     });
     $('tgAll').addEventListener('click', function () {
@@ -145,7 +150,7 @@
   }
   function say(text, btn) {
     reset();
-    if (btn) { sayBtn = btn; sayLabel = btn.textContent; btn.textContent = '停止'; btn.setAttribute('aria-pressed', 'true'); }
+    if (btn) { sayBtn = btn; sayLabel = btn.textContent; btn.textContent = t('read.stop'); btn.setAttribute('aria-pressed', 'true'); }
     if (!Y.speak(text, function () { if (sayBtn === btn) reset(); })) reset();
   }
 
@@ -160,21 +165,22 @@
       return { key: p.w.join(' '), head: el.textContent, z: p.z, k: p.k, parts: p.w };
     }
     if (el.getAttribute('data-n') != null) { var n = numInfo(el.getAttribute('data-n')); return { head: el.getAttribute('data-n'), z: n.z, r: n.r, num: true }; }
-    var w = el.getAttribute('data-w'), d = A.dict[w] || ['（暂无释义）', '', ''];
+    var w = el.getAttribute('data-w'), d = A.dict[w] || [t('tt.none'), '', ''];
+    var z = vi ? (d[4] || d[0]) : d[0], af = vi ? (d[5] != null ? d[5] : d[2]) : d[2];
     var r = '';
-    if (d[1]) r = '词根 <b>' + esc(d[1]) + '</b>' + (d[2] ? ' · ' + esc(d[2]) : ''); else if (d[2]) r = esc(d[2]);
-    return { key: w, head: el.textContent, z: str(d[0]), k: truthy(d[3]), rHtml: r };
+    if (d[1]) r = esc(t('tt.root')) + ' <b>' + esc(d[1]) + '</b>' + (af ? ' · ' + esc(af) : ''); else if (af) r = esc(af);
+    return { key: w, head: el.textContent, z: str(z), k: truthy(d[3]), rHtml: r };
   }
   function show(el, pin) {
     var e = entryOf(el);
-    var h = '<button class="close" type="button" aria-label="关闭">×</button><div class="h" lang="id">' + esc(e.head) + (e.k ? '<span class="k">重点</span>' : '') + '</div><div class="z">' + esc(e.z) + '</div>';
+    var h = '<button class="close" type="button" aria-label="' + esc(t('tt.close')) + '">×</button><div class="h" lang="id">' + esc(e.head) + (e.k ? '<span class="k">' + esc(t('tt.key')) + '</span>' : '') + '</div><div class="z">' + esc(e.z) + '</div>';
     if (e.rHtml) h += '<div class="r">' + e.rHtml + '</div>';
     if (e.r) h += '<div class="r">' + esc(e.r) + '</div>';
-    if (e.parts) h += '<ul>' + e.parts.map(function (w) { return '<li><b>' + esc(w) + '</b>' + esc(A.dict[w] ? str(A.dict[w][0]) : '') + '</li>'; }).join('') + '</ul>';
+    if (e.parts) h += '<ul>' + e.parts.map(function (w) { return '<li><b>' + esc(w) + '</b>' + esc(A.dict[w] ? str((vi && A.dict[w][4]) || A.dict[w][0]) : '') + '</li>'; }).join('') + '</ul>';
     if (pin && !e.num) {
       var has = Y.nbGet().some(function (x) { return x.k === e.key; });
-      h += '<div class="acts"><button type="button" data-add data-k="' + esc(e.key) + '" data-z="' + esc(e.z) + '"' + (has ? ' disabled' : '') + '>' + (has ? '已在生词本' : '加入生词本') + '</button>' +
-        '<button class="alt say" type="button" data-say="' + esc(e.head) + '">发音</button></div>';
+      h += '<div class="acts"><button type="button" data-add data-k="' + esc(e.key) + '"' + (has ? ' disabled' : '') + '>' + esc(has ? t('tt.added') : t('tt.add')) + '</button>' +
+        '<button class="alt say" type="button" data-say="' + esc(e.head) + '">' + esc(t('tt.say')) + '</button></div>';
     }
     tt.innerHTML = h;
     var sh = pin && sheet();
@@ -207,7 +213,7 @@
     var b = e.target.closest('[data-act]');
     if (b) {
       var act = b.getAttribute('data-act'), p = b.closest('.para');
-      if (act === 'zh') { var o = p.classList.toggle('open'); b.textContent = o ? '收起译文' : '译文'; }
+      if (act === 'zh') { var o = p.classList.toggle('open'); b.textContent = o ? t('read.zhOff') : t('read.zh'); }
       else if (act === 'say') { if (sayBtn === b) { Y.stop(); reset(); } else say(A.paras[+p.getAttribute('data-i')].id, b); }
       return;
     }
@@ -226,11 +232,21 @@
     var b = e.target.closest('[data-add]'); if (!b) return;
     var nb = Y.nbGet(), k = b.getAttribute('data-k');
     if (!nb.some(function (x) { return x.k === k; })) {
-      nb.unshift({ k: k, z: b.getAttribute('data-z'), a: A.id, t: A.titleZh || A.title, d: Date.now() });
+      nb.unshift(Object.assign({ k: k, a: A.id, t: A.titleZh || A.title, tv: A.titleVi || '', d: Date.now() }, means(k)));
       Y.nbSet(nb); drawNB();
     }
-    b.textContent = '已在生词本'; b.disabled = true;
+    b.textContent = t('tt.added'); b.disabled = true;
   });
+
+  /* both meanings go into the notebook, so it reads right in either language */
+  function means(k) {
+    var d = A.dict[k];
+    if (d) return { z: str(d[0]), v: str(d[4] || '') };
+    for (var i = 0; i < PH.length; i++) {
+      if (PH[i].w.join(' ') === k) { var p = A.phrases[PH[i].i]; return { z: str(p[1]), v: str(p[3] || '') }; }
+    }
+    return { z: '', v: '' };
+  }
 
   /* ---------- side: key words + notebook ---------- */
   var ok = Y.okGet();
@@ -246,11 +262,11 @@
     list.innerHTML = seen.map(function (v, n) {
       var d = done.indexOf(v.id) >= 0;
       return '<li class="' + (d ? 'done' : '') + '"><label><input type="checkbox" data-id="' + esc(v.id) + '"' + (d ? ' checked' : '') +
-        ' aria-label="已掌握 ' + esc(v.word) + '"></label><div class="vt"><button class="vw" type="button" lang="id" data-id="' + esc(v.id) + '">' + esc(v.word) +
+        ' aria-label="' + esc(t('side.mark', { w: v.word })) + '"></label><div class="vt"><button class="vw" type="button" lang="id" data-id="' + esc(v.id) + '">' + esc(v.word) +
         '</button> <span class="z">' + esc(v.z) + '</span></div></li>';
     }).join('');
     var c = done.filter(function (x) { return ids[x]; }).length;
-    $('cnt').textContent = seen.length ? '已掌握 ' + c + ' / ' + seen.length : '';
+    $('cnt').textContent = seen.length ? t('side.done', { d: c, n: seen.length }) : '';
   }
   $('vocab').addEventListener('change', function (e) {
     var vid = e.target.getAttribute('data-id'); if (!vid) return;
@@ -270,10 +286,10 @@
   function drawNB() {
     var all = Y.nbGet(), mine = all.filter(function (x) { return x.a === A.id; });
     $('nb').innerHTML = mine.map(function (x) {
-      return '<li><div class="vt"><span class="vw" lang="id">' + esc(x.k) + '</span> <span class="z">' + esc(x.z) + '</span></div></li>';
+      return '<li><div class="vt"><span class="vw" lang="id">' + esc(x.k) + '</span> <span class="z">' + esc(vi ? (x.v || x.z) : x.z) + '</span></div></li>';
     }).join('');
     $('nbEmpty').style.display = mine.length ? 'none' : 'block';
-    $('nbCnt').textContent = mine.length ? mine.length + ' 个' : '';
-    $('nbAll').textContent = all.length ? '查看全部生词（' + all.length + ' 个）→' : '打开生词本 →';
+    $('nbCnt').textContent = mine.length ? t('side.nbCount', { n: mine.length }) : '';
+    $('nbAll').textContent = all.length ? t('side.nbAll', { n: all.length }) : t('side.nbOpen');
   }
 })();

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-title="read.title">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -10,22 +10,25 @@
 </head>
 <body class="keys">
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><b>印尼语学习笔记</b><small>Catatan Belajar Bahasa Indonesia</small></a>
-  <nav class="nav" aria-label="主导航"><a href="index.html">文章</a><a href="notebook.html">生词本</a></nav>
+  <a class="brand" href="index.html"><b data-i18n="site.name">印尼语学习笔记</b><small>Catatan Belajar Bahasa Indonesia</small></a>
+  <div class="navs">
+  <nav class="nav" aria-label="主导航" data-i18n-aria="nav.aria"><a href="index.html"><span data-i18n="nav.articles">文章</span></a><a href="notebook.html"><span data-i18n="nav.notebook">生词本</span></a></nav>
+  <div class="lang" id="langSw"></div>
+  </div>
 </div></header>
 <main class="rmain"><div class="wrap rgrid">
-  <article class="col" id="art"><p class="empty">正在加载…</p></article>
+  <article class="col" id="art"><p class="empty" data-i18n="read.loading">正在加载…</p></article>
   <aside class="side" id="side">
     <section class="card">
-      <h2>重点词汇<span id="cnt"></span></h2>
-      <p class="tip">点词条可以在文中定位；掌握了就打勾。</p>
+      <h2><span data-i18n="side.keys">重点词汇</span><span id="cnt"></span></h2>
+      <p class="tip" data-i18n="side.tip">点词条可以在文中定位；掌握了就打勾。</p>
       <ul class="vl" id="vocab"></ul>
     </section>
     <section class="card">
-      <h2>本篇加入的生词<span id="nbCnt"></span></h2>
+      <h2><span data-i18n="side.nb">本篇加入的生词</span><span id="nbCnt"></span></h2>
       <ul class="vl" id="nb"></ul>
-      <p class="muted" id="nbEmpty">点文中的词，再点「加入生词本」。</p>
-      <a class="more" id="nbAll" href="notebook.html">打开生词本 →</a>
+      <p class="muted" id="nbEmpty" data-i18n="side.nbEmpty">点文中的词，再点「加入生词本」。</p>
+      <a class="more" id="nbAll" href="notebook.html" data-i18n="side.nbOpen">打开生词本 →</a>
     </section>
   </aside>
 </div></main>
@@ -33,6 +36,7 @@
 <div id="tt" role="tooltip"></div>
 <div id="toast" role="status"></div>
 <script src="assets/config.js"></script>
+<script src="assets/i18n.js"></script>
 <script src="data/catalog.js"></script>
 <script src="assets/common.js"></script>
 <script src="assets/reader.js"></script>

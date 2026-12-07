@@ -67,8 +67,8 @@
 
   function footer() {
     var el = $('foot'); if (!el) return;
-    var h = '<p>本站文章为学习用的改写文本或节选，原文版权归原作者和原媒体所有，每篇都附原文链接。词义和译文仅供学习参考，重要内容请以原文为准。</p>' +
-      '<p>勾选进度和生词本只保存在你自己的浏览器里，本站不收集任何个人信息。</p>';
+    var I = window.I18N;
+    var h = '<p>' + esc(I ? I.t('foot.p1') : '') + '</p><p>' + esc(I ? I.t('foot.p2') : '') + '</p>';
     var b = [];
     if (C.icp) b.push('<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">' + esc(C.icp) + '</a>');
     if (C.police) {
@@ -76,7 +76,7 @@
       b.push('<a href="https://beian.mps.gov.cn/#/query/webSearch?code=' + esc(code) + '" target="_blank" rel="noopener">' +
         '<img src="assets/beian-police.png" alt="" onerror="this.remove()">' + esc(C.police) + '</a>');
     }
-    h += '<p class="beian"><span>© ' + new Date().getFullYear() + ' ' + esc(C.name || '印尼语学习笔记') + '</span>' + b.join('') + '</p>';
+    h += '<p class="beian"><span>© ' + new Date().getFullYear() + ' ' + esc(I ? I.t('site.name') : (C.name || '印尼语学习笔记')) + '</span>' + b.join('') + '</p>';
     el.innerHTML = h;
   }
   document.addEventListener('DOMContentLoaded', footer);
