@@ -15,6 +15,21 @@ window.CATALOG=[
   "keys": 10
  },
  {
+  "id": "cadev-rupiah-2026",
+  "title": "Cadangan Devisa Terjaga US$146,8 Miliar di Tengah Pelemahan Rupiah",
+  "titleZh": "卢比走弱之际，外汇储备维持在 1468 亿美元",
+  "titleVi": "Dự trữ ngoại hối giữ ở mức 146,8 tỷ USD giữa lúc đồng rupiah suy yếu",
+  "topic": "金融 · 外汇储备",
+  "topicVi": "Tài chính · Dự trữ ngoại hối",
+  "cat": "fin",
+  "level": "高级",
+  "date": "2026-12-03",
+  "summary": "印尼央行公布，2026 年 10 月底外汇储备为 1468 亿美元，比 9 月小幅增加，可支付约 5.3 个月进口；但与 2025 年底相比已减少约 97 亿美元。卢比兑美元从 2025 年 12 月的 16,777 跌至 2026 年 11 月的 18,332，央行持续干预稳定汇率。",
+  "summaryVi": "Ngân hàng Trung ương Indonesia công bố dự trữ ngoại hối cuối tháng 10/2026 là 146,8 tỷ USD, tăng nhẹ so với tháng 9, đủ chi trả khoảng 5,3 tháng nhập khẩu; nhưng so với cuối năm 2025 đã giảm khoảng 9,7 tỷ USD. Tỷ giá rupiah so với USD giảm từ 16.777 tháng 12/2025 xuống 18.332 tháng 11/2026, ngân hàng trung ương liên tục can thiệp ổn định tỷ giá.",
+  "words": 114,
+  "keys": 13
+ },
+ {
   "id": "nikel-2027",
   "title": "Pemerintah Pangkas Kuota Produksi Bijih Nikel 2027 demi Menjaga Harga",
   "titleZh": "政府削减 2027 年镍矿生产配额，以稳住价格",
@@ -315,6 +330,21 @@ window.CATALOG=[
   "keys": 18
  },
  {
+  "id": "tei-2026",
+  "title": "Transaksi Trade Expo Indonesia 2026 Tembus US$22,94 Miliar, Lampaui Target",
+  "titleZh": "2026 年印尼贸易博览会成交额达 229.4 亿美元，超额完成目标",
+  "titleVi": "Giao dịch tại Trade Expo Indonesia 2026 đạt 22,94 tỷ USD, vượt mục tiêu",
+  "topic": "贸易 · 展会",
+  "topicVi": "Thương mại · Hội chợ",
+  "cat": "trade",
+  "level": "中级",
+  "date": "2026-10-18",
+  "summary": "第 41 届印尼贸易博览会（TEI）10 月 14 日至 18 日在丹格朗 ICE BSD 举行，五天成交 229.4 亿美元，相当于 175 亿美元目标的 131%，签署 426 份谅解备忘录；印度是最大买家，中小微企业成交 5.1 亿美元。",
+  "summaryVi": "Hội chợ Thương mại Indonesia (TEI) lần thứ 41 diễn ra từ 14 đến 18/10 tại ICE BSD, Tangerang, năm ngày đạt giao dịch 22,94 tỷ USD, bằng 131% mục tiêu 17,5 tỷ USD, ký 426 bản ghi nhớ; Ấn Độ là bên mua lớn nhất, doanh nghiệp nhỏ đạt 510 triệu USD.",
+  "words": 117,
+  "keys": 13
+ },
+ {
   "id": "phk-2026",
   "title": "PHK Hantui Industri Padat Karya, 63.789 Pekerja Terdampak hingga September",
   "titleZh": "裁员阴影笼罩劳动密集型产业，截至 9 月已有 63,789 名工人受影响",
@@ -343,6 +373,21 @@ window.CATALOG=[
   "summaryVi": "Chặng MotoGP Indonesia 2026 diễn ra tại trường đua Mandalika, Lombok; tay đua Aprilia Marco Bezzecchi giành chiến thắng, Marc Marquez chỉ về thứ sáu; ba ngày đua thu hút 157.875 khán giả, cao nhất từ trước đến nay ở Mandalika.",
   "words": 111,
   "keys": 12
+ },
+ {
+  "id": "motor-september-2026",
+  "title": "Penjualan Motor September 2026 Melonjak 15,37 Persen",
+  "titleZh": "2026 年 9 月摩托车销量大增 15.37%",
+  "titleVi": "Doanh số xe máy tháng 9/2026 tăng vọt 15,37%",
+  "topic": "工业 · 摩托车",
+  "topicVi": "Công nghiệp · Xe máy",
+  "cat": "industry",
+  "level": "初级",
+  "date": "2026-10-08",
+  "summary": "印尼摩托车工业协会（AISI）数据显示，2026 年 9 月国内摩托车销量为 654,343 辆，同比增长 15.37%，环比增长 9.70%，为 2014 年 10 月以来最高单月销量；1–9 月累计 502 万辆。",
+  "summaryVi": "Số liệu của Hiệp hội Công nghiệp Xe máy Indonesia (AISI) cho thấy doanh số xe máy trong nước tháng 9/2026 là 654.343 chiếc, tăng 15,37% so với cùng kỳ và 9,70% so với tháng trước, cao nhất kể từ tháng 10/2014; lũy kế tháng 1–9 đạt 5,02 triệu chiếc.",
+  "words": 102,
+  "keys": 14
  },
  {
   "id": "asian-games-2026",
@@ -570,6 +615,21 @@ window.CATALOG=[
   "keys": 12
  },
  {
+  "id": "hpv-laki-laki-2026",
+  "title": "Vaksin HPV Mulai Diberikan untuk Anak Laki-Laki di Tiga Provinsi",
+  "titleZh": "三个省开始为男孩接种 HPV 疫苗",
+  "titleVi": "Vắc-xin HPV bắt đầu được tiêm cho bé trai tại ba tỉnh",
+  "topic": "医疗 · 疫苗接种",
+  "topicVi": "Y tế · Tiêm chủng",
+  "cat": "health",
+  "level": "初级",
+  "date": "2026-08-04",
+  "summary": "卫生部借 8 月“学龄儿童免疫月”（BIAS），开始在雅加达、日惹和巴厘为五年级男孩免费接种 HPV 疫苗；女孩接种自 2023 年起已在全国推行。卫生部称，越早接种保护效果越好，目标是消除宫颈癌。",
+  "summaryVi": "Bộ Y tế nhân \"Tháng tiêm chủng học đường\" (BIAS) tháng 8 bắt đầu tiêm miễn phí vắc-xin HPV cho bé trai lớp 5 tại Jakarta, Yogyakarta và Bali; việc tiêm cho bé gái đã triển khai toàn quốc từ năm 2023. Bộ Y tế cho biết tiêm càng sớm hiệu quả bảo vệ càng cao, mục tiêu là loại trừ ung thư cổ tử cung.",
+  "words": 123,
+  "keys": 11
+ },
+ {
   "id": "wisman-juni-2026",
   "title": "Kunjungan Wisman Semester I 2026 Tembus 7,45 Juta, Tertinggi sejak 2020",
   "titleZh": "2026 年上半年外国游客达 745 万人次，创 2020 年以来新高",
@@ -598,6 +658,21 @@ window.CATALOG=[
   "summaryVi": "Liên hiệp Doanh nghiệp Dầu cọ Indonesia (GAPKI) dự báo do chính sách bắt buộc diesel sinh học B50 làm tăng tiêu thụ trong nước trong khi sản lượng tăng chưa đến 2%, lượng xuất khẩu dầu cọ năm 2026 sẽ giảm; giá dầu cọ thô trung bình nửa đầu năm là 1.432 USD/tấn và dự kiến duy trì ở mức cao.",
   "words": 119,
   "keys": 14
+ },
+ {
+  "id": "kemarau-el-nino-2026",
+  "title": "BMKG: Puncak Kemarau Agustus–September, El Nino Bertahan hingga Awal 2027",
+  "titleZh": "气象局：旱季高峰在 8–9 月，厄尔尼诺将持续到 2027 年初",
+  "titleVi": "BMKG: Đỉnh mùa khô vào tháng 8–9, El Nino kéo dài đến đầu năm 2027",
+  "topic": "环境 · 气候",
+  "topicVi": "Môi trường · Khí hậu",
+  "cat": "env",
+  "level": "中级",
+  "date": "2026-07-30",
+  "summary": "印尼气象局预测，2026 年旱季高峰主要在 8 月（占陆地面积 48.84%）和 9 月（25.41%），厄尔尼诺将持续到 2027 年初，使旱季比往年更干，干旱、缺水和森林火灾风险上升。",
+  "summaryVi": "Cơ quan Khí tượng Indonesia dự báo đỉnh mùa khô năm 2026 chủ yếu vào tháng 8 (48,84% diện tích đất liền) và tháng 9 (25,41%), El Nino kéo dài đến đầu năm 2027 khiến mùa khô khô hạn hơn mọi năm, nguy cơ hạn hán, thiếu nước và cháy rừng tăng.",
+  "words": 118,
+  "keys": 15
  },
  {
   "id": "lelang-5g-2026",
@@ -780,6 +855,21 @@ window.CATALOG=[
   "keys": 15
  },
  {
+  "id": "libur-sekolah-2026",
+  "title": "Libur Sekolah 2026, Wisata Jarak Dekat Jadi Primadona",
+  "titleZh": "2026 年学校假期，近距离旅游最受欢迎",
+  "titleVi": "Kỳ nghỉ học 2026, du lịch gần nhà được ưa chuộng nhất",
+  "topic": "旅游 · 国内游",
+  "topicVi": "Du lịch · Du lịch nội địa",
+  "cat": "tourism",
+  "level": "初级",
+  "date": "2026-06-25",
+  "summary": "旅游部称 2025 年国内游客出行中 67.7% 是省内游，2026 年学校假期越来越多家庭选择离家近、花费少的目的地；2026 年 1–4 月国内游客出行 4.17 亿人次，全年目标约 11.8 亿人次。",
+  "summaryVi": "Bộ Du lịch cho biết năm 2025, 67,7% chuyến đi của khách nội địa là trong tỉnh, kỳ nghỉ học 2026 ngày càng nhiều gia đình chọn điểm đến gần nhà, chi phí thấp; từ tháng 1 đến tháng 4/2026 khách nội địa thực hiện 417 triệu chuyến đi, mục tiêu cả năm khoảng 1,18 tỷ chuyến.",
+  "words": 108,
+  "keys": 12
+ },
+ {
   "id": "gempa-sigi-2026",
   "title": "2.533 Rumah di Sigi Rusak Terdampak Gempa M6,7",
   "titleZh": "6.7 级地震致锡吉县 2533 座房屋受损",
@@ -853,6 +943,21 @@ window.CATALOG=[
   "summaryVi": "Cục Thống kê Indonesia công bố diện tích thu hoạch lúa tháng 4/2026 là 1,40 triệu ha, giảm 15,47% so với cùng kỳ, sản lượng lúa 7,63 triệu tấn thóc khô, giảm 16,03%; lũy kế tháng 1–4 vẫn tăng nhẹ, nhưng tháng 1–7 dự kiến giảm, El Nino là một rủi ro.",
   "words": 118,
   "keys": 10
+ },
+ {
+  "id": "neraca-april-2026",
+  "title": "Impor Melonjak, Surplus Neraca Dagang April 2026 Tinggal US$89,1 Juta",
+  "titleZh": "进口激增，2026 年 4 月贸易顺差仅剩 8910 万美元",
+  "titleVi": "Nhập khẩu tăng vọt, thặng dư thương mại tháng 4/2026 chỉ còn 89,1 triệu USD",
+  "topic": "宏观经济 · 外贸",
+  "topicVi": "Kinh tế vĩ mô · Ngoại thương",
+  "cat": "econ",
+  "level": "高级",
+  "date": "2026-06-02",
+  "summary": "印尼统计局公布，2026 年 4 月贸易顺差仅 8910 万美元，为六年来最低；出口 253 亿美元，进口 252.1 亿美元，进口增速快于出口。不过印尼已连续 72 个月保持顺差，1–4 月累计顺差 56.4 亿美元。",
+  "summaryVi": "Cục Thống kê Indonesia công bố thặng dư thương mại tháng 4/2026 chỉ 89,1 triệu USD, thấp nhất trong sáu năm; xuất khẩu 25,30 tỷ USD, nhập khẩu 25,21 tỷ USD, nhập khẩu tăng nhanh hơn xuất khẩu. Tuy vậy Indonesia đã duy trì thặng dư 72 tháng liên tiếp, lũy kế tháng 1–4 thặng dư 5,64 tỷ USD.",
+  "words": 124,
+  "keys": 13
  },
  {
   "id": "tka-sd-smp-2026",
@@ -1093,6 +1198,21 @@ window.CATALOG=[
   "summaryVi": "Chính phủ điều chỉnh hệ thống OSS theo Nghị định số 28/2025, áp dụng thời hạn xử lý và cơ chế “quá hạn coi như chấp thuận”; tính đến cuối tháng 2, số NIB đã cấp đạt 15,4 triệu.",
   "words": 172,
   "keys": 37
+ },
+ {
+  "id": "iims-2026",
+  "title": "IIMS 2026 Tarik 580 Ribu Pengunjung, Transaksi Tembus Rp8,7 Triliun",
+  "titleZh": "2026 年印尼国际车展吸引 58 万人次，成交额突破 8.7 万亿盾",
+  "titleVi": "Triển lãm IIMS 2026 thu hút 580.000 lượt khách, giao dịch vượt 8.700 tỷ rupiah",
+  "topic": "工业 · 汽车展",
+  "topicVi": "Công nghiệp · Triển lãm ô tô",
+  "cat": "industry",
+  "level": "初级",
+  "date": "2026-02-21",
+  "summary": "2026 年印尼国际车展（IIMS）2 月 5 日至 15 日在雅加达举行，11 天吸引 580,250 人次，现场成交 8.7 万亿盾，高于去年的 8 万亿盾；主办方称后续跟进订单使总额升至 9.5 万亿盾，电动车更受关注。",
+  "summaryVi": "Triển lãm Ô tô Quốc tế Indonesia (IIMS) 2026 diễn ra tại Jakarta từ 5 đến 15/2, trong 11 ngày thu hút 580.250 lượt khách, giao dịch tại chỗ 8.700 tỷ rupiah, cao hơn 8.000 tỷ năm ngoái; ban tổ chức cho biết sau khi cộng đơn hàng tiếp theo, tổng giá trị lên 9.500 tỷ rupiah, xe điện được quan tâm hơn.",
+  "words": 103,
+  "keys": 11
  },
  {
   "id": "harga-ramadan-2026",
