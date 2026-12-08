@@ -210,6 +210,21 @@ window.CATALOG=[
   "keys": 10
  },
  {
+  "id": "ipm-2026",
+  "title": "IPM Indonesia 2026 Naik Jadi 76,59, Semua Indikator Membaik",
+  "titleZh": "2026 年印尼人类发展指数升至 76.59，各项指标全面改善",
+  "titleVi": "Chỉ số phát triển con người của Indonesia năm 2026 tăng lên 76,59, mọi chỉ tiêu đều cải thiện",
+  "topic": "社会 · 人类发展",
+  "topicVi": "Xã hội · Phát triển con người",
+  "cat": "society",
+  "level": "中级",
+  "date": "2026-11-05",
+  "summary": "印尼统计局公布，2026 年人类发展指数（IPM）为 76.59，比上年提高 0.69 点，属“高”水平；预期寿命、预期受教育年限、平均受教育年限和人均实际支出都有所提高，但地区差距依然存在。",
+  "summaryVi": "Cục Thống kê Indonesia công bố chỉ số phát triển con người (IPM) năm 2026 là 76,59, tăng 0,69 điểm so với năm trước, thuộc mức \"cao\"; tuổi thọ, số năm đi học kỳ vọng, số năm đi học trung bình và chi tiêu thực bình quân đầu người đều tăng, nhưng chênh lệch giữa các vùng vẫn còn.",
+  "words": 115,
+  "keys": 13
+ },
+ {
   "id": "krl-oktober-2026",
   "title": "Penumpang KRL Jabodetabek Tembus 303,7 Juta hingga Oktober 2026",
   "titleZh": "截至 2026 年 10 月大雅加达通勤电车乘客突破 3.037 亿人次",
@@ -435,6 +450,21 @@ window.CATALOG=[
   "keys": 8
  },
  {
+  "id": "qris-antarnegara-2026",
+  "title": "QRIS Antarnegara Kini Terhubung dengan Enam Negara",
+  "titleZh": "跨境 QRIS 现已连通六个国家",
+  "titleVi": "QRIS xuyên biên giới nay đã kết nối với sáu quốc gia",
+  "topic": "科技 · 数字支付",
+  "topicVi": "Công nghệ · Thanh toán số",
+  "cat": "tech",
+  "level": "中级",
+  "date": "2026-09-26",
+  "summary": "印尼央行称，截至 2026 年 8 月跨境 QRIS 已与马来西亚、泰国、新加坡、日本、韩国和中国连通，外国游客在印尼的扫码消费远多于印尼人在海外的消费；但目前只覆盖约四成入境游客，央行计划扩展到东帝汶和香港。",
+  "summaryVi": "Ngân hàng Trung ương Indonesia cho biết đến tháng 8/2026, QRIS xuyên biên giới đã kết nối với Malaysia, Thái Lan, Singapore, Nhật Bản, Hàn Quốc và Trung Quốc, chi tiêu quét mã của khách nước ngoài tại Indonesia vượt xa chi tiêu của người Indonesia ở nước ngoài; nhưng hiện chỉ phủ khoảng 40% khách quốc tế, BI dự định mở rộng sang Timor-Leste và Hồng Kông.",
+  "words": 121,
+  "keys": 14
+ },
+ {
   "id": "musim-hujan-2026",
   "title": "BMKG: Musim Hujan Tahun Ini Datang Lebih Lambat",
   "titleZh": "气象局：今年雨季来得比往年晚",
@@ -463,6 +493,21 @@ window.CATALOG=[
   "summaryVi": "Từ tháng 1 đến tháng 8/2026, Indonesia bán ra hơn 101.000 ô tô điện chạy pin, tăng gần gấp đôi so với cùng kỳ và chiếm 16,9% doanh số ô tô cả nước; cả năm nhiều khả năng sẽ lập kỷ lục mới.",
   "words": 118,
   "keys": 15
+ },
+ {
+  "id": "listrik-desa-2026",
+  "title": "Rasio Elektrifikasi Hampir 100 Persen, Ribuan Lokasi Masih Menunggu Listrik",
+  "titleZh": "通电率接近 100%，仍有数千个地点等待通电",
+  "titleVi": "Tỷ lệ điện khí hóa gần 100%, hàng nghìn địa điểm vẫn chờ có điện",
+  "topic": "能源 · 农村电力",
+  "topicVi": "Năng lượng · Điện nông thôn",
+  "cat": "energy",
+  "level": "中级",
+  "date": "2026-09-16",
+  "summary": "印尼家庭通电率已达约 99.8%，但仍有 10,068 个地点尚未通电；截至 8 月已完成 1,516 个，约占 15%。政府目标是在 2029 年前让所有村庄通电，偏远地区将依靠带电池的太阳能电站。",
+  "summaryVi": "Tỷ lệ hộ gia đình có điện ở Indonesia đã đạt khoảng 99,8%, nhưng vẫn còn 10.068 địa điểm chưa có điện; đến tháng 8 đã hoàn thành 1.516 điểm, khoảng 15%. Chính phủ đặt mục tiêu đưa điện đến mọi làng trước năm 2029, vùng xa sẽ dựa vào điện mặt trời kèm pin lưu trữ.",
+  "words": 110,
+  "keys": 12
  },
  {
   "id": "plts-2026",
@@ -583,6 +628,21 @@ window.CATALOG=[
   "summaryVi": "Ở lượt cuối vòng bảng AFF Cup 2026, Indonesia hòa Singapore 1-1 và bị loại với vị trí thứ ba bảng A; trước đó thua Việt Nam 0-3. Chủ tịch PSSI cho biết sẽ đánh giá lại, có nhà quan sát cho rằng thước đo chính của HLV Herdman là Asian Cup.",
   "words": 116,
   "keys": 10
+ },
+ {
+  "id": "baliem-2026",
+  "title": "Festival Budaya Lembah Baliem 2026 Jadi Ajang Promosi Budaya Papua Pegunungan",
+  "titleZh": "2026 年巴列姆谷文化节成为推广山地巴布亚文化的舞台",
+  "titleVi": "Lễ hội Văn hóa Thung lũng Baliem 2026 thành nơi quảng bá văn hóa Papua Pegunungan",
+  "topic": "文化 · 民族节庆",
+  "topicVi": "Văn hóa · Lễ hội dân tộc",
+  "cat": "culture",
+  "level": "中级",
+  "date": "2026-08-07",
+  "summary": "第 34 届巴列姆谷文化节 8 月 7 日至 8 日在山地巴布亚省查亚威查亚县举行，展示胡布拉族的集体舞、传统游戏、赛猪和“烧石”烹饪等习俗，免费向公众开放；旅游部将其列入 2026 年十大国家精品活动。",
+  "summaryVi": "Lễ hội Văn hóa Thung lũng Baliem lần thứ 34 diễn ra từ 7 đến 8/8 tại huyện Jayawijaya, tỉnh Papua Pegunungan, giới thiệu múa tập thể, trò chơi truyền thống, đua lợn và tục nấu ăn \"bakar batu\" của người Hubula, mở cửa miễn phí; Bộ Du lịch xếp vào top 10 sự kiện trọng điểm quốc gia năm 2026.",
+  "words": 123,
+  "keys": 15
  },
  {
   "id": "kemiskinan-maret-2026",
@@ -855,6 +915,21 @@ window.CATALOG=[
   "keys": 15
  },
  {
+  "id": "sekolah-garuda-2026",
+  "title": "307 Siswa Lolos Jadi Angkatan Pertama SMA Unggul Garuda Baru",
+  "titleZh": "307 名学生入选“神鹰”新建优质高中首届学生",
+  "titleVi": "307 học sinh trúng tuyển khóa đầu tiên của trường THPT Unggul Garuda mới",
+  "topic": "教育 · 寄宿制高中",
+  "topicVi": "Giáo dục · Trường nội trú",
+  "cat": "edu",
+  "level": "初级",
+  "date": "2026-06-25",
+  "summary": "四所新建“神鹰”优质高中将于 2026/2027 学年开学，从 3935 名报名者中选出 307 名首届学生；学校为寄宿制，侧重理工科，学生享受全额奖学金，7 月 20 日正式上课。",
+  "summaryVi": "Bốn trường THPT Unggul Garuda mới sẽ khai giảng năm học 2026/2027, chọn 307 học sinh khóa đầu từ 3.935 người dự tuyển; trường nội trú, tập trung STEM, học sinh được học bổng toàn phần, chính thức học từ 20/7.",
+  "words": 114,
+  "keys": 12
+ },
+ {
   "id": "libur-sekolah-2026",
   "title": "Libur Sekolah 2026, Wisata Jarak Dekat Jadi Primadona",
   "titleZh": "2026 年学校假期，近距离旅游最受欢迎",
@@ -958,6 +1033,21 @@ window.CATALOG=[
   "summaryVi": "Cục Thống kê Indonesia công bố thặng dư thương mại tháng 4/2026 chỉ 89,1 triệu USD, thấp nhất trong sáu năm; xuất khẩu 25,30 tỷ USD, nhập khẩu 25,21 tỷ USD, nhập khẩu tăng nhanh hơn xuất khẩu. Tuy vậy Indonesia đã duy trì thặng dư 72 tháng liên tiếp, lũy kế tháng 1–4 thặng dư 5,64 tỷ USD.",
   "words": 124,
   "keys": 13
+ },
+ {
+  "id": "java-jazz-2026",
+  "title": "Java Jazz Festival 2026 Pindah ke NICE PIK 2, Penonton Padati Panggung",
+  "titleZh": "2026 年爪哇爵士音乐节移师 NICE PIK 2，观众挤满舞台",
+  "titleVi": "Lễ hội Java Jazz 2026 chuyển đến NICE PIK 2, khán giả chật kín sân khấu",
+  "topic": "文化 · 音乐节",
+  "topicVi": "Văn hóa · Lễ hội âm nhạc",
+  "cat": "culture",
+  "level": "初级",
+  "date": "2026-05-31",
+  "summary": "第 21 届爪哇爵士音乐节 5 月 29 日至 31 日首次在丹格朗县 NICE PIK 2 会展中心举行，国内外乐手同台，主办方增设接驳巴士方便观众；闭幕日观众与本土乐队一起合唱跳舞。",
+  "summaryVi": "Lễ hội Java Jazz lần thứ 21 lần đầu diễn ra tại trung tâm hội chợ NICE PIK 2, huyện Tangerang, từ 29 đến 31/5, quy tụ nghệ sĩ trong và ngoài nước, ban tổ chức bố trí thêm xe đưa đón khán giả; ngày bế mạc, khán giả cùng hát và nhảy với các ban nhạc trong nước.",
+  "words": 133,
+  "keys": 17
  },
  {
   "id": "tka-sd-smp-2026",
@@ -1065,6 +1155,21 @@ window.CATALOG=[
   "keys": 12
  },
  {
+  "id": "udang-2026",
+  "title": "Sempat Terganjal Kasus Cesium, Ekspor Udang Kembali Tembus 3.400 Kontainer",
+  "titleZh": "一度受铯污染事件影响，虾出口再度突破 3400 个集装箱",
+  "titleVi": "Từng vướng vụ nhiễm cesium, xuất khẩu tôm lại vượt 3.400 container",
+  "topic": "农业 · 水产出口",
+  "topicVi": "Nông nghiệp · Xuất khẩu thủy sản",
+  "cat": "agri",
+  "level": "中级",
+  "date": "2026-04-29",
+  "summary": "海洋与渔业部称，尽管去年出现铯-137 污染事件，截至 2026 年 4 月 26 日，印尼已出口约 3400 个集装箱的虾，价值逾 11 万亿盾；美国是最大市场，2025 年对美出口占虾出口总额的六成以上。",
+  "summaryVi": "Bộ Biển và Thủy sản cho biết dù năm ngoái xảy ra vụ nhiễm cesium-137, đến 26/4/2026 Indonesia đã xuất khẩu khoảng 3.400 container tôm, trị giá hơn 11.000 tỷ rupiah; Mỹ là thị trường lớn nhất, năm 2025 chiếm hơn 60% kim ngạch xuất khẩu tôm.",
+  "words": 117,
+  "keys": 12
+ },
+ {
   "id": "piala-thomas-2026",
   "title": "Takluk dari Prancis, Indonesia Tersingkir di Fase Grup Piala Thomas 2026",
   "titleZh": "不敌法国，印尼在 2026 年汤姆斯杯小组赛出局",
@@ -1092,6 +1197,21 @@ window.CATALOG=[
   "summary": "住房储蓄管理局（BP Tapera）称，截至 4 月 22 日，2026 年住房融资流动性便利（FLPP）补贴房贷只发放了 53,184 套，金额 6.61 万亿盾，而全年配额为 35 万套；政府同时把申请服务迁移到 Tapera Mobile 应用。",
   "summaryVi": "Cơ quan Quản lý Tiết kiệm Nhà ở (BP Tapera) cho biết đến 22/4/2026, khoản vay nhà trợ giá FLPP mới giải ngân 53.184 căn, trị giá 6,61 nghìn tỷ rupiah, trong khi hạn mức cả năm là 350.000 căn; chính phủ đồng thời chuyển dịch vụ đăng ký sang ứng dụng Tapera Mobile.",
   "words": 113,
+  "keys": 12
+ },
+ {
+  "id": "ka-sangkuriang-2026",
+  "title": "KA Sangkuriang Hubungkan Bandung–Banyuwangi Tanpa Transit",
+  "titleZh": "Sangkuriang 号列车无需中转连接万隆与外南梦",
+  "titleVi": "Tàu Sangkuriang nối Bandung – Banyuwangi không cần chuyển tàu",
+  "topic": "交通 · 长途铁路",
+  "topicVi": "Giao thông · Đường sắt đường dài",
+  "cat": "transport",
+  "level": "初级",
+  "date": "2026-04-21",
+  "summary": "印尼国家铁路公司推出 Sangkuriang 号列车，5 月 1 日起开行万隆—外南梦 Ketapang 直达线路，全程约 1002 公里、16 个多小时，设经济、商务和包厢三种等级，首发车票打五折，主要面向前往巴厘的旅客。",
+  "summaryVi": "Công ty Đường sắt Indonesia ra mắt tàu Sangkuriang, từ 1/5 chạy tuyến thẳng Bandung – Ketapang (Banyuwangi), dài khoảng 1.002 km, hơn 16 giờ, có ba hạng ghế phổ thông, hạng thương gia và khoang riêng, vé chuyến đầu giảm 50%, chủ yếu hướng tới du khách đi Bali.",
+  "words": 133,
   "keys": 12
  },
  {
@@ -1183,6 +1303,21 @@ window.CATALOG=[
   "summaryVi": "Bộ Nhân lực Indonesia ra thông tư: tiền thưởng lễ tôn giáo (THR) cho lao động doanh nghiệp tư nhân phải trả đủ chậm nhất 7 ngày trước lễ Idul Fitri, không được trả góp; người làm đủ 12 tháng được một tháng lương.",
   "words": 118,
   "keys": 13
+ },
+ {
+  "id": "gerhana-bulan-2026",
+  "title": "Gerhana Bulan Total 3 Maret 2026 Bisa Disaksikan dari Seluruh Indonesia",
+  "titleZh": "2026 年 3 月 3 日月全食全印尼可见",
+  "titleVi": "Nguyệt thực toàn phần ngày 3/3/2026 có thể quan sát trên khắp Indonesia",
+  "topic": "天文 · 月食",
+  "topicVi": "Thiên văn · Nguyệt thực",
+  "cat": "env",
+  "level": "初级",
+  "date": "2026-03-02",
+  "summary": "气象局称 3 月 3 日将发生月全食，全食从西部时间 18:03 开始，18:33 达到高峰，整个月食过程约 5 小时 41 分钟；这是 2026 年唯一在印尼可见的食象，也是 2029 年前最后一次月全食，可用肉眼安全观测。",
+  "summaryVi": "BMKG cho biết ngày 3/3 sẽ có nguyệt thực toàn phần, pha toàn phần bắt đầu lúc 18 giờ 03 (giờ Tây Indonesia), cực đại lúc 18 giờ 33, toàn bộ quá trình kéo dài khoảng 5 giờ 41 phút; đây là hiện tượng thiên thực duy nhất nhìn thấy được từ Indonesia năm 2026 và là lần nguyệt thực toàn phần cuối cùng trước năm 2029, có thể quan sát an toàn bằng mắt thường.",
+  "words": 132,
+  "keys": 12
  },
  {
   "id": "oss-pp28",
