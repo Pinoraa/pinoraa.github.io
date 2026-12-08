@@ -375,6 +375,21 @@ window.CATALOG=[
   "keys": 13
  },
  {
+  "id": "ntp-september-2026",
+  "title": "Nilai Tukar Petani September 2026 Cetak Rekor 131,11",
+  "titleZh": "2026 年 9 月农民交换比价创纪录，达 131.11",
+  "titleVi": "Chỉ số trao đổi của nông dân tháng 9/2026 lập kỷ lục 131,11",
+  "topic": "农业 · 农民收入",
+  "topicVi": "Nông nghiệp · Thu nhập nông dân",
+  "cat": "agri",
+  "level": "高级",
+  "date": "2026-10-01",
+  "summary": "印尼统计局称，2026 年 9 月全国农民交换比价（NTP）升至 131.11，环比上升 1.49%，创历史新高；农民所得价格指数涨幅高于所付价格指数，所有农业子行业的 NTP 都上升。",
+  "summaryVi": "Cục Thống kê Indonesia cho biết chỉ số trao đổi của nông dân (NTP) cả nước tháng 9/2026 tăng lên 131,11, tăng 1,49% so với tháng trước, cao kỷ lục; chỉ số giá nông dân nhận được tăng nhanh hơn chỉ số giá nông dân phải trả, NTP của mọi phân ngành nông nghiệp đều tăng.",
+  "words": 113,
+  "keys": 8
+ },
+ {
   "id": "musim-hujan-2026",
   "title": "BMKG: Musim Hujan Tahun Ini Datang Lebih Lambat",
   "titleZh": "气象局：今年雨季来得比往年晚",
@@ -523,6 +538,21 @@ window.CATALOG=[
   "summaryVi": "Ở lượt cuối vòng bảng AFF Cup 2026, Indonesia hòa Singapore 1-1 và bị loại với vị trí thứ ba bảng A; trước đó thua Việt Nam 0-3. Chủ tịch PSSI cho biết sẽ đánh giá lại, có nhà quan sát cho rằng thước đo chính của HLV Herdman là Asian Cup.",
   "words": 116,
   "keys": 10
+ },
+ {
+  "id": "kemiskinan-maret-2026",
+  "title": "Penduduk Miskin Turun 430 Ribu, Tingkat Kemiskinan Jadi 8,07 Persen",
+  "titleZh": "贫困人口减少 43 万，贫困率降至 8.07%",
+  "titleVi": "Số người nghèo giảm 430.000, tỷ lệ nghèo còn 8,07%",
+  "topic": "社会 · 贫困",
+  "topicVi": "Xã hội · Nghèo đói",
+  "cat": "society",
+  "level": "中级",
+  "date": "2026-08-05",
+  "summary": "印尼统计局公布，2026 年 3 月贫困人口为 2293 万，比 2025 年 9 月减少 43 万；贫困率降至 8.07%，城市 6.34%、农村 10.67%。贫困线升至每人每月 669,235 盾，但支出不平等程度有所上升。",
+  "summaryVi": "Cục Thống kê Indonesia công bố tháng 3/2026 có 22,93 triệu người nghèo, giảm 430.000 so với tháng 9/2025; tỷ lệ nghèo giảm còn 8,07%, thành thị 6,34%, nông thôn 10,67%. Chuẩn nghèo tăng lên 669.235 rupiah/người/tháng, nhưng mức bất bình đẳng chi tiêu tăng.",
+  "words": 107,
+  "keys": 12
  },
  {
   "id": "ekonomi-q2-2026",
@@ -735,6 +765,21 @@ window.CATALOG=[
   "keys": 12
  },
  {
+  "id": "lpdp-2026",
+  "title": "LPDP Buka Beasiswa Tahap II 2026, 80 Persen untuk STEM",
+  "titleZh": "印尼教育基金管理机构开放 2026 年第二批奖学金，八成名额给理工科",
+  "titleVi": "LPDP mở đợt học bổng thứ hai năm 2026, 80% dành cho STEM",
+  "topic": "教育 · 奖学金",
+  "topicVi": "Giáo dục · Học bổng",
+  "cat": "edu",
+  "level": "中级",
+  "date": "2026-06-30",
+  "summary": "教育基金管理机构（LPDP）6 月 30 日开放 2026 年第二批奖学金申请，至 7 月 31 日截止，80% 名额用于战略产业相关理工科；2026 年总名额增至 5750 个，自 2013 年以来已资助 58,749 人。",
+  "summaryVi": "Cơ quan Quản lý Quỹ Giáo dục (LPDP) ngày 30/6 mở đăng ký học bổng đợt hai năm 2026 đến hết 31/7, 80% suất dành cho các ngành STEM phục vụ công nghiệp chiến lược; tổng chỉ tiêu năm 2026 tăng lên 5.750 suất, từ năm 2013 đã tài trợ cho 58.749 người.",
+  "words": 95,
+  "keys": 15
+ },
+ {
   "id": "gempa-sigi-2026",
   "title": "2.533 Rumah di Sigi Rusak Terdampak Gempa M6,7",
   "titleZh": "6.7 级地震致锡吉县 2533 座房屋受损",
@@ -778,6 +823,21 @@ window.CATALOG=[
   "summaryVi": "Bộ Môi trường kỷ niệm Ngày Môi trường Thế giới 2026 với chủ đề \"Đã đến lúc hành động vì khí hậu\", Bộ trưởng Jumhur Hidayat kêu gọi biến phân loại rác thành thói quen hằng ngày; Indonesia mỗi năm thải ra khoảng 60 triệu tấn rác, chính phủ đồng thời thúc đẩy phong trào toàn quốc \"ASRI\" và quy định hạn chế nhựa ở địa phương.",
   "words": 123,
   "keys": 15
+ },
+ {
+  "id": "lifting-minyak-2026",
+  "title": "Lifting Minyak hingga Mei 2026 Baru 576 Ribu Barel per Hari",
+  "titleZh": "截至 2026 年 5 月石油提油量仅为每天 57.6 万桶",
+  "titleVi": "Sản lượng dầu khai thác bán được đến tháng 5/2026 mới đạt 576.000 thùng/ngày",
+  "topic": "能源 · 油气",
+  "topicVi": "Năng lượng · Dầu khí",
+  "cat": "energy",
+  "level": "高级",
+  "date": "2026-06-03",
+  "summary": "上游油气特别工作组（SKK Migas）称，截至 2026 年 5 月 31 日石油提油量约为每天 57.62 万桶，低于国家预算设定的 61 万桶目标；天然气产量相对较好，机构希望年底前接近目标。",
+  "summaryVi": "Lực lượng Đặc nhiệm Thượng nguồn Dầu khí (SKK Migas) cho biết tính đến 31/5/2026, sản lượng dầu khai thác bán được khoảng 576.200 thùng/ngày, thấp hơn mục tiêu 610.000 thùng trong ngân sách nhà nước; sản lượng khí khả quan hơn, cơ quan này kỳ vọng đến cuối năm sẽ gần đạt mục tiêu.",
+  "words": 123,
+  "keys": 14
  },
  {
   "id": "padi-april-2026",
@@ -825,6 +885,21 @@ window.CATALOG=[
   "keys": 15
  },
  {
+  "id": "persib-juara-2026",
+  "title": "Persib Bandung Hattrick Juara Super League 2025/2026",
+  "titleZh": "万隆 Persib 三连冠，夺得 2025/2026 赛季超级联赛冠军",
+  "titleVi": "Persib Bandung lần thứ ba liên tiếp vô địch Super League 2025/2026",
+  "topic": "体育 · 足球联赛",
+  "topicVi": "Thể thao · Giải bóng đá",
+  "cat": "sport",
+  "level": "初级",
+  "date": "2026-05-23",
+  "summary": "万隆 Persib 在联赛最后一轮 0:0 战平 Persijap，以 79 分与婆罗洲队同分，凭相互交锋成绩优势夺冠，成为印尼现代联赛史上首支实现三连冠的球队。",
+  "summaryVi": "Persib Bandung hòa Persijap 0-0 ở vòng cuối, bằng 79 điểm với Borneo FC nhưng vô địch nhờ hơn về thành tích đối đầu, trở thành đội đầu tiên trong lịch sử giải vô địch hiện đại Indonesia ba lần liên tiếp đăng quang.",
+  "words": 118,
+  "keys": 13
+ },
+ {
   "id": "bi-rate-mei-2026",
   "title": "BI Naikkan BI-Rate 50 Bps Jadi 5,25%",
   "titleZh": "印尼央行加息 50 个基点至 5.25%",
@@ -853,6 +928,21 @@ window.CATALOG=[
   "summaryVi": "Khảo sát của Hiệp hội Nhà cung cấp Dịch vụ Internet Indonesia (APJII) cho thấy năm 2026 Indonesia có 235.261.078 người dùng Internet, tỷ lệ phổ cập 81,72%; thành thị cao hơn nông thôn, đa số dùng mạng 4–6 giờ mỗi ngày.",
   "words": 83,
   "keys": 13
+ },
+ {
+  "id": "stunting-2026",
+  "title": "Kejar Target Stunting 17,5 Persen, Kemenkes Fokus Cegah Kasus Baru",
+  "titleZh": "为实现发育迟缓率 17.5% 的目标，卫生部重点防止新增病例",
+  "titleVi": "Hướng tới mục tiêu suy dinh dưỡng thấp còi 17,5%, Bộ Y tế tập trung ngăn ca mới",
+  "topic": "健康 · 儿童营养",
+  "topicVi": "Y tế · Dinh dưỡng trẻ em",
+  "cat": "health",
+  "level": "中级",
+  "date": "2026-05-18",
+  "summary": "印尼儿童发育迟缓率为 19.8%，政府定下 2026 年降至 17.5%、2029 年降至 14.2% 的目标。卫生部称 12–24 个月是最关键时期，强调“零新增”，并为孕妇提供多种微量营养素补充剂。",
+  "summaryVi": "Tỷ lệ trẻ suy dinh dưỡng thấp còi ở Indonesia là 19,8%, chính phủ đặt mục tiêu giảm còn 17,5% năm 2026 và 14,2% năm 2029. Bộ Y tế cho biết giai đoạn 12–24 tháng là quan trọng nhất, nhấn mạnh \"không có ca mới\" và cung cấp vi chất dinh dưỡng đa thành phần cho phụ nữ mang thai.",
+  "words": 127,
+  "keys": 12
  },
  {
   "id": "ekonomi-q1-2026",
@@ -928,6 +1018,21 @@ window.CATALOG=[
   "summaryVi": "Mùa về quê dịp Lebaran 2026 có tổng cộng 147,55 triệu người đi lại, ít hơn năm ngoái 4,57%, nhưng số người đi phương tiện công cộng tăng 10,87%.",
   "words": 101,
   "keys": 16
+ },
+ {
+  "id": "pp-tunas-2026",
+  "title": "PP Tunas Berlaku, Anak di Bawah 16 Tahun Dibatasi Akses Medsos",
+  "titleZh": "儿童网络保护条例生效，16 岁以下儿童使用社交媒体受限",
+  "titleVi": "Nghị định PP Tunas có hiệu lực, trẻ dưới 16 tuổi bị hạn chế dùng mạng xã hội",
+  "topic": "科技 · 网络监管",
+  "topicVi": "Công nghệ · Quản lý mạng",
+  "cat": "tech",
+  "level": "中级",
+  "date": "2026-03-28",
+  "summary": "《电子系统治理中的儿童保护条例》（PP Tunas）3 月 28 日正式生效，YouTube、TikTok、Instagram 等 8 个高风险平台须暂停 16 岁以下儿童的账户，并实行更严格的年龄验证；通信与数字部称目的不是禁止儿童使用技术。",
+  "summaryVi": "Nghị định về bảo vệ trẻ em trong quản trị hệ thống điện tử (PP Tunas) chính thức có hiệu lực ngày 28/3, 8 nền tảng rủi ro cao như YouTube, TikTok, Instagram phải tạm dừng tài khoản của trẻ dưới 16 tuổi và xác minh tuổi chặt chẽ hơn; Bộ Truyền thông và Kỹ thuật số cho biết mục đích không phải là cấm trẻ dùng công nghệ.",
+  "words": 134,
+  "keys": 15
  },
  {
   "id": "nyepi-bandara-2026",
