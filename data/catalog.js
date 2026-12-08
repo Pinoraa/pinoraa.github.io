@@ -30,6 +30,21 @@ window.CATALOG=[
   "keys": 36
  },
  {
+  "id": "ka-bandara-bogor-2026",
+  "title": "KA Bandara Soekarno-Hatta Kini Berangkat dari Stasiun Bogor",
+  "titleZh": "苏加诺-哈达机场铁路如今可从茂物站发车",
+  "titleVi": "Tàu sân bay Soekarno-Hatta nay xuất phát từ ga Bogor",
+  "topic": "交通 · 机场铁路",
+  "topicVi": "Giao thông · Đường sắt sân bay",
+  "cat": "transport",
+  "level": "初级",
+  "date": "2026-12-01",
+  "summary": "随着 2026 年新列车运行图实施，苏加诺-哈达机场铁路自 12 月 1 日起延伸到茂物站，每天往返 6 班，全程约 106 分钟；茂物、德波新站到机场推出 8.5 万盾优惠票价，正常票价 13 万盾。",
+  "summaryVi": "Cùng với biểu đồ chạy tàu mới năm 2026, tàu sân bay Soekarno-Hatta từ ngày 1/12 kéo dài đến ga Bogor, mỗi ngày 6 chuyến hai chiều, hành trình khoảng 106 phút; vé khuyến mãi từ Bogor và Depok Baru đến sân bay là 85.000 rupiah, giá thường 130.000 rupiah.",
+  "words": 128,
+  "keys": 12
+ },
+ {
   "id": "inflasi-november-2026",
   "title": "BPS Catat Deflasi 0,04% pada November 2026, Inflasi Tahunan 3,01%",
   "titleZh": "统计局：2026 年 11 月环比通缩 0.04%，同比通胀 3.01%",
@@ -330,6 +345,21 @@ window.CATALOG=[
   "keys": 15
  },
  {
+  "id": "plts-2026",
+  "title": "Kapasitas PLTS Baru 1,5 GW, Jalan Menuju 100 GW Masih Panjang",
+  "titleZh": "太阳能电站装机仅 1.5 吉瓦，迈向 100 吉瓦之路仍漫长",
+  "titleVi": "Công suất điện mặt trời mới đạt 1,5 GW, chặng đường tới 100 GW còn dài",
+  "topic": "能源 · 可再生能源",
+  "topicVi": "Năng lượng · Năng lượng tái tạo",
+  "cat": "energy",
+  "level": "高级",
+  "date": "2026-09-07",
+  "summary": "印尼太阳能协会称，全国太阳能发电装机从 2024 年的 0.9 吉瓦增至 2026 年年中的 1.5 吉瓦；能矿部数据显示上半年新能源在电力结构中占 17.3%，但太阳能只占 0.51%，距离总统提出的 100 吉瓦目标还很远。",
+  "summaryVi": "Hiệp hội Năng lượng Mặt trời Indonesia cho biết công suất điện mặt trời cả nước tăng từ 0,9 GW năm 2024 lên 1,5 GW giữa năm 2026; số liệu Bộ Năng lượng cho thấy năng lượng tái tạo chiếm 17,3% cơ cấu điện nửa đầu năm, nhưng điện mặt trời chỉ 0,51%, còn xa mục tiêu 100 GW mà Tổng thống đề ra.",
+  "words": 117,
+  "keys": 12
+ },
+ {
   "id": "sinabung-2026",
   "title": "Gunung Sinabung Erupsi, Status Naik Jadi Siaga",
   "titleZh": "锡纳朋火山喷发，警戒级别升至“戒备”",
@@ -418,6 +448,36 @@ window.CATALOG=[
   "summaryVi": "Kinh tế Indonesia quý II/2026 tăng 5,29% so với cùng kỳ, thấp hơn mức 5,61% của quý I nhưng cao hơn cùng kỳ năm 2025; cả nửa đầu năm tăng 5,45%, cao nhất trong 5 năm.",
   "words": 121,
   "keys": 12
+ },
+ {
+  "id": "wisman-juni-2026",
+  "title": "Kunjungan Wisman Semester I 2026 Tembus 7,45 Juta, Tertinggi sejak 2020",
+  "titleZh": "2026 年上半年外国游客达 745 万人次，创 2020 年以来新高",
+  "titleVi": "Lượt khách quốc tế nửa đầu 2026 vượt 7,45 triệu, cao nhất kể từ 2020",
+  "topic": "旅游 · 入境游客",
+  "topicVi": "Du lịch · Khách quốc tế",
+  "cat": "tourism",
+  "level": "中级",
+  "date": "2026-08-03",
+  "summary": "印尼统计局公布，2026 年 6 月外国游客 139 万人次，同比下降 2.15%；但 1–6 月累计 745 万人次，增长 5.71%，为 2020 年以来最高。马来西亚、新加坡和澳大利亚游客最多。",
+  "summaryVi": "Cục Thống kê Indonesia công bố tháng 6/2026 có 1,39 triệu lượt khách quốc tế, giảm 2,15% so với cùng kỳ; nhưng lũy kế tháng 1–6 đạt 7,45 triệu lượt, tăng 5,71%, cao nhất kể từ 2020. Khách Malaysia, Singapore và Australia đông nhất.",
+  "words": 104,
+  "keys": 12
+ },
+ {
+  "id": "lelang-5g-2026",
+  "title": "Lelang Frekuensi Rampung, Pemenang Wajib Gelar 5G untuk 51% Penduduk",
+  "titleZh": "频谱拍卖落槌，中标运营商须让 5G 覆盖 51% 人口",
+  "titleVi": "Đấu giá tần số hoàn tất, bên thắng phải phủ 5G cho 51% dân số",
+  "topic": "科技 · 通信",
+  "topicVi": "Công nghệ · Viễn thông",
+  "cat": "tech",
+  "level": "高级",
+  "date": "2026-07-21",
+  "summary": "通信与数字部 7 月 21 日公布 700 MHz 和 2.6 GHz 频段拍卖结果，Telkomsel、Indosat 和 XLSmart 中标；中标方须在第五年让 5G 覆盖至少 51% 的人口，并为 538 个村庄提供 4G 服务。",
+  "summaryVi": "Bộ Truyền thông và Kỹ thuật số ngày 21/7 công bố kết quả đấu giá băng tần 700 MHz và 2,6 GHz, Telkomsel, Indosat và XLSmart trúng thầu; bên thắng phải phủ sóng 5G tối thiểu 51% dân số vào năm thứ năm và cung cấp 4G cho 538 làng.",
+  "words": 120,
+  "keys": 14
  },
  {
   "id": "b50-biodiesel-2026",
@@ -555,6 +615,36 @@ window.CATALOG=[
   "keys": 12
  },
  {
+  "id": "padi-april-2026",
+  "title": "Produksi Padi April 2026 Anjlok 16%, BPS Ingatkan Risiko El Nino",
+  "titleZh": "2026 年 4 月稻谷产量骤降 16%，统计局提醒厄尔尼诺风险",
+  "titleVi": "Sản lượng lúa tháng 4/2026 giảm mạnh 16%, BPS cảnh báo nguy cơ El Nino",
+  "topic": "农业 · 粮食生产",
+  "topicVi": "Nông nghiệp · Sản xuất lương thực",
+  "cat": "agri",
+  "level": "中级",
+  "date": "2026-06-02",
+  "summary": "印尼统计局公布，2026 年 4 月全国稻谷收获面积 140 万公顷，同比减少 15.47%，稻谷产量 763 万吨干谷，下降 16.03%；1–4 月累计仍小幅增长，但 1–7 月预计下降，厄尔尼诺是风险之一。",
+  "summaryVi": "Cục Thống kê Indonesia công bố diện tích thu hoạch lúa tháng 4/2026 là 1,40 triệu ha, giảm 15,47% so với cùng kỳ, sản lượng lúa 7,63 triệu tấn thóc khô, giảm 16,03%; lũy kế tháng 1–4 vẫn tăng nhẹ, nhưng tháng 1–7 dự kiến giảm, El Nino là một rủi ro.",
+  "words": 118,
+  "keys": 10
+ },
+ {
+  "id": "tka-sd-smp-2026",
+  "title": "Hasil TKA SD dan SMP 2026 Diumumkan, Nilai Matematika Masih Rendah",
+  "titleZh": "2026 年中小学学业能力测试成绩公布，数学分数仍偏低",
+  "titleVi": "Công bố kết quả kỳ thi TKA tiểu học và THCS 2026, điểm Toán vẫn thấp",
+  "topic": "教育 · 考试",
+  "topicVi": "Giáo dục · Thi cử",
+  "cat": "edu",
+  "level": "初级",
+  "date": "2026-05-26",
+  "summary": "初中等教育部 5 月 26 日公布小学和初中学业能力测试（TKA）成绩，学生通过学校领取成绩证书；印尼语平均分约 60 分，数学约 40 分。教育部强调成绩不用于给学校贴标签或排名。",
+  "summaryVi": "Bộ Giáo dục Tiểu học và Trung học công bố kết quả kỳ thi Năng lực Học thuật (TKA) bậc tiểu học và THCS ngày 26/5, học sinh nhận giấy chứng nhận kết quả qua trường; điểm trung bình tiếng Indonesia khoảng 60, Toán khoảng 40. Bộ nhấn mạnh kết quả không dùng để dán nhãn hay xếp hạng trường.",
+  "words": 110,
+  "keys": 13
+ },
+ {
   "id": "snbt-2026",
   "title": "256.369 Peserta Lolos UTBK-SNBT 2026",
   "titleZh": "2026 年全国统考录取 256,369 人",
@@ -658,6 +748,21 @@ window.CATALOG=[
   "summaryVi": "Trong ngày Nyepi (Ngày Im lặng) ở Bali, sân bay quốc tế Ngurah Rai đóng cửa 24 giờ từ 6 giờ sáng ngày 19/3, 440 chuyến bay thương mại thường lệ ngừng hoạt động, 19 máy bay ở lại qua đêm tại sân bay.",
   "words": 113,
   "keys": 13
+ },
+ {
+  "id": "campak-2026",
+  "title": "Kasus Campak Masih Tinggi, Kemenkes Gelar Imunisasi Kejar di 102 Daerah",
+  "titleZh": "麻疹病例仍多，卫生部在 102 个县市开展补种疫苗",
+  "titleVi": "Ca sởi vẫn cao, Bộ Y tế tổ chức tiêm vét tại 102 địa phương",
+  "topic": "医疗 · 传染病",
+  "topicVi": "Y tế · Bệnh truyền nhiễm",
+  "cat": "health",
+  "level": "中级",
+  "date": "2026-03-12",
+  "summary": "截至 2026 年第 8 周，印尼记录麻疹疑似病例 10,453 例、确诊 8,372 例、死亡 6 例，45 起暴发分布在 11 个省；卫生部在 102 个县市为 9–59 个月儿童补种麻疹风疹疫苗，目标接种率 95%。",
+  "summaryVi": "Tính đến tuần thứ 8 năm 2026, Indonesia ghi nhận 10.453 ca nghi sởi, 8.372 ca xác nhận và 6 ca tử vong, 45 ổ dịch ở 11 tỉnh; Bộ Y tế tiêm vét vắc-xin sởi – rubella cho trẻ 9–59 tháng tuổi tại 102 huyện/thành phố, mục tiêu tỷ lệ tiêm chủng 95%.",
+  "words": 107,
+  "keys": 12
  },
  {
   "id": "thr-2026",
