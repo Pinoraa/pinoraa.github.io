@@ -165,6 +165,21 @@ window.CATALOG=[
   "keys": 17
  },
  {
+  "id": "pinjol-2026",
+  "title": "Utang Pinjol Tembus Rp106,48 Triliun, Kredit Macet Lampaui Batas Aman",
+  "titleZh": "网贷余额达 106.48 万亿盾，坏账率突破安全线",
+  "titleVi": "Dư nợ vay trực tuyến đạt 106.480 tỷ rupiah, nợ xấu vượt ngưỡng an toàn",
+  "topic": "金融 · 网络借贷",
+  "topicVi": "Tài chính · Cho vay trực tuyến",
+  "cat": "fin",
+  "level": "高级",
+  "date": "2026-11-05",
+  "summary": "金融服务管理局称，截至 2026 年 9 月网络借贷余额为 106.48 万亿盾，同比增长 17.02%，但逾期 90 天以上的坏账率（TWP90）升至 5.36%，超过 5% 的安全线；19–34 岁借款人在坏账中占比最大。",
+  "summaryVi": "Cơ quan Dịch vụ Tài chính cho biết đến tháng 9/2026 dư nợ cho vay trực tuyến là 106.480 tỷ rupiah, tăng 17,02% so với cùng kỳ, nhưng tỷ lệ nợ quá hạn trên 90 ngày (TWP90) tăng lên 5,36%, vượt ngưỡng an toàn 5%; người vay 19–34 tuổi chiếm tỷ trọng lớn nhất trong nợ xấu.",
+  "words": 101,
+  "keys": 12
+ },
+ {
   "id": "pengangguran-agustus-2026",
   "title": "Pengangguran Turun Jadi 7,38 Juta Orang, Pekerja Informal Naik",
   "titleZh": "失业人数降至 738 万，非正规就业增加",
@@ -240,6 +255,21 @@ window.CATALOG=[
   "keys": 18
  },
  {
+  "id": "jrf-2026",
+  "title": "Jakarta Running Festival 2026 Diikuti 37 Ribu Pelari dari 48 Negara",
+  "titleZh": "2026 年雅加达跑步节吸引来自 48 个国家的 3.7 万名跑者",
+  "titleVi": "Lễ hội chạy bộ Jakarta 2026 thu hút 37.000 vận động viên từ 48 quốc gia",
+  "topic": "体育 · 路跑",
+  "topicVi": "Thể thao · Chạy bộ",
+  "cat": "sport",
+  "level": "初级",
+  "date": "2026-10-23",
+  "summary": "2026 年雅加达跑步节 10 月 22–25 日在塞纳扬举行，参赛者超过 3.7 万人，比去年的 2.7 万人大增；半程马拉松首次获得世界田联金标认证，赛事还带动酒店、餐饮和中小微企业生意。",
+  "summaryVi": "Lễ hội chạy bộ Jakarta 2026 diễn ra từ 22 đến 25/10 tại Senayan, với hơn 37.000 người tham gia, tăng mạnh so với 27.000 năm ngoái; cự ly bán marathon lần đầu đạt Nhãn Vàng của Điền kinh Thế giới, sự kiện còn kéo theo doanh thu khách sạn, ăn uống và doanh nghiệp nhỏ.",
+  "words": 132,
+  "keys": 13
+ },
+ {
   "id": "data-center-2026",
   "title": "Kapasitas Data Center RI Baru 580 MW, Tertinggal dari Malaysia",
   "titleZh": "印尼数据中心容量仅 580 兆瓦，落后于马来西亚",
@@ -283,6 +313,21 @@ window.CATALOG=[
   "summaryVi": "Ba quý đầu năm 2026, vốn đầu tư thực hiện tại Indonesia đạt 1.539,2 nghìn tỷ rupiah, hoàn thành 75,4% mục tiêu cả năm; riêng quý III, đầu tư vào lĩnh vực hạ nguồn hóa tăng 19,4% so với cùng kỳ.",
   "words": 160,
   "keys": 18
+ },
+ {
+  "id": "phk-2026",
+  "title": "PHK Hantui Industri Padat Karya, 63.789 Pekerja Terdampak hingga September",
+  "titleZh": "裁员阴影笼罩劳动密集型产业，截至 9 月已有 63,789 名工人受影响",
+  "titleVi": "Sa thải bao trùm ngành thâm dụng lao động, 63.789 người bị ảnh hưởng đến tháng 9",
+  "topic": "工业 · 就业",
+  "topicVi": "Công nghiệp · Việc làm",
+  "cat": "industry",
+  "level": "高级",
+  "date": "2026-10-14",
+  "summary": "人力部统计，2026 年 1–9 月通过失业保障系统登记被裁员的工人有 63,789 人，西爪哇最多；出口导向的纺织、服装和制鞋业受国际需求下滑冲击最大，上游纺织品产量上半年下降约 5%。",
+  "summaryVi": "Bộ Nhân lực thống kê từ tháng 1 đến tháng 9/2026 có 63.789 lao động đăng ký bị sa thải qua hệ thống bảo hiểm mất việc, nhiều nhất ở Tây Java; ngành dệt, may và giày dép hướng xuất khẩu chịu tác động nặng nhất do nhu cầu quốc tế giảm, sản lượng dệt thượng nguồn nửa đầu năm giảm khoảng 5%.",
+  "words": 109,
+  "keys": 10
  },
  {
   "id": "motogp-mandalika-2026",
@@ -420,6 +465,21 @@ window.CATALOG=[
   "keys": 14
  },
  {
+  "id": "dieng-2026",
+  "title": "Dieng Culture Festival 2026 Usung Tema 'Spirit of Harmony'",
+  "titleZh": "2026 年迪昂文化节以“和谐精神”为主题",
+  "titleVi": "Lễ hội Văn hóa Dieng 2026 mang chủ đề \"Tinh thần hòa hợp\"",
+  "topic": "旅游 · 文化节庆",
+  "topicVi": "Du lịch · Lễ hội văn hóa",
+  "cat": "tourism",
+  "level": "中级",
+  "date": "2026-08-28",
+  "summary": "第 16 届迪昂文化节 8 月 28 日至 30 日在中爪哇班查尔内加拉县迪昂高原举行，节目包括“云上爵士”音乐会、天灯节和传统民俗活动；节前当地住宿入住率已达约 95%，旅游部称其为国家重点旅游活动。",
+  "summaryVi": "Lễ hội Văn hóa Dieng lần thứ 16 diễn ra từ 28 đến 30/8 tại cao nguyên Dieng, huyện Banjarnegara, Trung Java, với hòa nhạc \"Jazz trên mây\", lễ hội đèn trời và các hoạt động dân gian; trước lễ hội, công suất phòng nghỉ địa phương đã đạt khoảng 95%, Bộ Du lịch coi đây là sự kiện du lịch trọng điểm quốc gia.",
+  "words": 118,
+  "keys": 12
+ },
+ {
   "id": "pacu-jalur-2026",
   "title": "204 Jalur Berebut Gelar di Festival Pacu Jalur 2026",
   "titleZh": "204 条长舟角逐 2026 年“长舟竞渡节”",
@@ -493,6 +553,21 @@ window.CATALOG=[
   "summaryVi": "Cục Thống kê Indonesia công bố tháng 6/2026 có 1,39 triệu lượt khách quốc tế, giảm 2,15% so với cùng kỳ; nhưng lũy kế tháng 1–6 đạt 7,45 triệu lượt, tăng 5,71%, cao nhất kể từ 2020. Khách Malaysia, Singapore và Australia đông nhất.",
   "words": 104,
   "keys": 12
+ },
+ {
+  "id": "sawit-b50-2026",
+  "title": "B50 Serap Lebih Banyak CPO, GAPKI Prediksi Ekspor Sawit Menyusut",
+  "titleZh": "B50 消耗更多毛棕榈油，棕榈油协会预计出口将减少",
+  "titleVi": "B50 hấp thụ nhiều dầu cọ thô hơn, GAPKI dự báo xuất khẩu dầu cọ giảm",
+  "topic": "贸易 · 棕榈油",
+  "topicVi": "Thương mại · Dầu cọ",
+  "cat": "trade",
+  "level": "高级",
+  "date": "2026-08-03",
+  "summary": "印尼棕榈油企业联合会（GAPKI）预计，由于 B50 生物柴油强制政策增加国内消耗、而产量增长不足 2%，2026 年棕榈油出口量将减少；上半年毛棕榈油均价为每吨 1432 美元，预计价格将保持高位。",
+  "summaryVi": "Liên hiệp Doanh nghiệp Dầu cọ Indonesia (GAPKI) dự báo do chính sách bắt buộc diesel sinh học B50 làm tăng tiêu thụ trong nước trong khi sản lượng tăng chưa đến 2%, lượng xuất khẩu dầu cọ năm 2026 sẽ giảm; giá dầu cọ thô trung bình nửa đầu năm là 1.432 USD/tấn và dự kiến duy trì ở mức cao.",
+  "words": 119,
+  "keys": 14
  },
  {
   "id": "lelang-5g-2026",
@@ -615,6 +690,21 @@ window.CATALOG=[
   "keys": 12
  },
  {
+  "id": "film-jangan-buang-ibu",
+  "title": "'Jangan Buang Ibu' Tembus 2 Juta Penonton, Film Keluarga Bersaing dengan Horor",
+  "titleZh": "《别抛弃母亲》观影人次破 200 万，家庭片与恐怖片同台竞争",
+  "titleVi": "Phim \"Jangan Buang Ibu\" vượt 2 triệu lượt xem, phim gia đình cạnh tranh với phim kinh dị",
+  "topic": "文化 · 电影",
+  "topicVi": "Văn hóa · Điện ảnh",
+  "cat": "culture",
+  "level": "初级",
+  "date": "2026-07-07",
+  "summary": "家庭剧情片《别抛弃母亲》上映不到两周观影人次突破 218 万，跻身 2026 年印尼本土票房前五；今年上半年恐怖片依然主导影院，《Danur》终章以 360 多万人次领跑。",
+  "summaryVi": "Phim chính kịch gia đình \"Jangan Buang Ibu\" chưa đầy hai tuần đã vượt 2,18 triệu lượt xem, lọt top 5 phim Indonesia ăn khách nhất năm 2026; nửa đầu năm nay phim kinh dị vẫn chiếm ưu thế, phần cuối \"Danur\" dẫn đầu với hơn 3,6 triệu lượt.",
+  "words": 112,
+  "keys": 14
+ },
+ {
   "id": "stok-beras-2026",
   "title": "Stok Beras Bulog Tembus 5,18 Juta Ton, Tertinggi Sepanjang Sejarah",
   "titleZh": "国家粮食局大米库存突破 518 万吨，创历史新高",
@@ -673,6 +763,21 @@ window.CATALOG=[
   "summaryVi": "Giải cầu lông Indonesia Open 2026 khép lại ngày 7/6, hai đại diện Indonesia vào chung kết đều thua: Jonatan Christie thua Victor Lai của Canada, đôi nam Raymond/Joaquin về nhì; An Se Young bảo vệ thành công ngôi vô địch đơn nữ.",
   "words": 122,
   "keys": 12
+ },
+ {
+  "id": "hari-lingkungan-2026",
+  "title": "Hari Lingkungan Hidup 2026: Saatnya Bekerja untuk Iklim, Mulai dari Pilah Sampah",
+  "titleZh": "2026 年世界环境日：为气候行动起来，从垃圾分类做起",
+  "titleVi": "Ngày Môi trường 2026: Đã đến lúc hành động vì khí hậu, bắt đầu từ phân loại rác",
+  "topic": "环境 · 垃圾治理",
+  "topicVi": "Môi trường · Quản lý rác thải",
+  "cat": "env",
+  "level": "中级",
+  "date": "2026-06-06",
+  "summary": "环境部以“为气候行动起来”为主题纪念 2026 年世界环境日，部长 Jumhur Hidayat 呼吁把垃圾分类变成日常习惯；印尼每年产生约 6000 万吨垃圾，政府同时推动全国“ASRI”运动和地方限塑法规。",
+  "summaryVi": "Bộ Môi trường kỷ niệm Ngày Môi trường Thế giới 2026 với chủ đề \"Đã đến lúc hành động vì khí hậu\", Bộ trưởng Jumhur Hidayat kêu gọi biến phân loại rác thành thói quen hằng ngày; Indonesia mỗi năm thải ra khoảng 60 triệu tấn rác, chính phủ đồng thời thúc đẩy phong trào toàn quốc \"ASRI\" và quy định hạn chế nhựa ở địa phương.",
+  "words": 123,
+  "keys": 15
  },
  {
   "id": "padi-april-2026",
