@@ -30,6 +30,36 @@ window.CATALOG=[
   "keys": 36
  },
  {
+  "id": "inflasi-november-2026",
+  "title": "BPS Catat Deflasi 0,04% pada November 2026, Inflasi Tahunan 3,01%",
+  "titleZh": "统计局：2026 年 11 月环比通缩 0.04%，同比通胀 3.01%",
+  "titleVi": "BPS: Tháng 11/2026 giảm phát 0,04% so với tháng trước, lạm phát năm 3,01%",
+  "topic": "宏观经济 · 通胀",
+  "topicVi": "Kinh tế vĩ mô · Lạm phát",
+  "cat": "econ",
+  "level": "高级",
+  "date": "2026-12-01",
+  "summary": "2026 年 11 月印尼消费者价格指数环比下降 0.04%，主要因鸡肉、鸡蛋、辣椒降价；同比通胀为 3.01%，高于去年同期，食品饮料烟草是最大推手，北苏拉威西通胀最高。",
+  "summaryVi": "Tháng 11/2026, chỉ số giá tiêu dùng của Indonesia giảm 0,04% so với tháng trước, chủ yếu do giá thịt gà, trứng và ớt giảm; lạm phát so với cùng kỳ là 3,01%, cao hơn năm trước, nhóm thực phẩm – đồ uống – thuốc lá đóng góp nhiều nhất, Bắc Sulawesi có lạm phát cao nhất.",
+  "words": 119,
+  "keys": 14
+ },
+ {
+  "id": "bbm-desember-2026",
+  "title": "Harga BBM Pertamina 1 Desember 2026 Tidak Berubah",
+  "titleZh": "2026 年 12 月 1 日国油燃油价格保持不变",
+  "titleVi": "Giá nhiên liệu của Pertamina ngày 1/12/2026 không đổi",
+  "topic": "能源 · 油价",
+  "topicVi": "Năng lượng · Giá xăng dầu",
+  "cat": "energy",
+  "level": "初级",
+  "date": "2026-12-01",
+  "summary": "印尼国家石油公司 12 月 1 日继续冻结所有燃油价格：Pertalite 每升 1 万盾，生物柴油 6800 盾，爪哇地区 Pertamax 每升 15,950 盾；价格自 9 月 2 日调整后一直未变。",
+  "summaryVi": "Ngày 1/12, Pertamina tiếp tục giữ nguyên giá mọi loại nhiên liệu: Pertalite 10.000 rupiah/lít, Biosolar 6.800 rupiah, Pertamax ở Java 15.950 rupiah/lít; giá không đổi kể từ lần điều chỉnh ngày 2/9.",
+  "words": 112,
+  "keys": 8
+ },
+ {
   "id": "nataru-2026",
   "title": "127,78 Juta Orang Diprediksi Bepergian saat Libur Nataru 2026/2027",
   "titleZh": "预计 1.2778 亿人在 2026/2027 圣诞新年假期出行",
@@ -118,6 +148,36 @@ window.CATALOG=[
   "summaryVi": "Ngân hàng Trung ương Indonesia cho biết QRIS đã có hơn 70 triệu người dùng, 49 triệu điểm bán chấp nhận và tổng cộng hơn 20 tỷ giao dịch; đồng thời nhắc nhở phòng tránh lừa đảo trên môi trường số.",
   "words": 98,
   "keys": 17
+ },
+ {
+  "id": "pengangguran-agustus-2026",
+  "title": "Pengangguran Turun Jadi 7,38 Juta Orang, Pekerja Informal Naik",
+  "titleZh": "失业人数降至 738 万，非正规就业增加",
+  "titleVi": "Số người thất nghiệp giảm còn 7,38 triệu, lao động phi chính thức tăng",
+  "topic": "就业 · 失业率",
+  "topicVi": "Việc làm · Tỷ lệ thất nghiệp",
+  "cat": "society",
+  "level": "中级",
+  "date": "2026-11-05",
+  "summary": "印尼统计局公布，2026 年 8 月公开失业率为 4.75%，低于上年同期的 4.85%，失业人数 738 万；但就业改善主要来自非正规部门，半失业率上升，三分之一劳动者只有小学及以下学历。",
+  "summaryVi": "Cục Thống kê Indonesia công bố tỷ lệ thất nghiệp mở tháng 8/2026 là 4,75%, thấp hơn mức 4,85% cùng kỳ năm trước, với 7,38 triệu người thất nghiệp; nhưng cải thiện chủ yếu đến từ khu vực phi chính thức, tỷ lệ thiếu việc làm tăng, một phần ba lao động chỉ học hết tiểu học trở xuống.",
+  "words": 104,
+  "keys": 10
+ },
+ {
+  "id": "krl-oktober-2026",
+  "title": "Penumpang KRL Jabodetabek Tembus 303,7 Juta hingga Oktober 2026",
+  "titleZh": "截至 2026 年 10 月大雅加达通勤电车乘客突破 3.037 亿人次",
+  "titleVi": "Hành khách tàu điện KRL Jabodetabek vượt 303,7 triệu lượt tính đến tháng 10/2026",
+  "topic": "交通 · 通勤电车",
+  "topicVi": "Giao thông · Tàu điện ngoại ô",
+  "cat": "transport",
+  "level": "初级",
+  "date": "2026-11-04",
+  "summary": "大雅加达地区通勤电车（KRL）2026 年 1–10 月运送乘客 303,792,024 人次，同比增长 5.7%；10 月单月 3231 万人次，茂物线最拥挤；公司正延长茂物站站台以开行 12 节编组列车。",
+  "summaryVi": "Tàu điện ngoại ô KRL vùng Jabodetabek từ tháng 1 đến tháng 10/2026 chở 303.792.024 lượt khách, tăng 5,7%; riêng tháng 10 là 32,31 triệu lượt, tuyến Bogor đông nhất; công ty đang kéo dài sân ga Bogor để chạy đoàn tàu 12 toa.",
+  "words": 104,
+  "keys": 10
  },
  {
   "id": "wisman-september-2026",
@@ -270,6 +330,21 @@ window.CATALOG=[
   "keys": 15
  },
  {
+  "id": "sinabung-2026",
+  "title": "Gunung Sinabung Erupsi, Status Naik Jadi Siaga",
+  "titleZh": "锡纳朋火山喷发，警戒级别升至“戒备”",
+  "titleVi": "Núi lửa Sinabung phun trào, cảnh báo nâng lên mức \"Sẵn sàng\"",
+  "topic": "灾害 · 火山",
+  "topicVi": "Thiên tai · Núi lửa",
+  "cat": "env",
+  "level": "中级",
+  "date": "2026-08-31",
+  "summary": "北苏门答腊卡罗县的锡纳朋火山 8 月 31 日中午喷发，火山灰柱高约 3500 米，火山和地质灾害减灾中心随即把警戒级别从二级“警惕”升至三级“戒备”，615 名村民撤离，3 公里内禁止活动。",
+  "summaryVi": "Núi lửa Sinabung ở huyện Karo, Bắc Sumatra phun trào trưa 31/8, cột tro cao khoảng 3.500 m; Trung tâm Núi lửa và Giảm nhẹ Thiên tai Địa chất lập tức nâng cảnh báo từ cấp II lên cấp III, 615 người dân sơ tán, cấm hoạt động trong bán kính 3 km.",
+  "words": 113,
+  "keys": 15
+ },
+ {
   "id": "karhutla-agustus-2026",
   "title": "Karhutla Meluas, Titik Panas Tembus 20 Ribu",
   "titleZh": "森林和土地火灾蔓延，热点突破 2 万个",
@@ -285,6 +360,21 @@ window.CATALOG=[
   "keys": 14
  },
  {
+  "id": "pacu-jalur-2026",
+  "title": "204 Jalur Berebut Gelar di Festival Pacu Jalur 2026",
+  "titleZh": "204 条长舟角逐 2026 年“长舟竞渡节”",
+  "titleVi": "204 thuyền dài tranh tài tại Lễ hội đua thuyền Pacu Jalur 2026",
+  "topic": "文化 · 传统节庆",
+  "topicVi": "Văn hóa · Lễ hội truyền thống",
+  "cat": "culture",
+  "level": "中级",
+  "date": "2026-08-19",
+  "summary": "廖内省关丹辛京县的“长舟竞渡节”（Pacu Jalur）于 8 月 19 日至 23 日举行，来自廖内、占碑和西苏门答腊的 204 条长舟参赛；这项始于 17 世纪的传统因网络走红吸引大量游客，带动当地经济。",
+  "summaryVi": "Lễ hội đua thuyền dài Pacu Jalur ở huyện Kuantan Singingi, tỉnh Riau diễn ra từ 19 đến 23/8 với 204 thuyền từ Riau, Jambi và Tây Sumatra; truyền thống có từ thế kỷ 17 này nhờ nổi tiếng trên mạng đã thu hút đông du khách, thúc đẩy kinh tế địa phương.",
+  "words": 111,
+  "keys": 14
+ },
+ {
   "id": "giias-2026",
   "title": "GIIAS 2026 Gaet 496.378 Pengunjung, Test Drive Melonjak 30%",
   "titleZh": "2026 年印尼国际车展吸引 49.6 万人次，试驾激增 30%",
@@ -297,6 +387,21 @@ window.CATALOG=[
   "summary": "2026 年印尼国际车展（GIIAS）在丹格朗 ICE BSD 举办 11 天，访客 496,378 人次；试驾超过 2.6 万次，比上年增长 30%；37 款新车发布，68 个品牌参展。",
   "summaryVi": "Triển lãm ô tô quốc tế GIIAS 2026 diễn ra 11 ngày tại ICE BSD, Tangerang, đón 496.378 lượt khách; hơn 26.000 lượt lái thử, tăng 30%; 37 mẫu xe mới ra mắt, 68 thương hiệu tham gia.",
   "words": 88,
+  "keys": 10
+ },
+ {
+  "id": "piala-aff-2026",
+  "title": "Ditahan Singapura 1-1, Timnas Indonesia Tersingkir dari Piala AFF 2026",
+  "titleZh": "1:1 被新加坡逼平，印尼国家队无缘 2026 年东南亚杯四强",
+  "titleVi": "Hòa Singapore 1-1, tuyển Indonesia bị loại khỏi AFF Cup 2026",
+  "topic": "体育 · 足球",
+  "topicVi": "Thể thao · Bóng đá",
+  "cat": "sport",
+  "level": "中级",
+  "date": "2026-08-07",
+  "summary": "2026 年东南亚杯小组赛末轮，印尼与新加坡 1:1 战平，以 A 组第三出局；此前 0:3 负于越南。足协主席表示将进行评估，有观察人士认为主帅 Herdman 的主要考核目标是亚洲杯。",
+  "summaryVi": "Ở lượt cuối vòng bảng AFF Cup 2026, Indonesia hòa Singapore 1-1 và bị loại với vị trí thứ ba bảng A; trước đó thua Việt Nam 0-3. Chủ tịch PSSI cho biết sẽ đánh giá lại, có nhà quan sát cho rằng thước đo chính của HLV Herdman là Asian Cup.",
+  "words": 116,
   "keys": 10
  },
  {
@@ -433,6 +538,21 @@ window.CATALOG=[
   "summaryVi": "Ngày 16/6/2026, trận động đất 6,7 độ xảy ra ở Trung Sulawesi, kèm hơn một nghìn dư chấn; BNPB thống kê 2.533 ngôi nhà ở huyện Sigi bị hư hại, cùng 110 cơ sở thờ tự.",
   "words": 97,
   "keys": 13
+ },
+ {
+  "id": "indonesia-open-2026",
+  "title": "Indonesia Open 2026: Tuan Rumah Tanpa Gelar, Istora Tetap Meriah",
+  "titleZh": "2026 年印尼羽毛球公开赛：东道主颗粒无收，体育馆依然热闹",
+  "titleVi": "Indonesia Open 2026: chủ nhà trắng tay, nhà thi đấu Istora vẫn sôi động",
+  "topic": "体育 · 羽毛球",
+  "topicVi": "Thể thao · Cầu lông",
+  "cat": "sport",
+  "level": "初级",
+  "date": "2026-06-07",
+  "summary": "2026 年印尼羽毛球公开赛 6 月 7 日落幕，印尼两名决赛选手均告负：克里斯蒂输给加拿大的 Victor Lai，男双 Raymond/Joaquin 获亚军；安洗莹卫冕女单冠军。",
+  "summaryVi": "Giải cầu lông Indonesia Open 2026 khép lại ngày 7/6, hai đại diện Indonesia vào chung kết đều thua: Jonatan Christie thua Victor Lai của Canada, đôi nam Raymond/Joaquin về nhì; An Se Young bảo vệ thành công ngôi vô địch đơn nữ.",
+  "words": 122,
+  "keys": 12
  },
  {
   "id": "snbt-2026",
