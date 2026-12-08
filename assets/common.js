@@ -22,6 +22,13 @@
     return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
   }
   function okSet(v) { LS.set('yxbj-ok', v); }
+  /* Recently read: [{id, t: last opened (ms), p: furthest read %, y: last scroll position 0–1}] */
+  function recGet() {
+    var v = LS.get('yxbj-recent', []);
+    if (!Array.isArray(v)) return [];
+    return v.filter(function (x) { return x && typeof x.id === 'string' && typeof x.t === 'number'; });
+  }
+  function recSet(v) { LS.set('yxbj-recent', v.slice(0, 20)); }
 
   /* Speech: only offered when the browser has an Indonesian voice. */
   var voice = null, waiting = [];
@@ -81,6 +88,6 @@
   }
   document.addEventListener('DOMContentLoaded', footer);
 
-  window.Y = { $: $, esc: esc, LS: LS, nbGet: nbGet, nbSet: nbSet, okGet: okGet, okSet: okSet,
+  window.Y = { $: $, esc: esc, LS: LS, nbGet: nbGet, nbSet: nbSet, okGet: okGet, okSet: okSet, recGet: recGet, recSet: recSet,
     onVoice: onVoice, speak: speak, stop: stop, toast: toast };
 })();

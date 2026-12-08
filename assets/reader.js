@@ -114,6 +114,35 @@
     R.innerHTML = h;
     wireTools();
     drawVocab(); drawNB();
+    track(a.id);
+  }
+  /* ---------- recently read (shown on the home page) ---------- */
+  function track(aid) {
+    var list = Y.recGet(), old = null;
+    list = list.filter(function (x) { if (x.id === aid) { old = x; return false; } return true; });
+    var e = { id: aid, t: Date.now(), p: old ? old.p || 0 : 0, y: old ? old.y || 0 : 0 };
+    list.unshift(e); Y.recSet(list);
+    var resume = false;
+    try { resume = new URLSearchParams(location.search).get('resume') === '1'; } catch (er) {}
+    if (resume && e.y > 0.02) {
+      setTimeout(function () {
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (max > 0) window.scrollTo(0, Math.round(e.y * max));
+      }, 60);
+    }
+    var tm = 0;
+    function save() {
+      tm = 0;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var y = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 1;
+      e.y = y; e.p = Math.max(e.p || 0, Math.round(y * 100));
+      var l = Y.recGet().filter(function (x) { return x.id !== aid; });
+      l.unshift(e); Y.recSet(l);
+    }
+    var moved = false;
+    window.addEventListener('scroll', function () { moved = true; if (!tm) tm = setTimeout(save, 400); }, { passive: true });
+    window.addEventListener('pagehide', function () { if (moved) save(); });
+    setTimeout(function () { if (document.documentElement.scrollHeight <= window.innerHeight + 4) save(); }, 800);
   }
   function prevNext(cur) {
     var i = -1;
