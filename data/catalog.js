@@ -240,6 +240,21 @@ window.CATALOG=[
   "keys": 18
  },
  {
+  "id": "data-center-2026",
+  "title": "Kapasitas Data Center RI Baru 580 MW, Tertinggal dari Malaysia",
+  "titleZh": "印尼数据中心容量仅 580 兆瓦，落后于马来西亚",
+  "titleVi": "Công suất trung tâm dữ liệu Indonesia mới 580 MW, tụt sau Malaysia",
+  "topic": "科技 · 数据中心",
+  "topicVi": "Công nghệ · Trung tâm dữ liệu",
+  "cat": "tech",
+  "level": "高级",
+  "date": "2026-10-22",
+  "summary": "通信与数字部副部长 Nezar Patria 说，印尼数据中心容量约 580 兆瓦，远低于马来西亚的 3 吉瓦；政府目标是 2027–2028 年提升到 1.3 吉瓦，并推动数据中心投资向东部地区分布。",
+  "summaryVi": "Thứ trưởng Truyền thông và Kỹ thuật số Nezar Patria cho biết công suất trung tâm dữ liệu của Indonesia khoảng 580 MW, thấp xa so với 3 GW của Malaysia; chính phủ đặt mục tiêu nâng lên 1,3 GW vào 2027–2028 và thúc đẩy đầu tư trung tâm dữ liệu dàn trải về phía đông.",
+  "words": 113,
+  "keys": 15
+ },
+ {
   "id": "cek-kesehatan-gratis-2026",
   "title": "Kemenkes: 109 Juta Warga Ikuti Cek Kesehatan Gratis",
   "titleZh": "卫生部：1.09 亿人参加免费体检",
@@ -373,6 +388,21 @@ window.CATALOG=[
   "summaryVi": "Núi lửa Sinabung ở huyện Karo, Bắc Sumatra phun trào trưa 31/8, cột tro cao khoảng 3.500 m; Trung tâm Núi lửa và Giảm nhẹ Thiên tai Địa chất lập tức nâng cảnh báo từ cấp II lên cấp III, 615 người dân sơ tán, cấm hoạt động trong bán kính 3 km.",
   "words": 113,
   "keys": 15
+ },
+ {
+  "id": "labuan-bajo-2026",
+  "title": "Pascagempa Flores, Wisata Labuan Bajo Tetap Ramai",
+  "titleZh": "弗洛雷斯地震后，纳闽巴焦旅游依旧火热",
+  "titleVi": "Sau động đất Flores, du lịch Labuan Bajo vẫn đông khách",
+  "topic": "旅游 · 目的地",
+  "topicVi": "Du lịch · Điểm đến",
+  "cat": "tourism",
+  "level": "中级",
+  "date": "2026-08-30",
+  "summary": "8 月 15 日弗洛雷斯岛发生 7.7 级地震后，纳闽巴焦旅游活动基本正常：西曼加莱县长称震后记录 2854 班次船只出发、32,692 人次游客出行，科莫多机场照常运营，旅游部提醒游客注意安全。",
+  "summaryVi": "Sau trận động đất 7,7 độ ở đảo Flores ngày 15/8, hoạt động du lịch tại Labuan Bajo về cơ bản bình thường: Huyện trưởng Tây Manggarai cho biết sau động đất ghi nhận 2.854 chuyến tàu xuất phát và 32.692 lượt du khách di chuyển, sân bay Komodo hoạt động bình thường, Bộ Du lịch nhắc du khách chú ý an toàn.",
+  "words": 98,
+  "keys": 14
  },
  {
   "id": "karhutla-agustus-2026",
@@ -510,6 +540,21 @@ window.CATALOG=[
   "keys": 12
  },
  {
+  "id": "mpls-2026",
+  "title": "Tahun Ajaran Baru Dimulai, MPLS 2026 Wajib Bebas Perpeloncoan",
+  "titleZh": "新学年开学，2026 年新生入学适应周禁止欺凌式迎新",
+  "titleVi": "Năm học mới bắt đầu, tuần làm quen trường học 2026 phải không có \"ma cũ bắt nạt ma mới\"",
+  "topic": "教育 · 开学",
+  "topicVi": "Giáo dục · Khai giảng",
+  "cat": "edu",
+  "level": "初级",
+  "date": "2026-07-13",
+  "summary": "2026/2027 学年 7 月 13 日开学，全国新生参加为期五天的“学校环境认识期”（MPLS）。今年推行“友善 MPLS”，严禁欺凌式迎新；初中等教育部长 Abdul Mu'ti 强调这不只是走过场的仪式。",
+  "summaryVi": "Năm học 2026/2027 khai giảng ngày 13/7, học sinh mới trên cả nước tham gia \"Thời gian làm quen môi trường trường học\" (MPLS) kéo dài năm ngày. Năm nay áp dụng \"MPLS thân thiện\", nghiêm cấm bắt nạt học sinh mới; Bộ trưởng Abdul Mu'ti nhấn mạnh đây không chỉ là nghi thức hình thức.",
+  "words": 115,
+  "keys": 11
+ },
+ {
   "id": "jakarta-fair-2026",
   "title": "Jakarta Fair 2026 Ditutup, Transaksi Tembus Rp8,2 Triliun",
   "titleZh": "2026 年雅加达博览会闭幕，交易额突破 8.2 万亿印尼盾",
@@ -553,6 +598,21 @@ window.CATALOG=[
   "summaryVi": "Tàu cao tốc Jakarta–Bandung Whoosh phục vụ 184.740 lượt khách nước ngoài trong nửa đầu năm 2026, cộng dồn 866.458 lượt kể từ khi vận hành năm 2023; khách Malaysia đông nhất.",
   "words": 76,
   "keys": 14
+ },
+ {
+  "id": "tbc-2026",
+  "title": "Kejar Eliminasi TBC 2030, Kemenkes Wajibkan Pelacakan 100 Persen Kontak Erat",
+  "titleZh": "为在 2030 年消除结核病，卫生部要求 100% 追踪密切接触者",
+  "titleVi": "Hướng tới loại trừ lao năm 2030, Bộ Y tế bắt buộc truy vết 100% người tiếp xúc gần",
+  "topic": "医疗 · 结核病",
+  "topicVi": "Y tế · Bệnh lao",
+  "cat": "health",
+  "level": "中级",
+  "date": "2026-07-07",
+  "summary": "卫生部调整结核病防控策略，要求对患者家人和密切接触者 100% 追踪检查。副部长称病例发现通报增加 31%，接受治疗人数增加 27%；印尼结核病例数居世界第二，目标 2030 年消除。",
+  "summaryVi": "Bộ Y tế điều chỉnh chiến lược phòng chống lao, yêu cầu truy vết, xét nghiệm 100% người nhà và người tiếp xúc gần với bệnh nhân. Thứ trưởng cho biết số ca được phát hiện tăng 31%, số người được điều trị tăng 27%; Indonesia đứng thứ hai thế giới về số ca lao, mục tiêu loại trừ vào năm 2030.",
+  "words": 110,
+  "keys": 12
  },
  {
   "id": "stok-beras-2026",
@@ -720,6 +780,36 @@ window.CATALOG=[
   "keys": 14
  },
  {
+  "id": "flpp-2026",
+  "title": "Realisasi Rumah Subsidi FLPP Baru 53.184 Unit dari Kuota 350.000",
+  "titleZh": "住房补贴贷款（FLPP）仅发放 53,184 套，配额为 35 万套",
+  "titleVi": "Nhà ở trợ giá FLPP mới giải ngân 53.184 căn trên hạn mức 350.000",
+  "topic": "金融 · 住房贷款",
+  "topicVi": "Tài chính · Vay mua nhà",
+  "cat": "fin",
+  "level": "中级",
+  "date": "2026-04-22",
+  "summary": "住房储蓄管理局（BP Tapera）称，截至 4 月 22 日，2026 年住房融资流动性便利（FLPP）补贴房贷只发放了 53,184 套，金额 6.61 万亿盾，而全年配额为 35 万套；政府同时把申请服务迁移到 Tapera Mobile 应用。",
+  "summaryVi": "Cơ quan Quản lý Tiết kiệm Nhà ở (BP Tapera) cho biết đến 22/4/2026, khoản vay nhà trợ giá FLPP mới giải ngân 53.184 căn, trị giá 6,61 nghìn tỷ rupiah, trong khi hạn mức cả năm là 350.000 căn; chính phủ đồng thời chuyển dịch vụ đăng ký sang ứng dụng Tapera Mobile.",
+  "words": 113,
+  "keys": 12
+ },
+ {
+  "id": "ekspor-kopi-2026",
+  "title": "AEKI Targetkan Ekspor Kopi 2026 hingga 360.000 Ton",
+  "titleZh": "印尼咖啡出口商协会：2026 年咖啡出口目标最多 36 万吨",
+  "titleVi": "AEKI đặt mục tiêu xuất khẩu cà phê năm 2026 tới 360.000 tấn",
+  "topic": "农业 · 咖啡",
+  "topicVi": "Nông nghiệp · Cà phê",
+  "cat": "agri",
+  "level": "中级",
+  "date": "2026-04-20",
+  "summary": "印尼咖啡出口商协会（AEKI）把 2026 年出口目标定为 33 万至 36 万吨咖啡豆；2025 年咖啡出口额 18.7 亿美元，增长 81.08%，美国是最大买家。印尼是世界第四大咖啡生产国。",
+  "summaryVi": "Hiệp hội Nhà xuất khẩu Cà phê Indonesia (AEKI) đặt mục tiêu xuất khẩu năm 2026 từ 330.000 đến 360.000 tấn cà phê nhân; năm 2025 kim ngạch xuất khẩu cà phê đạt 1,87 tỷ USD, tăng 81,08%, Mỹ là khách mua lớn nhất. Indonesia là nước sản xuất cà phê lớn thứ tư thế giới.",
+  "words": 107,
+  "keys": 14
+ },
+ {
   "id": "mudik-2026",
   "title": "Jumlah Pemudik Lebaran 2026 Capai 147,55 Juta Orang",
   "titleZh": "2026 年开斋节返乡出行达 1.4755 亿人次",
@@ -793,6 +883,21 @@ window.CATALOG=[
   "summaryVi": "Chính phủ điều chỉnh hệ thống OSS theo Nghị định số 28/2025, áp dụng thời hạn xử lý và cơ chế “quá hạn coi như chấp thuận”; tính đến cuối tháng 2, số NIB đã cấp đạt 15,4 triệu.",
   "words": 172,
   "keys": 37
+ },
+ {
+  "id": "harga-ramadan-2026",
+  "title": "Jelang Ramadan, Harga Cabai Rawit Meroket hingga Rp100 Ribu per Kilogram",
+  "titleZh": "斋月前夕，小米辣价格飙升至每公斤 10 万盾",
+  "titleVi": "Trước tháng Ramadan, giá ớt hiểm tăng vọt lên 100.000 rupiah/kg",
+  "topic": "消费 · 物价",
+  "topicVi": "Tiêu dùng · Giá cả",
+  "cat": "trade",
+  "level": "初级",
+  "date": "2026-02-18",
+  "summary": "2026 年斋月前，印尼多地辣椒、大葱等基本食品涨价，万隆市场小米辣卖到每公斤 10 万盾；贸易部称主要原因是收获季天气不佳，政府开展平价市场活动稳定价格。",
+  "summaryVi": "Trước tháng Ramadan 2026, giá ớt, hành và các thực phẩm cơ bản tăng ở nhiều nơi, ớt hiểm ở chợ Bandung lên tới 100.000 rupiah/kg; Bộ Thương mại cho biết nguyên nhân chính là thời tiết xấu trong mùa thu hoạch, chính phủ tổ chức chợ bình ổn giá.",
+  "words": 123,
+  "keys": 12
  },
  {
   "id": "imlek-kuda-api",
