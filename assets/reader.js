@@ -33,6 +33,9 @@
   var A = null, PH = [], PHS = [];
   function prep(a) {
     a.dict = a.dict && typeof a.dict === 'object' ? a.dict : {};
+    /* words the article does not gloss itself come from the shared dictionary (data/dict.js) */
+    var S = window.SHARED_DICT, own = Object.prototype.hasOwnProperty;
+    if (S && typeof S === 'object') for (var w in S) if (own.call(S, w) && !own.call(a.dict, w)) a.dict[w] = S[w];
     a.phrases = Array.isArray(a.phrases) ? a.phrases : [];
     PH = a.phrases.map(function (p, i) {
       return { i: i, w: str(Array.isArray(p) ? p[0] : '').toLowerCase().split(/\s+/).filter(Boolean), z: str(p && ((vi && p[3]) || p[1])), k: truthy(p && p[2]) };
