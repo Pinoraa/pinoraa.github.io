@@ -42,10 +42,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-12-01",
   "added": "2026-12-07T15:57",
-  "summary": "能矿部计划把 2027 年镍矿生产配额降到 2.25 亿至 2.5 亿吨，以缓解全球供应过剩、稳住镍价，同时兼顾国内冶炼厂的原料需求。",
-  "summaryVi": "Bộ Năng lượng và Tài nguyên Khoáng sản dự kiến hạ hạn ngạch khai thác quặng niken năm 2027 xuống 225–250 triệu tấn để giảm tình trạng dư cung toàn cầu và giữ giá niken, đồng thời vẫn bảo đảm nguyên liệu cho các nhà máy luyện trong nước.",
-  "words": 182,
-  "keys": 36
+  "summary": "能矿部计划把 2027 年镍矿生产配额降到 2.25 亿至 2.5 亿吨，以缓解全球供应过剩、稳住镍价，同时兼顾国内冶炼厂的原料需求；镍矿商协会则提醒，需求走弱，生产成本已高于售价。",
+  "summaryVi": "Bộ Năng lượng và Tài nguyên Khoáng sản dự kiến hạ hạn ngạch khai thác quặng niken năm 2027 xuống 225–250 triệu tấn để giảm dư cung toàn cầu và giữ giá niken, đồng thời vẫn bảo đảm nguyên liệu cho các nhà máy luyện trong nước; hiệp hội khai thác niken lưu ý nhu cầu đang yếu và chi phí sản xuất đã vượt giá bán.",
+  "words": 307,
+  "keys": 45
  },
  {
   "id": "ka-bandara-bogor-2026",
@@ -1418,10 +1418,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-02-26",
   "added": "2026-12-07T15:57",
-  "summary": "政府按 2025 年第 28 号政府条例调整 OSS 系统，引入服务时限和“逾期视为批准”机制；截至 2 月底，NIB 发放量已达 1540 万个。",
-  "summaryVi": "Chính phủ điều chỉnh hệ thống OSS theo Nghị định số 28/2025, áp dụng thời hạn xử lý và cơ chế “quá hạn coi như chấp thuận”; tính đến cuối tháng 2, số NIB đã cấp đạt 15,4 triệu.",
-  "words": 172,
-  "keys": 37
+  "summary": "政府按 2025 年第 28 号政府条例调整 OSS 系统，引入服务时限和“逾期视为批准”机制，并放宽 KKPR、基本要求等前置条件；截至 2 月底，NIB 发放量已达 1540 万个，其中超过 96% 发给微型企业。",
+  "summaryVi": "Chính phủ điều chỉnh hệ thống OSS theo Nghị định số 28/2025, áp dụng thời hạn xử lý, cơ chế “quá hạn coi như chấp thuận” và nới lỏng các điều kiện tiên quyết như KKPR, Yêu cầu cơ bản; tính đến cuối tháng 2, số NIB đã cấp đạt 15,4 triệu, trong đó hơn 96% dành cho doanh nghiệp siêu nhỏ.",
+  "words": 409,
+  "keys": 59
  },
  {
   "id": "iims-2026",
