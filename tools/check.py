@@ -62,6 +62,16 @@ def check(aid, shared, cat, strict):
         for w in str(p[0]).lower().split():
             if w not in d:
                 warns.append(f'phrase word without own gloss (card shows it blank): {w} in "{p[0]}"')
+    adv = a.get('adv', [])
+    if not isinstance(adv, list):
+        errs.append('adv must be a list')
+    elif adv:
+        key_items = {str(p[0]).lower() for p in a['phrases'] if truthy(p[2])} | {w for w, e in d.items() if truthy(e[3])}
+        for x in adv:
+            if x not in key_items:
+                errs.append(f'adv item is not a key word: {x}')
+        if a.get('level') == '高级':
+            errs.append('高级 articles have no 进阶 keys (run tools/set_keys.py)')
     keys = key_count(a, shared)
     if keys < 8:
         warns.append(f'only {keys} key words/phrases highlighted')

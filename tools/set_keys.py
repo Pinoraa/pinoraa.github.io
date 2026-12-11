@@ -11,6 +11,8 @@ Rule (see tools/SPEC.md):
   Within a level, earlier picks keep priority: items that were already keys, then phrases,
   then derived words (with an affix), then the more widespread ones (more useful).
   Very common A words (in 30+ articles), months, weekdays and number words are never keys.
+  Keys one level above the article (B in 初级, C in 中级) are listed in the article's "adv" field;
+  the reader shows them with a "进阶" tag. 高级 is the top level, so it has none.
 Afterwards run: python3 tools/shared_dict.py && python3 tools/build_index.py
 """
 import os
@@ -22,6 +24,7 @@ LEVELS_TSV = os.path.join(ROOT, 'tools', 'vocab_levels.tsv')
 SKIP = set('''januari februari maret april mei juni juli agustus september oktober november desember senin selasa rabu kamis jumat sabtu
 minggu satu dua tiga empat lima enam tujuh delapan sembilan sepuluh puluh ratus ribu juta miliar triliun persen'''.split())
 PLAN = {'初级': ('A', 'B', 0.3), '中级': ('B', 'C', 0.3), '高级': ('C', 'B', 1.0)}
+ABOVE = {'初级': {'B', 'C'}, '中级': {'C'}, '高级': set()}
 
 
 def load_levels():
@@ -75,7 +78,8 @@ def choose(a, shared, lv, missing):
     return {x[-1] for x in pools[main][:n_main] + pools[extra][:n_extra]}
 
 
-def apply(a, keys, shared):
+def apply(a, keys, shared, lv):
+    a['adv'] = sorted(k for t, k in keys if lv[(t, k)][0] in ABOVE[a['level']])
     for w, e in a['dict'].items():
         e[3] = 1 if ('词', w) in keys else 0
     for t, w in keys:
@@ -94,7 +98,7 @@ def main():
     for aid in ids:
         a = load_article(aid)
         keys = choose(a, shared, lv, missing)
-        apply(a, keys, shared)
+        apply(a, keys, shared, lv)
         save_article(a)
         total += len(keys)
     print(f'{len(ids)} articles, {total} key items set')

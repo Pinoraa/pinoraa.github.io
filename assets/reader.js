@@ -30,8 +30,11 @@
   function truthy(v) { return v === true || v === 1 || v === '1'; }
   function str(v, max) { return (typeof v === 'string' ? v : (v == null ? '' : String(v))).slice(0, max || 300); }
 
-  var A = null, PH = [], PHS = [];
+  var A = null, PH = [], PHS = [], ADV = {};
   function prep(a) {
+    /* key words one level above the article ("进阶"), listed by tools/set_keys.py */
+    ADV = {};
+    if (Array.isArray(a.adv)) a.adv.forEach(function (x) { ADV[str(x).toLowerCase()] = 1; });
     a.dict = a.dict && typeof a.dict === 'object' ? a.dict : {};
     /* words the article does not gloss itself come from the shared dictionary (data/dict.js) */
     var S = window.SHARED_DICT, own = Object.prototype.hasOwnProperty;
@@ -194,18 +197,18 @@
     if (el.getAttribute('data-p') != null) {
       var pi = +el.getAttribute('data-p'), p = null;
       PH.forEach(function (x) { if (x.i === pi) p = x; });
-      return { key: p.w.join(' '), head: el.textContent, z: p.z, k: p.k, parts: p.w };
+      return { key: p.w.join(' '), head: el.textContent, z: p.z, k: p.k, adv: p.k && !!ADV[p.w.join(' ')], parts: p.w };
     }
     if (el.getAttribute('data-n') != null) { var n = numInfo(el.getAttribute('data-n')); return { head: el.getAttribute('data-n'), z: n.z, r: n.r, num: true }; }
     var w = el.getAttribute('data-w'), d = A.dict[w] || [t('tt.none'), '', ''];
     var z = vi ? (d[4] || d[0]) : d[0], af = vi ? (d[5] != null ? d[5] : d[2]) : d[2];
     var r = '';
     if (d[1]) r = esc(t('tt.root')) + ' <b>' + esc(d[1]) + '</b>' + (af ? ' · ' + esc(af) : ''); else if (af) r = esc(af);
-    return { key: w, head: el.textContent, z: str(z), k: truthy(d[3]), rHtml: r };
+    return { key: w, head: el.textContent, z: str(z), k: truthy(d[3]), adv: truthy(d[3]) && !!ADV[w], rHtml: r };
   }
   function show(el, pin) {
     var e = entryOf(el);
-    var h = '<button class="close" type="button" aria-label="' + esc(t('tt.close')) + '">×</button><div class="h" lang="id">' + esc(e.head) + (e.k ? '<span class="k">' + esc(t('tt.key')) + '</span>' : '') + '</div><div class="z">' + esc(e.z) + '</div>';
+    var h = '<button class="close" type="button" aria-label="' + esc(t('tt.close')) + '">×</button><div class="h" lang="id">' + esc(e.head) + (e.k ? '<span class="k">' + esc(t('tt.key')) + '</span>' : '') + (e.adv ? '<span class="k adv">' + esc(t('tt.adv')) + '</span>' : '') + '</div><div class="z">' + esc(e.z) + '</div>';
     if (e.rHtml) h += '<div class="r">' + e.rHtml + '</div>';
     if (e.r) h += '<div class="r">' + esc(e.r) + '</div>';
     if (e.parts) h += '<ul>' + e.parts.map(function (w) { return '<li><b>' + esc(w) + '</b>' + esc(A.dict[w] ? str((vi && A.dict[w][4]) || A.dict[w][0]) : '') + '</li>'; }).join('') + '</ul>';
@@ -288,14 +291,14 @@
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
       var k = el.getAttribute('data-p') != null ? 'p' + el.getAttribute('data-p') : 'w' + el.getAttribute('data-w');
-      if (!ids[k]) { ids[k] = 1; var e = entryOf(el); seen.push({ id: k, word: e.key, z: e.z }); }
+      if (!ids[k]) { ids[k] = 1; var e = entryOf(el); seen.push({ id: k, word: e.key, z: e.z, adv: e.adv }); }
     }
     var done = ok[A.id] || [];
     list.innerHTML = seen.map(function (v, n) {
       var d = done.indexOf(v.id) >= 0;
       return '<li class="' + (d ? 'done' : '') + '"><label><input type="checkbox" data-id="' + esc(v.id) + '"' + (d ? ' checked' : '') +
         ' aria-label="' + esc(t('side.mark', { w: v.word })) + '"></label><div class="vt"><button class="vw" type="button" lang="id" data-id="' + esc(v.id) + '">' + esc(v.word) +
-        '</button> <span class="z">' + esc(v.z) + '</span></div></li>';
+        '</button>' + (v.adv ? ' <span class="adv">' + esc(t('tt.adv')) + '</span>' : '') + ' <span class="z">' + esc(v.z) + '</span></div></li>';
     }).join('');
     var c = done.filter(function (x) { return ids[x]; }).length;
     $('cnt').textContent = seen.length ? t('side.done', { d: c, n: seen.length }) : '';
