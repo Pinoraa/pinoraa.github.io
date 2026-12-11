@@ -26,8 +26,12 @@
 - 格式：`"词（小写）": [中文, 词根, 词缀说明, 重点标记0/1, 越南语, 越南语词缀说明]`。
 - 词缀说明沿用已有写法，例如 `meN-…-kan 动词` / `meN-…-kan: động từ`、`di- 被动` / `di-: bị động`、`pe-…-an 名词` / `pe-…-an: danh từ`、`ter- 被动/状态` / `ter-: bị động, trạng thái`。
 - 共享词库（`data/dict.js`）里已有、释义也合适的词，文章里不用再写；释义不合适（本文是另一个意思）才在文章里写一条覆盖。
-- 设为重点词时，即使共享词库已有，也要在文章里写一条带标记 1 的完整词条。
-- 重点词：本文值得掌握的动词派生词、名词化词、公文/新闻高频词；大约占正文词数的 10%–15%。
+- 重点词不要手动挑，由 `tools/set_keys.py` 按 `tools/vocab_levels.tsv` 的分级自动设定：
+  - 初级：以 A 级为主，B 级最多占三成；不选 C 级
+  - 中级：以 B 级为主，C 级最多占三成；不选 A 级
+  - 高级：先选全部 C 级，再用 B 级补足；不选 A 级
+  - 数量约为正文词数的 9%，至少 8 个；几乎每篇都有的 A 级词、月份、星期、数字词不作重点
+- 新词、新搭配要先在 `tools/vocab_levels.tsv` 里加一行定级（标准：看日常生活里用不用得上，见该文件开头），否则 `set_keys.py` 会列出来提醒。
 
 ## 5. 固定搭配（`phrases`）
 
@@ -37,9 +41,12 @@
 ## 6. 做完后
 
 ```
+python3 tools/set_keys.py 文章id   # 按分级表设重点词
 python3 tools/shared_dict.py     # 新的重复词并入共享词库
 python3 tools/build_index.py     # 更新首页词数、重点词数和搜索索引
 python3 tools/check.py 文章id ... # 必须 0 错误；长度不达标会报错
 ```
+
+新文章的难度可以用 `python3 tools/score_difficulty.py 文章id` 参考（只是建议，最后由你定）。
 
 改了文章的 `summary`/`summaryVi`，要同步改 `data/catalog.js` 里的同名字段（检查脚本会提示）。

@@ -13,7 +13,7 @@ window.CATALOG=[
   "summary": "贸易部宣布 2026 年全国网购节（Harbolnas）于 12 月 10 日至 16 日举行，目标交易额 40 万亿印尼盾，比 2025 年的 36.4 万亿增长 5–10%，其中六天专门推广本土产品。",
   "summaryVi": "Bộ Thương mại công bố Ngày Mua sắm Trực tuyến Quốc gia (Harbolnas) 2026 diễn ra từ 10 đến 16/12, mục tiêu giao dịch 40 nghìn tỷ rupiah, tăng 5–10% so với 36,4 nghìn tỷ năm 2025; sáu ngày dành riêng quảng bá sản phẩm nội địa.",
   "words": 96,
-  "keys": 10
+  "keys": 9
  },
  {
   "id": "cadev-rupiah-2026",
@@ -29,7 +29,7 @@ window.CATALOG=[
   "summary": "印尼央行公布，2026 年 10 月底外汇储备为 1468 亿美元，比 9 月小幅增加，可支付约 5.3 个月进口；但与 2025 年底相比已减少约 97 亿美元。卢比兑美元从 2025 年 12 月的 16,777 跌至 2026 年 11 月的 18,332，央行持续干预稳定汇率。",
   "summaryVi": "Ngân hàng Trung ương Indonesia công bố dự trữ ngoại hối cuối tháng 10/2026 là 146,8 tỷ USD, tăng nhẹ so với tháng 9, đủ chi trả khoảng 5,3 tháng nhập khẩu; nhưng so với cuối năm 2025 đã giảm khoảng 9,7 tỷ USD. Tỷ giá rupiah so với USD giảm từ 16.777 tháng 12/2025 xuống 18.332 tháng 11/2026, ngân hàng trung ương liên tục can thiệp ổn định tỷ giá.",
   "words": 114,
-  "keys": 13
+  "keys": 10
  },
  {
   "id": "nikel-2027",
@@ -45,7 +45,7 @@ window.CATALOG=[
   "summary": "能矿部计划把 2027 年镍矿生产配额降到 2.25 亿至 2.5 亿吨，以缓解全球供应过剩、稳住镍价，同时兼顾国内冶炼厂的原料需求；镍矿商协会则提醒，需求走弱，生产成本已高于售价。",
   "summaryVi": "Bộ Năng lượng và Tài nguyên Khoáng sản dự kiến hạ hạn ngạch khai thác quặng niken năm 2027 xuống 225–250 triệu tấn để giảm dư cung toàn cầu và giữ giá niken, đồng thời vẫn bảo đảm nguyên liệu cho các nhà máy luyện trong nước; hiệp hội khai thác niken lưu ý nhu cầu đang yếu và chi phí sản xuất đã vượt giá bán.",
   "words": 307,
-  "keys": 45
+  "keys": 28
  },
  {
   "id": "ka-bandara-bogor-2026",
@@ -77,7 +77,7 @@ window.CATALOG=[
   "summary": "2026 年 11 月印尼消费者价格指数环比下降 0.04%，主要因鸡肉、鸡蛋、辣椒降价；同比通胀为 3.01%，高于去年同期，食品饮料烟草是最大推手，北苏拉威西通胀最高。",
   "summaryVi": "Tháng 11/2026, chỉ số giá tiêu dùng của Indonesia giảm 0,04% so với tháng trước, chủ yếu do giá thịt gà, trứng và ớt giảm; lạm phát so với cùng kỳ là 3,01%, cao hơn năm trước, nhóm thực phẩm – đồ uống – thuốc lá đóng góp nhiều nhất, Bắc Sulawesi có lạm phát cao nhất.",
   "words": 119,
-  "keys": 14
+  "keys": 11
  },
  {
   "id": "bbm-desember-2026",
@@ -93,7 +93,7 @@ window.CATALOG=[
   "summary": "印尼国家石油公司 12 月 1 日继续冻结所有燃油价格：Pertalite 每升 1 万盾，生物柴油 6800 盾，爪哇地区 Pertamax 每升 15,950 盾；价格自 9 月 2 日调整后一直未变。",
   "summaryVi": "Ngày 1/12, Pertamina tiếp tục giữ nguyên giá mọi loại nhiên liệu: Pertalite 10.000 rupiah/lít, Biosolar 6.800 rupiah, Pertamax ở Java 15.950 rupiah/lít; giá không đổi kể từ lần điều chỉnh ngày 2/9.",
   "words": 112,
-  "keys": 8
+  "keys": 10
  },
  {
   "id": "nataru-2026",
@@ -109,7 +109,7 @@ window.CATALOG=[
   "summary": "交通部调查显示，2026 年圣诞和 2027 年新年假期预计有 1.2778 亿人出行，约占人口 44.49%，比上一季增长约 6%；出行高峰预计在 12 月 24 日，返程高峰在 2027 年 1 月 3 日。",
   "summaryVi": "Khảo sát của Bộ Giao thông cho thấy dịp Giáng sinh 2026 và Năm mới 2027 dự kiến có 127,78 triệu người đi lại, khoảng 44,49% dân số, tăng khoảng 6%; cao điểm đi dự kiến ngày 24/12, cao điểm về ngày 3/1/2027.",
   "words": 99,
-  "keys": 10
+  "keys": 9
  },
  {
   "id": "perpres-ai-2026",
@@ -125,7 +125,7 @@ window.CATALOG=[
   "summary": "通信和数字部表示，《国家人工智能路线图（2026–2029）》和《人工智能伦理指南》两项条例仍在等待总统签署；路线图将指导各行业发展 AI，并强调伦理、安全与包容。",
   "summaryVi": "Bộ Truyền thông và Kỹ thuật số cho biết hai văn bản – Lộ trình AI quốc gia 2026–2029 và Hướng dẫn đạo đức AI – vẫn đang chờ Tổng thống ký; lộ trình sẽ định hướng phát triển AI cho các ngành, nhấn mạnh tính đạo đức, an toàn và bao trùm.",
   "words": 117,
-  "keys": 13
+  "keys": 11
  },
  {
   "id": "ump-2027",
@@ -141,7 +141,7 @@ window.CATALOG=[
   "summary": "各省在 2026 年 11 月 21 日截止日前后公布 2027 年省最低工资：雅加达涨 7.1% 至 6,136,941 印尼盾，全国最高；巴厘涨幅最大，达 42.15%；新标准 2027 年 1 月 1 日起实施。",
   "summaryVi": "Các tỉnh công bố lương tối thiểu cấp tỉnh (UMP) 2027 quanh hạn chót 21/11/2026: Jakarta tăng 7,1% lên 6.136.941 rupiah, cao nhất cả nước; Bali tăng mạnh nhất, 42,15%; mức mới áp dụng từ 1/1/2027.",
   "words": 110,
-  "keys": 15
+  "keys": 10
  },
  {
   "id": "mrt-2026",
@@ -157,7 +157,7 @@ window.CATALOG=[
   "summary": "截至 10 月底，雅加达 MRT 今年已运送乘客 4266 万人次，完成全年目标的 85%；二期 A 段工程进度超过年底目标，首段计划 2027 年通车。",
   "summaryVi": "Tính đến cuối tháng 10, MRT Jakarta đã chuyên chở 42,66 triệu lượt khách trong năm nay, đạt 85% mục tiêu cả năm; tiến độ giai đoạn 2A vượt mục tiêu cuối năm, đoạn đầu tiên dự kiến khai thác năm 2027.",
   "words": 119,
-  "keys": 17
+  "keys": 11
  },
  {
   "id": "dbd-2026",
@@ -173,7 +173,7 @@ window.CATALOG=[
   "summary": "卫生部统计，2026 年 1–10 月全国登革出血热病例 98,946 例，265 人死亡；印尼是全球登革热病例第二多的国家，政府目标 2030 年实现零死亡，并呼吁民众清除蚊子孳生地。",
   "summaryVi": "Bộ Y tế thống kê từ tháng 1 đến tháng 10/2026 có 98.946 ca sốt xuất huyết Dengue, 265 người tử vong; Indonesia có số ca dengue nhiều thứ hai thế giới, chính phủ đặt mục tiêu không còn tử vong vào năm 2030 và kêu gọi người dân diệt nơi sinh sản của muỗi.",
   "words": 94,
-  "keys": 10
+  "keys": 8
  },
  {
   "id": "qris-70-juta",
@@ -189,7 +189,7 @@ window.CATALOG=[
   "summary": "印尼央行公布，QRIS 扫码支付用户已超过 7000 万，接入商户 4900 万家，累计交易超过 200 亿笔；央行同时提醒防范数字诈骗。",
   "summaryVi": "Ngân hàng Trung ương Indonesia cho biết QRIS đã có hơn 70 triệu người dùng, 49 triệu điểm bán chấp nhận và tổng cộng hơn 20 tỷ giao dịch; đồng thời nhắc nhở phòng tránh lừa đảo trên môi trường số.",
   "words": 98,
-  "keys": 17
+  "keys": 9
  },
  {
   "id": "pinjol-2026",
@@ -205,7 +205,7 @@ window.CATALOG=[
   "summary": "金融服务管理局称，截至 2026 年 9 月网络借贷余额为 106.48 万亿盾，同比增长 17.02%，但逾期 90 天以上的坏账率（TWP90）升至 5.36%，超过 5% 的安全线；19–34 岁借款人在坏账中占比最大。",
   "summaryVi": "Cơ quan Dịch vụ Tài chính cho biết đến tháng 9/2026 dư nợ cho vay trực tuyến là 106.480 tỷ rupiah, tăng 17,02% so với cùng kỳ, nhưng tỷ lệ nợ quá hạn trên 90 ngày (TWP90) tăng lên 5,36%, vượt ngưỡng an toàn 5%; người vay 19–34 tuổi chiếm tỷ trọng lớn nhất trong nợ xấu.",
   "words": 101,
-  "keys": 12
+  "keys": 9
  },
  {
   "id": "pengangguran-agustus-2026",
@@ -221,7 +221,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2026 年 8 月公开失业率为 4.75%，低于上年同期的 4.85%，失业人数 738 万；但就业改善主要来自非正规部门，半失业率上升，三分之一劳动者只有小学及以下学历。",
   "summaryVi": "Cục Thống kê Indonesia công bố tỷ lệ thất nghiệp mở tháng 8/2026 là 4,75%, thấp hơn mức 4,85% cùng kỳ năm trước, với 7,38 triệu người thất nghiệp; nhưng cải thiện chủ yếu đến từ khu vực phi chính thức, tỷ lệ thiếu việc làm tăng, một phần ba lao động chỉ học hết tiểu học trở xuống.",
   "words": 104,
-  "keys": 10
+  "keys": 9
  },
  {
   "id": "ipm-2026",
@@ -237,7 +237,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2026 年人类发展指数（IPM）为 76.59，比上年提高 0.69 点，属“高”水平；预期寿命、预期受教育年限、平均受教育年限和人均实际支出都有所提高，但地区差距依然存在。",
   "summaryVi": "Cục Thống kê Indonesia công bố chỉ số phát triển con người (IPM) năm 2026 là 76,59, tăng 0,69 điểm so với năm trước, thuộc mức \"cao\"; tuổi thọ, số năm đi học kỳ vọng, số năm đi học trung bình và chi tiêu thực bình quân đầu người đều tăng, nhưng chênh lệch giữa các vùng vẫn còn.",
   "words": 115,
-  "keys": 13
+  "keys": 10
  },
  {
   "id": "krl-oktober-2026",
@@ -253,7 +253,7 @@ window.CATALOG=[
   "summary": "大雅加达地区通勤电车（KRL）2026 年 1–10 月运送乘客 303,792,024 人次，同比增长 5.7%；10 月单月 3231 万人次，茂物线最拥挤；公司正延长茂物站站台以开行 12 节编组列车。",
   "summaryVi": "Tàu điện ngoại ô KRL vùng Jabodetabek từ tháng 1 đến tháng 10/2026 chở 303.792.024 lượt khách, tăng 5,7%; riêng tháng 10 là 32,31 triệu lượt, tuyến Bogor đông nhất; công ty đang kéo dài sân ga Bogor để chạy đoàn tàu 12 toa.",
   "words": 104,
-  "keys": 10
+  "keys": 9
  },
  {
   "id": "wisman-september-2026",
@@ -285,7 +285,7 @@ window.CATALOG=[
   "summary": "标普全球公布，2026 年 10 月印尼制造业 PMI 升至 2024 年 3 月以来最高，新出口订单增速创 2011 年有数据以来最快；但用工增长有限，生产成本上升。",
   "summaryVi": "S&P Global công bố PMI sản xuất của Indonesia tháng 10/2026 tăng lên mức cao nhất kể từ tháng 3/2024, đơn hàng xuất khẩu mới tăng nhanh nhất kể từ khi có dữ liệu năm 2011; tuy nhiên tuyển dụng tăng ít và chi phí sản xuất tăng.",
   "words": 107,
-  "keys": 11
+  "keys": 10
  },
  {
   "id": "bali-wisman-2026",
@@ -301,7 +301,7 @@ window.CATALOG=[
   "summary": "巴厘岛外国游客 7 至 9 月连续三个月同比增长，9 月达 65 万人次；但受上半年地缘冲突影响，前九个月累计仍比去年略少。",
   "summaryVi": "Lượng khách quốc tế đến Bali tăng so với cùng kỳ ba tháng liền từ tháng 7 đến tháng 9, riêng tháng 9 đạt 650.000 lượt; nhưng do xung đột địa chính trị nửa đầu năm, tổng chín tháng vẫn thấp hơn năm ngoái một chút.",
   "words": 139,
-  "keys": 18
+  "keys": 12
  },
  {
   "id": "jrf-2026",
@@ -317,7 +317,7 @@ window.CATALOG=[
   "summary": "2026 年雅加达跑步节 10 月 22–25 日在塞纳扬举行，参赛者超过 3.7 万人，比去年的 2.7 万人大增；半程马拉松首次获得世界田联金标认证，赛事还带动酒店、餐饮和中小微企业生意。",
   "summaryVi": "Lễ hội chạy bộ Jakarta 2026 diễn ra từ 22 đến 25/10 tại Senayan, với hơn 37.000 người tham gia, tăng mạnh so với 27.000 năm ngoái; cự ly bán marathon lần đầu đạt Nhãn Vàng của Điền kinh Thế giới, sự kiện còn kéo theo doanh thu khách sạn, ăn uống và doanh nghiệp nhỏ.",
   "words": 132,
-  "keys": 13
+  "keys": 12
  },
  {
   "id": "data-center-2026",
@@ -333,7 +333,7 @@ window.CATALOG=[
   "summary": "通信与数字部副部长 Nezar Patria 说，印尼数据中心容量约 580 兆瓦，远低于马来西亚的 3 吉瓦；政府目标是 2027–2028 年提升到 1.3 吉瓦，并推动数据中心投资向东部地区分布。",
   "summaryVi": "Thứ trưởng Truyền thông và Kỹ thuật số Nezar Patria cho biết công suất trung tâm dữ liệu của Indonesia khoảng 580 MW, thấp xa so với 3 GW của Malaysia; chính phủ đặt mục tiêu nâng lên 1,3 GW vào 2027–2028 và thúc đẩy đầu tư trung tâm dữ liệu dàn trải về phía đông.",
   "words": 113,
-  "keys": 15
+  "keys": 10
  },
  {
   "id": "cek-kesehatan-gratis-2026",
@@ -349,7 +349,7 @@ window.CATALOG=[
   "summary": "免费体检项目（CKG）自 2025 年 2 月到 2026 年 10 月已覆盖 1.09 亿人，接近 1.3 亿的目标；体检发现大量高血压、肥胖和糖尿病患者，卫生部开始把重点转向后续治疗。",
   "summaryVi": "Chương trình khám sức khỏe miễn phí (CKG) từ tháng 2/2025 đến tháng 10/2026 đã phục vụ 109 triệu người, gần đạt mục tiêu 130 triệu; kết quả phát hiện nhiều người tăng huyết áp, béo phì và tiểu đường, Bộ Y tế bắt đầu chuyển trọng tâm sang điều trị.",
   "words": 91,
-  "keys": 12
+  "keys": 8
  },
  {
   "id": "investasi-q3-2026",
@@ -365,7 +365,7 @@ window.CATALOG=[
   "summary": "2026 年前三季度印尼实际到位投资达 1539.2 万亿印尼盾，完成全年目标的 75.4%；第三季度下游化投资同比增长 19.4%。",
   "summaryVi": "Ba quý đầu năm 2026, vốn đầu tư thực hiện tại Indonesia đạt 1.539,2 nghìn tỷ rupiah, hoàn thành 75,4% mục tiêu cả năm; riêng quý III, đầu tư vào lĩnh vực hạ nguồn hóa tăng 19,4% so với cùng kỳ.",
   "words": 160,
-  "keys": 18
+  "keys": 14
  },
  {
   "id": "tei-2026",
@@ -381,7 +381,7 @@ window.CATALOG=[
   "summary": "第 41 届印尼贸易博览会（TEI）10 月 14 日至 18 日在丹格朗 ICE BSD 举行，五天成交 229.4 亿美元，相当于 175 亿美元目标的 131%，签署 426 份谅解备忘录；印度是最大买家，中小微企业成交 5.1 亿美元。",
   "summaryVi": "Hội chợ Thương mại Indonesia (TEI) lần thứ 41 diễn ra từ 14 đến 18/10 tại ICE BSD, Tangerang, năm ngày đạt giao dịch 22,94 tỷ USD, bằng 131% mục tiêu 17,5 tỷ USD, ký 426 bản ghi nhớ; Ấn Độ là bên mua lớn nhất, doanh nghiệp nhỏ đạt 510 triệu USD.",
   "words": 117,
-  "keys": 13
+  "keys": 11
  },
  {
   "id": "phk-2026",
@@ -413,7 +413,7 @@ window.CATALOG=[
   "summary": "2026 年印尼站 MotoGP 在龙目岛曼达利卡赛道举行，阿普利亚车手贝泽基夺冠，马克·马奎斯仅获第六；三天观众 157,875 人，创曼达利卡办赛以来最高纪录。",
   "summaryVi": "Chặng MotoGP Indonesia 2026 diễn ra tại trường đua Mandalika, Lombok; tay đua Aprilia Marco Bezzecchi giành chiến thắng, Marc Marquez chỉ về thứ sáu; ba ngày đua thu hút 157.875 khán giả, cao nhất từ trước đến nay ở Mandalika.",
   "words": 111,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "motor-september-2026",
@@ -429,7 +429,7 @@ window.CATALOG=[
   "summary": "印尼摩托车工业协会（AISI）数据显示，2026 年 9 月国内摩托车销量为 654,343 辆，同比增长 15.37%，环比增长 9.70%，为 2014 年 10 月以来最高单月销量；1–9 月累计 502 万辆。",
   "summaryVi": "Số liệu của Hiệp hội Công nghiệp Xe máy Indonesia (AISI) cho thấy doanh số xe máy trong nước tháng 9/2026 là 654.343 chiếc, tăng 15,37% so với cùng kỳ và 9,70% so với tháng trước, cao nhất kể từ tháng 10/2014; lũy kế tháng 1–9 đạt 5,02 triệu chiếc.",
   "words": 102,
-  "keys": 14
+  "keys": 9
  },
  {
   "id": "asian-games-2026",
@@ -445,7 +445,7 @@ window.CATALOG=[
   "summary": "爱知·名古屋亚运会闭幕，印尼代表团共获 39 枚奖牌（5 金 11 银 23 铜），金牌数超过至少 4 金的目标，但因金牌少于杭州亚运会，排名降至第 16 位。",
   "summaryVi": "ASIAD Aichi-Nagoya bế mạc, đoàn Indonesia giành 39 huy chương (5 vàng, 11 bạc, 23 đồng), vượt mục tiêu ít nhất 4 HCV, nhưng do ít HCV hơn kỳ Hàng Châu nên tụt xuống hạng 16.",
   "words": 109,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "hari-batik-2026",
@@ -461,7 +461,7 @@ window.CATALOG=[
   "summary": "10 月 2 日是印尼全国蜡染日，纪念 2009 年联合国教科文组织把印尼蜡染列入非物质文化遗产；2026 年这一天是星期五，不放假，学校和企业以穿蜡染、学蜡染等方式庆祝。",
   "summaryVi": "Ngày 2/10 là Ngày Batik Quốc gia của Indonesia, kỷ niệm việc UNESCO công nhận batik Indonesia là di sản văn hóa phi vật thể năm 2009; năm 2026 ngày này rơi vào thứ Sáu, không phải ngày nghỉ, trường học và doanh nghiệp kỷ niệm bằng cách mặc batik, học làm batik.",
   "words": 105,
-  "keys": 13
+  "keys": 9
  },
  {
   "id": "ntp-september-2026",
@@ -477,7 +477,7 @@ window.CATALOG=[
   "summary": "印尼统计局称，2026 年 9 月全国农民交换比价（NTP）升至 131.11，环比上升 1.49%，创历史新高；农民所得价格指数涨幅高于所付价格指数，所有农业子行业的 NTP 都上升。",
   "summaryVi": "Cục Thống kê Indonesia cho biết chỉ số trao đổi của nông dân (NTP) cả nước tháng 9/2026 tăng lên 131,11, tăng 1,49% so với tháng trước, cao kỷ lục; chỉ số giá nông dân nhận được tăng nhanh hơn chỉ số giá nông dân phải trả, NTP của mọi phân ngành nông nghiệp đều tăng.",
   "words": 113,
-  "keys": 8
+  "keys": 10
  },
  {
   "id": "qris-antarnegara-2026",
@@ -493,7 +493,7 @@ window.CATALOG=[
   "summary": "印尼央行称，截至 2026 年 8 月跨境 QRIS 已与马来西亚、泰国、新加坡、日本、韩国和中国连通，外国游客在印尼的扫码消费远多于印尼人在海外的消费；但目前只覆盖约四成入境游客，央行计划扩展到东帝汶和香港。",
   "summaryVi": "Ngân hàng Trung ương Indonesia cho biết đến tháng 8/2026, QRIS xuyên biên giới đã kết nối với Malaysia, Thái Lan, Singapore, Nhật Bản, Hàn Quốc và Trung Quốc, chi tiêu quét mã của khách nước ngoài tại Indonesia vượt xa chi tiêu của người Indonesia ở nước ngoài; nhưng hiện chỉ phủ khoảng 40% khách quốc tế, BI dự định mở rộng sang Timor-Leste và Hồng Kông.",
   "words": 121,
-  "keys": 14
+  "keys": 11
  },
  {
   "id": "musim-hujan-2026",
@@ -509,7 +509,7 @@ window.CATALOG=[
   "summary": "气象局预计今年雨季在六成以上地区推迟到来，且从开始到高峰的间隔很短，提醒各地防范洪水、山体滑坡和龙卷风。",
   "summaryVi": "Cơ quan Khí tượng dự báo mùa mưa năm nay đến muộn ở hơn 60% diện tích, và khoảng cách từ lúc bắt đầu đến đỉnh mưa rất ngắn; các địa phương được nhắc phòng lũ lụt, sạt lở đất và lốc xoáy.",
   "words": 96,
-  "keys": 17
+  "keys": 9
  },
  {
   "id": "mobil-listrik-2026",
@@ -525,7 +525,7 @@ window.CATALOG=[
   "summary": "2026 年 1 至 8 月印尼纯电动车销量达 10.1 万辆，同比增长近一倍，占全国汽车销量的 16.9%，全年有望创下新纪录。",
   "summaryVi": "Từ tháng 1 đến tháng 8/2026, Indonesia bán ra hơn 101.000 ô tô điện chạy pin, tăng gần gấp đôi so với cùng kỳ và chiếm 16,9% doanh số ô tô cả nước; cả năm nhiều khả năng sẽ lập kỷ lục mới.",
   "words": 118,
-  "keys": 15
+  "keys": 11
  },
  {
   "id": "listrik-desa-2026",
@@ -541,7 +541,7 @@ window.CATALOG=[
   "summary": "印尼家庭通电率已达约 99.8%，但仍有 10,068 个地点尚未通电；截至 8 月已完成 1,516 个，约占 15%。政府目标是在 2029 年前让所有村庄通电，偏远地区将依靠带电池的太阳能电站。",
   "summaryVi": "Tỷ lệ hộ gia đình có điện ở Indonesia đã đạt khoảng 99,8%, nhưng vẫn còn 10.068 địa điểm chưa có điện; đến tháng 8 đã hoàn thành 1.516 điểm, khoảng 15%. Chính phủ đặt mục tiêu đưa điện đến mọi làng trước năm 2029, vùng xa sẽ dựa vào điện mặt trời kèm pin lưu trữ.",
   "words": 110,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "plts-2026",
@@ -557,7 +557,7 @@ window.CATALOG=[
   "summary": "印尼太阳能协会称，全国太阳能发电装机从 2024 年的 0.9 吉瓦增至 2026 年年中的 1.5 吉瓦；能矿部数据显示上半年新能源在电力结构中占 17.3%，但太阳能只占 0.51%，距离总统提出的 100 吉瓦目标还很远。",
   "summaryVi": "Hiệp hội Năng lượng Mặt trời Indonesia cho biết công suất điện mặt trời cả nước tăng từ 0,9 GW năm 2024 lên 1,5 GW giữa năm 2026; số liệu Bộ Năng lượng cho thấy năng lượng tái tạo chiếm 17,3% cơ cấu điện nửa đầu năm, nhưng điện mặt trời chỉ 0,51%, còn xa mục tiêu 100 GW mà Tổng thống đề ra.",
   "words": 117,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "sinabung-2026",
@@ -573,7 +573,7 @@ window.CATALOG=[
   "summary": "北苏门答腊卡罗县的锡纳朋火山 8 月 31 日中午喷发，火山灰柱高约 3500 米，火山和地质灾害减灾中心随即把警戒级别从二级“警惕”升至三级“戒备”，615 名村民撤离，3 公里内禁止活动。",
   "summaryVi": "Núi lửa Sinabung ở huyện Karo, Bắc Sumatra phun trào trưa 31/8, cột tro cao khoảng 3.500 m; Trung tâm Núi lửa và Giảm nhẹ Thiên tai Địa chất lập tức nâng cảnh báo từ cấp II lên cấp III, 615 người dân sơ tán, cấm hoạt động trong bán kính 3 km.",
   "words": 113,
-  "keys": 15
+  "keys": 10
  },
  {
   "id": "labuan-bajo-2026",
@@ -589,7 +589,7 @@ window.CATALOG=[
   "summary": "8 月 15 日弗洛雷斯岛发生 7.7 级地震后，纳闽巴焦旅游活动基本正常：西曼加莱县长称震后记录 2854 班次船只出发、32,692 人次游客出行，科莫多机场照常运营，旅游部提醒游客注意安全。",
   "summaryVi": "Sau trận động đất 7,7 độ ở đảo Flores ngày 15/8, hoạt động du lịch tại Labuan Bajo về cơ bản bình thường: Huyện trưởng Tây Manggarai cho biết sau động đất ghi nhận 2.854 chuyến tàu xuất phát và 32.692 lượt du khách di chuyển, sân bay Komodo hoạt động bình thường, Bộ Du lịch nhắc du khách chú ý an toàn.",
   "words": 98,
-  "keys": 14
+  "keys": 9
  },
  {
   "id": "karhutla-agustus-2026",
@@ -605,7 +605,7 @@ window.CATALOG=[
   "summary": "2026 年旱季更干更长，8 月森林和土地火灾明显加剧：全国热点 8 月 29 日达 20,378 个，加里曼丹是重灾区，烟霾影响东南亚空气质量。",
   "summaryVi": "Mùa khô 2026 khô và dài hơn, cháy rừng và đất tăng mạnh trong tháng 8: số điểm nóng cả nước ngày 29/8 lên 20.378, Kalimantan là vùng nặng nhất, khói mù ảnh hưởng chất lượng không khí Đông Nam Á.",
   "words": 100,
-  "keys": 14
+  "keys": 9
  },
  {
   "id": "dieng-2026",
@@ -621,7 +621,7 @@ window.CATALOG=[
   "summary": "第 16 届迪昂文化节 8 月 28 日至 30 日在中爪哇班查尔内加拉县迪昂高原举行，节目包括“云上爵士”音乐会、天灯节和传统民俗活动；节前当地住宿入住率已达约 95%，旅游部称其为国家重点旅游活动。",
   "summaryVi": "Lễ hội Văn hóa Dieng lần thứ 16 diễn ra từ 28 đến 30/8 tại cao nguyên Dieng, huyện Banjarnegara, Trung Java, với hòa nhạc \"Jazz trên mây\", lễ hội đèn trời và các hoạt động dân gian; trước lễ hội, công suất phòng nghỉ địa phương đã đạt khoảng 95%, Bộ Du lịch coi đây là sự kiện du lịch trọng điểm quốc gia.",
   "words": 118,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "pacu-jalur-2026",
@@ -637,7 +637,7 @@ window.CATALOG=[
   "summary": "廖内省关丹辛京县的“长舟竞渡节”（Pacu Jalur）于 8 月 19 日至 23 日举行，来自廖内、占碑和西苏门答腊的 204 条长舟参赛；这项始于 17 世纪的传统因网络走红吸引大量游客，带动当地经济。",
   "summaryVi": "Lễ hội đua thuyền dài Pacu Jalur ở huyện Kuantan Singingi, tỉnh Riau diễn ra từ 19 đến 23/8 với 204 thuyền từ Riau, Jambi và Tây Sumatra; truyền thống có từ thế kỷ 17 này nhờ nổi tiếng trên mạng đã thu hút đông du khách, thúc đẩy kinh tế địa phương.",
   "words": 111,
-  "keys": 14
+  "keys": 10
  },
  {
   "id": "giias-2026",
@@ -653,7 +653,7 @@ window.CATALOG=[
   "summary": "2026 年印尼国际车展（GIIAS）在丹格朗 ICE BSD 举办 11 天，访客 496,378 人次；试驾超过 2.6 万次，比上年增长 30%；37 款新车发布，68 个品牌参展。",
   "summaryVi": "Triển lãm ô tô quốc tế GIIAS 2026 diễn ra 11 ngày tại ICE BSD, Tangerang, đón 496.378 lượt khách; hơn 26.000 lượt lái thử, tăng 30%; 37 mẫu xe mới ra mắt, 68 thương hiệu tham gia.",
   "words": 88,
-  "keys": 10
+  "keys": 8
  },
  {
   "id": "piala-aff-2026",
@@ -685,7 +685,7 @@ window.CATALOG=[
   "summary": "第 34 届巴列姆谷文化节 8 月 7 日至 8 日在山地巴布亚省查亚威查亚县举行，展示胡布拉族的集体舞、传统游戏、赛猪和“烧石”烹饪等习俗，免费向公众开放；旅游部将其列入 2026 年十大国家精品活动。",
   "summaryVi": "Lễ hội Văn hóa Thung lũng Baliem lần thứ 34 diễn ra từ 7 đến 8/8 tại huyện Jayawijaya, tỉnh Papua Pegunungan, giới thiệu múa tập thể, trò chơi truyền thống, đua lợn và tục nấu ăn \"bakar batu\" của người Hubula, mở cửa miễn phí; Bộ Du lịch xếp vào top 10 sự kiện trọng điểm quốc gia năm 2026.",
   "words": 123,
-  "keys": 15
+  "keys": 11
  },
  {
   "id": "kemiskinan-maret-2026",
@@ -701,7 +701,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2026 年 3 月贫困人口为 2293 万，比 2025 年 9 月减少 43 万；贫困率降至 8.07%，城市 6.34%、农村 10.67%。贫困线升至每人每月 669,235 盾，但支出不平等程度有所上升。",
   "summaryVi": "Cục Thống kê Indonesia công bố tháng 3/2026 có 22,93 triệu người nghèo, giảm 430.000 so với tháng 9/2025; tỷ lệ nghèo giảm còn 8,07%, thành thị 6,34%, nông thôn 10,67%. Chuẩn nghèo tăng lên 669.235 rupiah/người/tháng, nhưng mức bất bình đẳng chi tiêu tăng.",
   "words": 107,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "ekonomi-q2-2026",
@@ -717,7 +717,7 @@ window.CATALOG=[
   "summary": "印尼 2026 年二季度经济同比增长 5.29%，低于一季度的 5.61%，但高于 2025 年同期；上半年累计增长 5.45%，为五年来最高。",
   "summaryVi": "Kinh tế Indonesia quý II/2026 tăng 5,29% so với cùng kỳ, thấp hơn mức 5,61% của quý I nhưng cao hơn cùng kỳ năm 2025; cả nửa đầu năm tăng 5,45%, cao nhất trong 5 năm.",
   "words": 121,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "hpv-laki-laki-2026",
@@ -749,7 +749,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2026 年 6 月外国游客 139 万人次，同比下降 2.15%；但 1–6 月累计 745 万人次，增长 5.71%，为 2020 年以来最高。马来西亚、新加坡和澳大利亚游客最多。",
   "summaryVi": "Cục Thống kê Indonesia công bố tháng 6/2026 có 1,39 triệu lượt khách quốc tế, giảm 2,15% so với cùng kỳ; nhưng lũy kế tháng 1–6 đạt 7,45 triệu lượt, tăng 5,71%, cao nhất kể từ 2020. Khách Malaysia, Singapore và Australia đông nhất.",
   "words": 104,
-  "keys": 12
+  "keys": 9
  },
  {
   "id": "sawit-b50-2026",
@@ -765,7 +765,7 @@ window.CATALOG=[
   "summary": "印尼棕榈油企业联合会（GAPKI）预计，由于 B50 生物柴油强制政策增加国内消耗、而产量增长不足 2%，2026 年棕榈油出口量将减少；上半年毛棕榈油均价为每吨 1432 美元，预计价格将保持高位。",
   "summaryVi": "Liên hiệp Doanh nghiệp Dầu cọ Indonesia (GAPKI) dự báo do chính sách bắt buộc diesel sinh học B50 làm tăng tiêu thụ trong nước trong khi sản lượng tăng chưa đến 2%, lượng xuất khẩu dầu cọ năm 2026 sẽ giảm; giá dầu cọ thô trung bình nửa đầu năm là 1.432 USD/tấn và dự kiến duy trì ở mức cao.",
   "words": 119,
-  "keys": 14
+  "keys": 11
  },
  {
   "id": "kemarau-el-nino-2026",
@@ -781,7 +781,7 @@ window.CATALOG=[
   "summary": "印尼气象局预测，2026 年旱季高峰主要在 8 月（占陆地面积 48.84%）和 9 月（25.41%），厄尔尼诺将持续到 2027 年初，使旱季比往年更干，干旱、缺水和森林火灾风险上升。",
   "summaryVi": "Cơ quan Khí tượng Indonesia dự báo đỉnh mùa khô năm 2026 chủ yếu vào tháng 8 (48,84% diện tích đất liền) và tháng 9 (25,41%), El Nino kéo dài đến đầu năm 2027 khiến mùa khô khô hạn hơn mọi năm, nguy cơ hạn hán, thiếu nước và cháy rừng tăng.",
   "words": 118,
-  "keys": 15
+  "keys": 11
  },
  {
   "id": "lelang-5g-2026",
@@ -797,7 +797,7 @@ window.CATALOG=[
   "summary": "通信与数字部 7 月 21 日公布 700 MHz 和 2.6 GHz 频段拍卖结果，Telkomsel、Indosat 和 XLSmart 中标；中标方须在第五年让 5G 覆盖至少 51% 的人口，并为 538 个村庄提供 4G 服务。",
   "summaryVi": "Bộ Truyền thông và Kỹ thuật số ngày 21/7 công bố kết quả đấu giá băng tần 700 MHz và 2,6 GHz, Telkomsel, Indosat và XLSmart trúng thầu; bên thắng phải phủ sóng 5G tối thiểu 51% dân số vào năm thứ năm và cung cấp 4G cho 538 làng.",
   "words": 120,
-  "keys": 14
+  "keys": 11
  },
  {
   "id": "b50-biodiesel-2026",
@@ -813,7 +813,7 @@ window.CATALOG=[
   "summary": "印尼自 2026 年 7 月起强制推行 B50（柴油中掺 50% 棕榈油生物柴油），7 月 20 日已有 57% 的加油站供应，能矿部目标 10 月 1 日前全覆盖；预计全年减排 4446 万吨二氧化碳当量。",
   "summaryVi": "Indonesia bắt buộc áp dụng B50 (pha 50% diesel sinh học từ dầu cọ vào dầu diesel) từ tháng 7/2026; đến 20/7 đã có 57% cây xăng cung cấp, Bộ Năng lượng đặt mục tiêu phủ toàn bộ trước 1/10; dự kiến giảm 44,46 triệu tấn CO2 tương đương trong năm.",
   "words": 101,
-  "keys": 14
+  "keys": 9
  },
  {
   "id": "sekolah-rakyat-2026",
@@ -829,7 +829,7 @@ window.CATALOG=[
   "summary": "社会部统计，2026/2027 学年“人民学校”录取新生 28,478 人，在校生总数达 43,346 人；这是为贫困家庭孩子开办的免费寄宿学校，政府计划 2027 年学生超过 10 万人。",
   "summaryVi": "Bộ Xã hội cho biết năm học 2026/2027 \"Trường Nhân dân\" tuyển 28.478 học sinh mới, tổng số học sinh đạt 43.346; đây là trường nội trú miễn phí cho con em gia đình nghèo, chính phủ dự kiến năm 2027 vượt 100 nghìn học sinh.",
   "words": 108,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "mpls-2026",
@@ -845,7 +845,7 @@ window.CATALOG=[
   "summary": "2026/2027 学年 7 月 13 日开学，全国新生参加为期五天的“学校环境认识期”（MPLS）。今年推行“友善 MPLS”，严禁欺凌式迎新；初中等教育部长 Abdul Mu'ti 强调这不只是走过场的仪式。",
   "summaryVi": "Năm học 2026/2027 khai giảng ngày 13/7, học sinh mới trên cả nước tham gia \"Thời gian làm quen môi trường trường học\" (MPLS) kéo dài năm ngày. Năm nay áp dụng \"MPLS thân thiện\", nghiêm cấm bắt nạt học sinh mới; Bộ trưởng Abdul Mu'ti nhấn mạnh đây không chỉ là nghi thức hình thức.",
   "words": 115,
-  "keys": 11
+  "keys": 10
  },
  {
   "id": "jakarta-fair-2026",
@@ -861,7 +861,7 @@ window.CATALOG=[
   "summary": "为庆祝雅加达建城 499 周年举办的 2026 年雅加达博览会（PRJ）于 7 月 12 日闭幕，32 天里吸引 610 万人次，交易额 8.2 万亿印尼盾，超过目标。",
   "summaryVi": "Hội chợ Jakarta Fair (PRJ) 2026, tổ chức mừng 499 năm thành lập Jakarta, bế mạc ngày 12/7; trong 32 ngày thu hút 6,1 triệu lượt khách, giao dịch đạt 8,2 nghìn tỷ rupiah, vượt mục tiêu.",
   "words": 99,
-  "keys": 13
+  "keys": 9
  },
  {
   "id": "lrt-jakarta-1b",
@@ -877,7 +877,7 @@ window.CATALOG=[
   "summary": "雅加达轻轨 1B 期（Velodrome—Manggarai）完成最后一根梁的架设，全线贯通，6 月底总体进度 94%；预计 8 月运营，届时日客流可升至 8 万人次。",
   "summaryVi": "Giai đoạn 1B tuyến LRT Jakarta (Velodrome–Manggarai) hoàn tất lắp đặt dầm cuối cùng, nối thông toàn tuyến, tiến độ đến cuối tháng 6 đạt 94%; dự kiến vận hành tháng 8, khi đó lượng khách mỗi ngày có thể lên 80.000 lượt.",
   "words": 108,
-  "keys": 13
+  "keys": 10
  },
  {
   "id": "whoosh-wna-2026",
@@ -893,7 +893,7 @@ window.CATALOG=[
   "summary": "雅加达—万隆高铁 Whoosh 2026 年上半年接待外国乘客 184,740 人次，自 2023 年开通以来累计 86.6 万人次；马来西亚游客最多。",
   "summaryVi": "Tàu cao tốc Jakarta–Bandung Whoosh phục vụ 184.740 lượt khách nước ngoài trong nửa đầu năm 2026, cộng dồn 866.458 lượt kể từ khi vận hành năm 2023; khách Malaysia đông nhất.",
   "words": 76,
-  "keys": 14
+  "keys": 8
  },
  {
   "id": "tbc-2026",
@@ -909,7 +909,7 @@ window.CATALOG=[
   "summary": "卫生部调整结核病防控策略，要求对患者家人和密切接触者 100% 追踪检查。副部长称病例发现通报增加 31%，接受治疗人数增加 27%；印尼结核病例数居世界第二，目标 2030 年消除。",
   "summaryVi": "Bộ Y tế điều chỉnh chiến lược phòng chống lao, yêu cầu truy vết, xét nghiệm 100% người nhà và người tiếp xúc gần với bệnh nhân. Thứ trưởng cho biết số ca được phát hiện tăng 31%, số người được điều trị tăng 27%; Indonesia đứng thứ hai thế giới về số ca lao, mục tiêu loại trừ vào năm 2030.",
   "words": 110,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "film-jangan-buang-ibu",
@@ -925,7 +925,7 @@ window.CATALOG=[
   "summary": "家庭剧情片《别抛弃母亲》上映不到两周观影人次突破 218 万，跻身 2026 年印尼本土票房前五；今年上半年恐怖片依然主导影院，《Danur》终章以 360 多万人次领跑。",
   "summaryVi": "Phim chính kịch gia đình \"Jangan Buang Ibu\" chưa đầy hai tuần đã vượt 2,18 triệu lượt xem, lọt top 5 phim Indonesia ăn khách nhất năm 2026; nửa đầu năm nay phim kinh dị vẫn chiếm ưu thế, phần cuối \"Danur\" dẫn đầu với hơn 3,6 triệu lượt.",
   "words": 112,
-  "keys": 14
+  "keys": 10
  },
  {
   "id": "stok-beras-2026",
@@ -941,7 +941,7 @@ window.CATALOG=[
   "summary": "国家粮食物流局（Bulog）大米库存截至 2026 年 7 月 2 日达 518 万吨，创历史纪录；但同期中等大米零售价仍在上涨，6 月第三周全国均价为每公斤 14,402 印尼盾。",
   "summaryVi": "Tồn kho gạo do Bulog quản lý tính đến 2/7/2026 đạt 5,18 triệu tấn, kỷ lục lịch sử; nhưng giá bán lẻ gạo loại trung bình vẫn tăng, trung bình cả nước tuần thứ ba tháng 6 là 14.402 rupiah/kg.",
   "words": 114,
-  "keys": 14
+  "keys": 10
  },
  {
   "id": "polusi-jakarta-2026",
@@ -957,7 +957,7 @@ window.CATALOG=[
   "summary": "2026 年 7 月 2 日清晨，IQAir 数据显示雅加达空气质量指数达 174，位列全球大城市最差；居民被建议戴口罩、减少户外活动，雅加达正与气象局建立空气污染预警系统。",
   "summaryVi": "Sáng 2/7/2026, dữ liệu IQAir cho thấy chỉ số chất lượng không khí Jakarta lên 174, tệ nhất trong các thành phố lớn trên thế giới; người dân được khuyên đeo khẩu trang, hạn chế ra ngoài, Jakarta đang cùng BMKG xây dựng hệ thống cảnh báo sớm ô nhiễm.",
   "words": 101,
-  "keys": 12
+  "keys": 9
  },
  {
   "id": "lpdp-2026",
@@ -973,7 +973,7 @@ window.CATALOG=[
   "summary": "教育基金管理机构（LPDP）6 月 30 日开放 2026 年第二批奖学金申请，至 7 月 31 日截止，80% 名额用于战略产业相关理工科；2026 年总名额增至 5750 个，自 2013 年以来已资助 58,749 人。",
   "summaryVi": "Cơ quan Quản lý Quỹ Giáo dục (LPDP) ngày 30/6 mở đăng ký học bổng đợt hai năm 2026 đến hết 31/7, 80% suất dành cho các ngành STEM phục vụ công nghiệp chiến lược; tổng chỉ tiêu năm 2026 tăng lên 5.750 suất, từ năm 2013 đã tài trợ cho 58.749 người.",
   "words": 95,
-  "keys": 15
+  "keys": 9
  },
  {
   "id": "sekolah-garuda-2026",
@@ -989,7 +989,7 @@ window.CATALOG=[
   "summary": "四所新建“神鹰”优质高中将于 2026/2027 学年开学，从 3935 名报名者中选出 307 名首届学生；学校为寄宿制，侧重理工科，学生享受全额奖学金，7 月 20 日正式上课。",
   "summaryVi": "Bốn trường THPT Unggul Garuda mới sẽ khai giảng năm học 2026/2027, chọn 307 học sinh khóa đầu từ 3.935 người dự tuyển; trường nội trú, tập trung STEM, học sinh được học bổng toàn phần, chính thức học từ 20/7.",
   "words": 114,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "libur-sekolah-2026",
@@ -1005,7 +1005,7 @@ window.CATALOG=[
   "summary": "旅游部称 2025 年国内游客出行中 67.7% 是省内游，2026 年学校假期越来越多家庭选择离家近、花费少的目的地；2026 年 1–4 月国内游客出行 4.17 亿人次，全年目标约 11.8 亿人次。",
   "summaryVi": "Bộ Du lịch cho biết năm 2025, 67,7% chuyến đi của khách nội địa là trong tỉnh, kỳ nghỉ học 2026 ngày càng nhiều gia đình chọn điểm đến gần nhà, chi phí thấp; từ tháng 1 đến tháng 4/2026 khách nội địa thực hiện 417 triệu chuyến đi, mục tiêu cả năm khoảng 1,18 tỷ chuyến.",
   "words": 108,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "gempa-sigi-2026",
@@ -1021,7 +1021,7 @@ window.CATALOG=[
   "summary": "2026 年 6 月 16 日中苏拉威西发生 6.7 级地震，余震上千次；国家抗灾署统计锡吉县 2,533 座房屋受损，另有 110 座宗教场所受损。",
   "summaryVi": "Ngày 16/6/2026, trận động đất 6,7 độ xảy ra ở Trung Sulawesi, kèm hơn một nghìn dư chấn; BNPB thống kê 2.533 ngôi nhà ở huyện Sigi bị hư hại, cùng 110 cơ sở thờ tự.",
   "words": 97,
-  "keys": 13
+  "keys": 9
  },
  {
   "id": "indonesia-open-2026",
@@ -1037,7 +1037,7 @@ window.CATALOG=[
   "summary": "2026 年印尼羽毛球公开赛 6 月 7 日落幕，印尼两名决赛选手均告负：克里斯蒂输给加拿大的 Victor Lai，男双 Raymond/Joaquin 获亚军；安洗莹卫冕女单冠军。",
   "summaryVi": "Giải cầu lông Indonesia Open 2026 khép lại ngày 7/6, hai đại diện Indonesia vào chung kết đều thua: Jonatan Christie thua Victor Lai của Canada, đôi nam Raymond/Joaquin về nhì; An Se Young bảo vệ thành công ngôi vô địch đơn nữ.",
   "words": 122,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "hari-lingkungan-2026",
@@ -1053,7 +1053,7 @@ window.CATALOG=[
   "summary": "环境部以“为气候行动起来”为主题纪念 2026 年世界环境日，部长 Jumhur Hidayat 呼吁把垃圾分类变成日常习惯；印尼每年产生约 6000 万吨垃圾，政府同时推动全国“ASRI”运动和地方限塑法规。",
   "summaryVi": "Bộ Môi trường kỷ niệm Ngày Môi trường Thế giới 2026 với chủ đề \"Đã đến lúc hành động vì khí hậu\", Bộ trưởng Jumhur Hidayat kêu gọi biến phân loại rác thành thói quen hằng ngày; Indonesia mỗi năm thải ra khoảng 60 triệu tấn rác, chính phủ đồng thời thúc đẩy phong trào toàn quốc \"ASRI\" và quy định hạn chế nhựa ở địa phương.",
   "words": 123,
-  "keys": 15
+  "keys": 11
  },
  {
   "id": "lifting-minyak-2026",
@@ -1069,7 +1069,7 @@ window.CATALOG=[
   "summary": "上游油气特别工作组（SKK Migas）称，截至 2026 年 5 月 31 日石油提油量约为每天 57.62 万桶，低于国家预算设定的 61 万桶目标；天然气产量相对较好，机构希望年底前接近目标。",
   "summaryVi": "Lực lượng Đặc nhiệm Thượng nguồn Dầu khí (SKK Migas) cho biết tính đến 31/5/2026, sản lượng dầu khai thác bán được khoảng 576.200 thùng/ngày, thấp hơn mục tiêu 610.000 thùng trong ngân sách nhà nước; sản lượng khí khả quan hơn, cơ quan này kỳ vọng đến cuối năm sẽ gần đạt mục tiêu.",
   "words": 123,
-  "keys": 14
+  "keys": 11
  },
  {
   "id": "padi-april-2026",
@@ -1085,7 +1085,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2026 年 4 月全国稻谷收获面积 140 万公顷，同比减少 15.47%，稻谷产量 763 万吨干谷，下降 16.03%；1–4 月累计仍小幅增长，但 1–7 月预计下降，厄尔尼诺是风险之一。",
   "summaryVi": "Cục Thống kê Indonesia công bố diện tích thu hoạch lúa tháng 4/2026 là 1,40 triệu ha, giảm 15,47% so với cùng kỳ, sản lượng lúa 7,63 triệu tấn thóc khô, giảm 16,03%; lũy kế tháng 1–4 vẫn tăng nhẹ, nhưng tháng 1–7 dự kiến giảm, El Nino là một rủi ro.",
   "words": 118,
-  "keys": 10
+  "keys": 11
  },
  {
   "id": "neraca-april-2026",
@@ -1101,7 +1101,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2026 年 4 月贸易顺差仅 8910 万美元，为六年来最低；出口 253 亿美元，进口 252.1 亿美元，进口增速快于出口。不过印尼已连续 72 个月保持顺差，1–4 月累计顺差 56.4 亿美元。",
   "summaryVi": "Cục Thống kê Indonesia công bố thặng dư thương mại tháng 4/2026 chỉ 89,1 triệu USD, thấp nhất trong sáu năm; xuất khẩu 25,30 tỷ USD, nhập khẩu 25,21 tỷ USD, nhập khẩu tăng nhanh hơn xuất khẩu. Tuy vậy Indonesia đã duy trì thặng dư 72 tháng liên tiếp, lũy kế tháng 1–4 thặng dư 5,64 tỷ USD.",
   "words": 124,
-  "keys": 13
+  "keys": 11
  },
  {
   "id": "java-jazz-2026",
@@ -1117,7 +1117,7 @@ window.CATALOG=[
   "summary": "第 21 届爪哇爵士音乐节 5 月 29 日至 31 日首次在丹格朗县 NICE PIK 2 会展中心举行，国内外乐手同台，主办方增设接驳巴士方便观众；闭幕日观众与本土乐队一起合唱跳舞。",
   "summaryVi": "Lễ hội Java Jazz lần thứ 21 lần đầu diễn ra tại trung tâm hội chợ NICE PIK 2, huyện Tangerang, từ 29 đến 31/5, quy tụ nghệ sĩ trong và ngoài nước, ban tổ chức bố trí thêm xe đưa đón khán giả; ngày bế mạc, khán giả cùng hát và nhảy với các ban nhạc trong nước.",
   "words": 133,
-  "keys": 17
+  "keys": 12
  },
  {
   "id": "tka-sd-smp-2026",
@@ -1133,7 +1133,7 @@ window.CATALOG=[
   "summary": "初中等教育部 5 月 26 日公布小学和初中学业能力测试（TKA）成绩，学生通过学校领取成绩证书；印尼语平均分约 60 分，数学约 40 分。教育部强调成绩不用于给学校贴标签或排名。",
   "summaryVi": "Bộ Giáo dục Tiểu học và Trung học công bố kết quả kỳ thi Năng lực Học thuật (TKA) bậc tiểu học và THCS ngày 26/5, học sinh nhận giấy chứng nhận kết quả qua trường; điểm trung bình tiếng Indonesia khoảng 60, Toán khoảng 40. Bộ nhấn mạnh kết quả không dùng để dán nhãn hay xếp hạng trường.",
   "words": 110,
-  "keys": 13
+  "keys": 10
  },
  {
   "id": "snbt-2026",
@@ -1149,7 +1149,7 @@ window.CATALOG=[
   "summary": "2026 年国立大学统一机考（UTBK-SNBT）放榜：87.1 万名考生中 256,369 人被录取，录取率 29.42%；其中 86,118 人是 KIP 助学金申请者。",
   "summaryVi": "Kết quả kỳ thi máy tính tuyển sinh đại học công lập (UTBK-SNBT) 2026: trong 871.496 thí sinh có 256.369 người trúng tuyển, tỷ lệ 29,42%; trong đó 86.118 người là thí sinh đăng ký học bổng KIP Kuliah.",
   "words": 88,
-  "keys": 15
+  "keys": 8
  },
  {
   "id": "persib-juara-2026",
@@ -1165,7 +1165,7 @@ window.CATALOG=[
   "summary": "万隆 Persib 在联赛最后一轮 0:0 战平 Persijap，以 79 分与婆罗洲队同分，凭相互交锋成绩优势夺冠，成为印尼现代联赛史上首支实现三连冠的球队。",
   "summaryVi": "Persib Bandung hòa Persijap 0-0 ở vòng cuối, bằng 79 điểm với Borneo FC nhưng vô địch nhờ hơn về thành tích đối đầu, trở thành đội đầu tiên trong lịch sử giải vô địch hiện đại Indonesia ba lần liên tiếp đăng quang.",
   "words": 118,
-  "keys": 13
+  "keys": 11
  },
  {
   "id": "bi-rate-mei-2026",
@@ -1181,7 +1181,7 @@ window.CATALOG=[
   "summary": "印尼央行 5 月理事会议决定将基准利率 BI-Rate 上调 50 个基点至 5.25%，幅度超出多数经济学家预期，目的是稳定持续走弱的印尼盾汇率。",
   "summaryVi": "Ngân hàng Trung ương Indonesia quyết định tại cuộc họp Hội đồng Thống đốc tháng 5 nâng lãi suất cơ bản BI-Rate thêm 50 điểm cơ bản lên 5,25%, mạnh hơn dự đoán của đa số chuyên gia, nhằm ổn định tỷ giá rupiah đang suy yếu.",
   "words": 113,
-  "keys": 21
+  "keys": 10
  },
  {
   "id": "internet-apjii-2026",
@@ -1197,7 +1197,7 @@ window.CATALOG=[
   "summary": "印尼互联网服务商协会（APJII）调查显示，2026 年印尼网民达 235,261,078 人，普及率 81.72%；城市普及率高于农村，多数人每天上网 4–6 小时。",
   "summaryVi": "Khảo sát của Hiệp hội Nhà cung cấp Dịch vụ Internet Indonesia (APJII) cho thấy năm 2026 Indonesia có 235.261.078 người dùng Internet, tỷ lệ phổ cập 81,72%; thành thị cao hơn nông thôn, đa số dùng mạng 4–6 giờ mỗi ngày.",
   "words": 83,
-  "keys": 13
+  "keys": 8
  },
  {
   "id": "stunting-2026",
@@ -1213,7 +1213,7 @@ window.CATALOG=[
   "summary": "印尼儿童发育迟缓率为 19.8%，政府定下 2026 年降至 17.5%、2029 年降至 14.2% 的目标。卫生部称 12–24 个月是最关键时期，强调“零新增”，并为孕妇提供多种微量营养素补充剂。",
   "summaryVi": "Tỷ lệ trẻ suy dinh dưỡng thấp còi ở Indonesia là 19,8%, chính phủ đặt mục tiêu giảm còn 17,5% năm 2026 và 14,2% năm 2029. Bộ Y tế cho biết giai đoạn 12–24 tháng là quan trọng nhất, nhấn mạnh \"không có ca mới\" và cung cấp vi chất dinh dưỡng đa thành phần cho phụ nữ mang thai.",
   "words": 127,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "ekonomi-q1-2026",
@@ -1229,7 +1229,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布 2026 年一季度经济同比增长 5.61%，居民消费仍是主要动力；2026 年 2 月公开失业率为 4.68%，失业人数 724 万。",
   "summaryVi": "Cục Thống kê Indonesia công bố kinh tế quý I/2026 tăng 5,61% so với cùng kỳ, tiêu dùng của người dân vẫn là động lực chính; tỷ lệ thất nghiệp mở tháng 2/2026 là 4,68%, với 7,24 triệu người thất nghiệp.",
   "words": 106,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "udang-2026",
@@ -1245,7 +1245,7 @@ window.CATALOG=[
   "summary": "海洋与渔业部称，尽管去年出现铯-137 污染事件，截至 2026 年 4 月 26 日，印尼已出口约 3400 个集装箱的虾，价值逾 11 万亿盾；美国是最大市场，2025 年对美出口占虾出口总额的六成以上。",
   "summaryVi": "Bộ Biển và Thủy sản cho biết dù năm ngoái xảy ra vụ nhiễm cesium-137, đến 26/4/2026 Indonesia đã xuất khẩu khoảng 3.400 container tôm, trị giá hơn 11.000 tỷ rupiah; Mỹ là thị trường lớn nhất, năm 2025 chiếm hơn 60% kim ngạch xuất khẩu tôm.",
   "words": 117,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "piala-thomas-2026",
@@ -1261,7 +1261,7 @@ window.CATALOG=[
   "summary": "2026 年汤姆斯杯小组赛最后一轮，印尼男队 1:4 负于法国，以小组第三出局，这是印尼历史上首次未能小组出线；女队在尤伯杯获铜牌。",
   "summaryVi": "Ở lượt cuối vòng bảng Thomas Cup 2026, đội nam Indonesia thua Pháp 1-4 và bị loại với vị trí thứ ba, lần đầu tiên trong lịch sử không vượt qua vòng bảng; đội nữ giành huy chương đồng Uber Cup.",
   "words": 114,
-  "keys": 14
+  "keys": 10
  },
  {
   "id": "flpp-2026",
@@ -1277,7 +1277,7 @@ window.CATALOG=[
   "summary": "住房储蓄管理局（BP Tapera）称，截至 4 月 22 日，2026 年住房融资流动性便利（FLPP）补贴房贷只发放了 53,184 套，金额 6.61 万亿盾，而全年配额为 35 万套；政府同时把申请服务迁移到 Tapera Mobile 应用。",
   "summaryVi": "Cơ quan Quản lý Tiết kiệm Nhà ở (BP Tapera) cho biết đến 22/4/2026, khoản vay nhà trợ giá FLPP mới giải ngân 53.184 căn, trị giá 6,61 nghìn tỷ rupiah, trong khi hạn mức cả năm là 350.000 căn; chính phủ đồng thời chuyển dịch vụ đăng ký sang ứng dụng Tapera Mobile.",
   "words": 113,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "ka-sangkuriang-2026",
@@ -1309,7 +1309,7 @@ window.CATALOG=[
   "summary": "印尼咖啡出口商协会（AEKI）把 2026 年出口目标定为 33 万至 36 万吨咖啡豆；2025 年咖啡出口额 18.7 亿美元，增长 81.08%，美国是最大买家。印尼是世界第四大咖啡生产国。",
   "summaryVi": "Hiệp hội Nhà xuất khẩu Cà phê Indonesia (AEKI) đặt mục tiêu xuất khẩu năm 2026 từ 330.000 đến 360.000 tấn cà phê nhân; năm 2025 kim ngạch xuất khẩu cà phê đạt 1,87 tỷ USD, tăng 81,08%, Mỹ là khách mua lớn nhất. Indonesia là nước sản xuất cà phê lớn thứ tư thế giới.",
   "words": 107,
-  "keys": 14
+  "keys": 10
  },
  {
   "id": "mudik-2026",
@@ -1325,7 +1325,7 @@ window.CATALOG=[
   "summary": "2026 年开斋节返乡期间共有 1.4755 亿人次出行，比去年减少 4.57%，但乘坐公共交通的人增加了 10.87%。",
   "summaryVi": "Mùa về quê dịp Lebaran 2026 có tổng cộng 147,55 triệu người đi lại, ít hơn năm ngoái 4,57%, nhưng số người đi phương tiện công cộng tăng 10,87%.",
   "words": 101,
-  "keys": 16
+  "keys": 9
  },
  {
   "id": "pp-tunas-2026",
@@ -1341,7 +1341,7 @@ window.CATALOG=[
   "summary": "《电子系统治理中的儿童保护条例》（PP Tunas）3 月 28 日正式生效，YouTube、TikTok、Instagram 等 8 个高风险平台须暂停 16 岁以下儿童的账户，并实行更严格的年龄验证；通信与数字部称目的不是禁止儿童使用技术。",
   "summaryVi": "Nghị định về bảo vệ trẻ em trong quản trị hệ thống điện tử (PP Tunas) chính thức có hiệu lực ngày 28/3, 8 nền tảng rủi ro cao như YouTube, TikTok, Instagram phải tạm dừng tài khoản của trẻ dưới 16 tuổi và xác minh tuổi chặt chẽ hơn; Bộ Truyền thông và Kỹ thuật số cho biết mục đích không phải là cấm trẻ dùng công nghệ.",
   "words": 134,
-  "keys": 15
+  "keys": 12
  },
  {
   "id": "nyepi-bandara-2026",
@@ -1357,7 +1357,7 @@ window.CATALOG=[
   "summary": "巴厘岛安宁日（Nyepi）期间，伍拉·赖国际机场从 3 月 19 日早 6 点起关闭 24 小时，440 个定期商业航班停飞，19 架飞机在机场过夜。",
   "summaryVi": "Trong ngày Nyepi (Ngày Im lặng) ở Bali, sân bay quốc tế Ngurah Rai đóng cửa 24 giờ từ 6 giờ sáng ngày 19/3, 440 chuyến bay thương mại thường lệ ngừng hoạt động, 19 máy bay ở lại qua đêm tại sân bay.",
   "words": 113,
-  "keys": 13
+  "keys": 10
  },
  {
   "id": "campak-2026",
@@ -1373,7 +1373,7 @@ window.CATALOG=[
   "summary": "截至 2026 年第 8 周，印尼记录麻疹疑似病例 10,453 例、确诊 8,372 例、死亡 6 例，45 起暴发分布在 11 个省；卫生部在 102 个县市为 9–59 个月儿童补种麻疹风疹疫苗，目标接种率 95%。",
   "summaryVi": "Tính đến tuần thứ 8 năm 2026, Indonesia ghi nhận 10.453 ca nghi sởi, 8.372 ca xác nhận và 6 ca tử vong, 45 ổ dịch ở 11 tỉnh; Bộ Y tế tiêm vét vắc-xin sởi – rubella cho trẻ 9–59 tháng tuổi tại 102 huyện/thành phố, mục tiêu tỷ lệ tiêm chủng 95%.",
   "words": 107,
-  "keys": 12
+  "keys": 10
  },
  {
   "id": "thr-2026",
@@ -1389,7 +1389,7 @@ window.CATALOG=[
   "summary": "印尼人力部发布通知：私企员工的宗教节日津贴（THR）最迟须在开斋节前 7 天全额发放，不得分期；工作满 12 个月的员工可领一个月工资。",
   "summaryVi": "Bộ Nhân lực Indonesia ra thông tư: tiền thưởng lễ tôn giáo (THR) cho lao động doanh nghiệp tư nhân phải trả đủ chậm nhất 7 ngày trước lễ Idul Fitri, không được trả góp; người làm đủ 12 tháng được một tháng lương.",
   "words": 118,
-  "keys": 13
+  "keys": 11
  },
  {
   "id": "gerhana-bulan-2026",
@@ -1421,7 +1421,7 @@ window.CATALOG=[
   "summary": "政府按 2025 年第 28 号政府条例调整 OSS 系统，引入服务时限和“逾期视为批准”机制，并放宽 KKPR、基本要求等前置条件；截至 2 月底，NIB 发放量已达 1540 万个，其中超过 96% 发给微型企业。",
   "summaryVi": "Chính phủ điều chỉnh hệ thống OSS theo Nghị định số 28/2025, áp dụng thời hạn xử lý, cơ chế “quá hạn coi như chấp thuận” và nới lỏng các điều kiện tiên quyết như KKPR, Yêu cầu cơ bản; tính đến cuối tháng 2, số NIB đã cấp đạt 15,4 triệu, trong đó hơn 96% dành cho doanh nghiệp siêu nhỏ.",
   "words": 409,
-  "keys": 59
+  "keys": 37
  },
  {
   "id": "iims-2026",
@@ -1437,7 +1437,7 @@ window.CATALOG=[
   "summary": "2026 年印尼国际车展（IIMS）2 月 5 日至 15 日在雅加达举行，11 天吸引 580,250 人次，现场成交 8.7 万亿盾，高于去年的 8 万亿盾；主办方称后续跟进订单使总额升至 9.5 万亿盾，电动车更受关注。",
   "summaryVi": "Triển lãm Ô tô Quốc tế Indonesia (IIMS) 2026 diễn ra tại Jakarta từ 5 đến 15/2, trong 11 ngày thu hút 580.250 lượt khách, giao dịch tại chỗ 8.700 tỷ rupiah, cao hơn 8.000 tỷ năm ngoái; ban tổ chức cho biết sau khi cộng đơn hàng tiếp theo, tổng giá trị lên 9.500 tỷ rupiah, xe điện được quan tâm hơn.",
   "words": 103,
-  "keys": 11
+  "keys": 9
  },
  {
   "id": "harga-ramadan-2026",
@@ -1453,7 +1453,7 @@ window.CATALOG=[
   "summary": "2026 年斋月前，印尼多地辣椒、大葱等基本食品涨价，万隆市场小米辣卖到每公斤 10 万盾；贸易部称主要原因是收获季天气不佳，政府开展平价市场活动稳定价格。",
   "summaryVi": "Trước tháng Ramadan 2026, giá ớt, hành và các thực phẩm cơ bản tăng ở nhiều nơi, ớt hiểm ở chợ Bandung lên tới 100.000 rupiah/kg; Bộ Thương mại cho biết nguyên nhân chính là thời tiết xấu trong mùa thu hoạch, chính phủ tổ chức chợ bình ổn giá.",
   "words": 123,
-  "keys": 12
+  "keys": 11
  },
  {
   "id": "imlek-kuda-api",
@@ -1469,7 +1469,7 @@ window.CATALOG=[
   "summary": "2026 年 2 月 17 日是农历新年，进入火马年。雅加达唐人街草埔从 2 月初就挤满采购年货的人，大年初一数千人前往金德院。",
   "summaryVi": "Ngày 17/2/2026 là Tết Nguyên đán, mở đầu năm Bính Ngọ (Ngựa Lửa). Khu phố Hoa Glodok ở Jakarta đông người mua sắm từ đầu tháng 2; ngày Tết hàng nghìn người đến chùa Kim Đức Viện.",
   "words": 90,
-  "keys": 13
+  "keys": 8
  },
  {
   "id": "ekonomi-2025",
@@ -1485,7 +1485,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布，2025 年全年经济增长 5.11%，高于 2024 年；第四季度增速 5.39%，加工制造业是最大的增长来源，居民消费仍是主要支撑。",
   "summaryVi": "Cục Thống kê Indonesia công bố kinh tế cả năm 2025 tăng 5,11%, cao hơn năm 2024; quý IV tăng 5,39%, công nghiệp chế biến là nguồn tăng trưởng lớn nhất, tiêu dùng hộ gia đình vẫn là trụ cột chính.",
   "words": 114,
-  "keys": 18
+  "keys": 10
  },
  {
   "id": "neraca-dagang-2025",
@@ -1501,7 +1501,7 @@ window.CATALOG=[
   "summary": "印尼统计局公布 2025 年贸易顺差 410.5 亿美元，大于 2024 年；出口增长 6.15%，进口增长 2.83%；非油气顺差抵消了油气逆差，顺差已连续 68 个月。",
   "summaryVi": "Cục Thống kê Indonesia công bố thặng dư thương mại năm 2025 đạt 41,05 tỷ USD, lớn hơn năm 2024; xuất khẩu tăng 6,15%, nhập khẩu tăng 2,83%; thặng dư phi dầu khí bù cho thâm hụt dầu khí, đã 68 tháng liên tiếp thặng dư.",
   "words": 118,
-  "keys": 15
+  "keys": 11
  },
  {
   "id": "emas-antam-rekor",
@@ -1517,7 +1517,7 @@ window.CATALOG=[
   "summary": "2026 年 1 月 Antam 金条价格多次刷新纪录，29 日涨到每克 316.8 万印尼盾，一个月涨了 50 多万盾；背后是国际金价突破每盎司 5000 美元。",
   "summaryVi": "Trong tháng 1/2026, giá vàng miếng Antam liên tục lập kỷ lục, ngày 29 lên 3.168.000 rupiah mỗi gram, tăng hơn 500.000 rupiah trong một tháng; nguyên nhân là giá vàng thế giới vượt 5.000 USD mỗi ounce.",
   "words": 83,
-  "keys": 12
+  "keys": 8
  },
  {
   "id": "banjir-jakarta-2026",
@@ -1533,7 +1533,7 @@ window.CATALOG=[
   "summary": "2026 年 1 月下旬雅加达暴雨引发洪水，波及 6 个区 20 个村，1623 人到临时安置点避难；1 月 25 日起积水开始消退。",
   "summaryVi": "Cuối tháng 1/2026, mưa lớn gây lũ ở Jakarta, ảnh hưởng 20 phường thuộc 6 quận, 1.623 người phải đến điểm sơ tán; từ ngày 25/1 nước bắt đầu rút.",
   "words": 88,
-  "keys": 12
+  "keys": 8
  },
  {
   "id": "agak-laen-2",
@@ -1549,7 +1549,7 @@ window.CATALOG=[
   "summary": "印尼喜剧片《Agak Laen: Menyala Pantiku!》截至 2026 年 1 月 25 日观影人次达 1090 万，已是印尼史上最卖座的本土电影，正逼近《复仇者联盟 4》在印尼的票房纪录。",
   "summaryVi": "Phim hài Indonesia \"Agak Laen: Menyala Pantiku!\" tính đến 25/1/2026 đã có 10,9 triệu lượt khán giả, trở thành phim Indonesia ăn khách nhất mọi thời đại và đang tiến gần kỷ lục phòng vé của \"Avengers: Endgame\" tại Indonesia.",
   "words": 87,
-  "keys": 12
+  "keys": 8
  },
  {
   "id": "mbg-setahun",
@@ -1565,7 +1565,7 @@ window.CATALOG=[
   "summary": "免费营养餐计划实施一年，惠及 5550 万人，供餐厨房从 190 个增至 1.9 万多个；2026 年目标是覆盖 8290 万人。",
   "summaryVi": "Sau một năm, chương trình Bữa ăn dinh dưỡng miễn phí đã đến với 55,5 triệu người thụ hưởng, số bếp ăn tăng từ 190 lên hơn 19.000; mục tiêu năm 2026 là 82,9 triệu người.",
   "words": 123,
-  "keys": 16
+  "keys": 11
  },
  {
   "id": "ihsg-9000",
@@ -1581,7 +1581,7 @@ window.CATALOG=[
   "summary": "2026 年 1 月 14 日，印尼雅加达综合指数（IHSG）收涨 0.94%，报 9,032.58 点，首次收于 9000 点上方，创历史新高；与此同时印尼盾却持续走弱。",
   "summaryVi": "Ngày 14/1/2026, chỉ số tổng hợp IHSG của Indonesia đóng cửa tăng 0,94% lên 9.032,58 điểm, lần đầu tiên đóng cửa trên mốc 9.000 và lập kỷ lục mới; cùng lúc đó đồng rupiah lại tiếp tục suy yếu.",
   "words": 94,
-  "keys": 15
+  "keys": 8
  },
  {
   "id": "mobil-2025",
@@ -1597,6 +1597,6 @@ window.CATALOG=[
   "summary": "印尼汽车工业协会数据显示，2025 年汽车批发销量 80.37 万辆，同比下降 7.2%；丰田仍居首，比亚迪排第六；协会 2026 年目标 85 万辆。",
   "summaryVi": "Theo Hiệp hội Công nghiệp Ô tô Indonesia, doanh số bán buôn năm 2025 đạt 803.687 chiếc, giảm 7,2%; Toyota vẫn dẫn đầu, BYD xếp thứ sáu; mục tiêu năm 2026 là 850.000 chiếc.",
   "words": 83,
-  "keys": 12
+  "keys": 8
  }
 ];
