@@ -1,9 +1,10 @@
-# 全站词汇分级表（2026-12-11 初稿，经你抽查后第二轮调整）。用 Excel 或任何文本编辑器都能改，只改“级别”一列即可。
+# 全站词汇分级表（2026-12-11 经你两轮意见调整）。用 Excel 或任何文本编辑器都能改，只改“级别”一列即可。
+# 分级标准：看日常生活里用不用得上。A＝生活中常用的词和表达（含句型、比较、数量说法）；B＝新闻/专业领域词、抽象词，即使看得懂也算 B；C＝公文、专业术语、复杂书面词。
 # 级别：A 基础 / B 中级 / C 高级 / N 人名、地名、机构名、外语词等（照常显示释义，但不作为重点词）
 # 类型：词 = 单个词；搭配 = 固定搭配（phrases）。“篇数”= 在多少篇文章里出现。
 # 重点词规则（第 4 天起生效）：初级文章以 A 为主、少量 B；中级以 B 为主、少量 C；高级以 C 为主、加 B；A 级不作为中高级文章的重点词。
 级别	类型	词条	中文	篇数
-B	搭配	abad ke-17	17 世纪	1
+A	搭配	abad ke-17	17 世纪	1
 B	搭配	agen perjalanan daring	在线旅行社	1
 A	搭配	air bersih	清洁用水	1
 C	搭配	akar rumput	基层（草根）	1
@@ -11,7 +12,7 @@ A	搭配	akhir 2026	2026 年底	1
 A	搭配	akhir tahun	年底	3
 B	搭配	akibat dbd	因登革出血热	1
 B	搭配	aksi iklim	气候行动	1
-B	搭配	alas kaki	鞋类	1
+A	搭配	alas kaki	鞋类	1
 B	搭配	alur sungai	河道	1
 C	搭配	ambang batas	门槛、界限	1
 N	搭配	amerika serikat	美国	2
@@ -19,19 +20,19 @@ A	搭配	anak laki-laki	男孩	1
 A	搭配	anak perempuan	女孩	1
 C	搭配	angin puting beliung	龙卷风	1
 C	搭配	angin segar	好消息、新气象（原义：清风）	1
-A	搭配	angkat besi	举重	1
+B	搭配	angkat besi	举重	1
 B	搭配	angkatan kerja	劳动力	1
 N	搭配	angkatan pertama	首届	1
-B	搭配	angkutan umum	公共交通	1
+A	搭配	angkutan umum	公共交通	1
 A	搭配	antara lain	包括、其中有	1
-B	搭配	apabila dibandingkan dengan	与……相比	1
-B	搭配	asal malaysia	来自马来西亚的	1
+A	搭配	apabila dibandingkan dengan	与……相比	1
+A	搭配	asal malaysia	来自马来西亚的	1
 B	搭配	aset aman	避险资产	1
 N	搭配	asia tenggara	东南亚	1
 N	搭配	asosiasi penambang nikel indonesia	印尼镍矿商协会（APNI）	1
 A	搭配	awal 2027	2027 年初	1
-A	搭配	babak awal	早期轮次、首轮	1
-A	搭配	babak baru	新篇章	1
+B	搭配	babak awal	早期轮次、首轮	1
+B	搭配	babak baru	新篇章	1
 N	搭配	badan gizi nasional	国家营养署（BGN）	1
 B	搭配	badan hukum	法人（实体）	1
 N	搭配	badan koordinasi penanaman modal	投资协调委员会（BKPM）	1
@@ -58,12 +59,12 @@ A	搭配	bawang merah	红葱	1
 A	搭配	bawang putih	大蒜	1
 C	搭配	bayangan inti	本影	1
 N	搭配	bbm	燃油（bahan bakar minyak）	1
-A	搭配	beasiswa penuh	全额奖学金	1
-B	搭配	belakangan ini	最近、近来	1
+B	搭配	beasiswa penuh	全额奖学金	1
+A	搭配	belakangan ini	最近、近来	1
 B	搭配	belanja pemerintah	政府支出	1
-A	搭配	belanja rumah tangga	家庭支出	1
-A	搭配	belum otomatis	并不自动、未必	1
-B	搭配	belum sepenuhnya	尚未完全	1
+B	搭配	belanja rumah tangga	家庭支出	1
+B	搭配	belum otomatis	并不自动、未必	1
+A	搭配	belum sepenuhnya	尚未完全	1
 B	搭配	berangkat maupun mendarat	起飞或降落	1
 B	搭配	beras medium	中等（品质）大米	1
 A	搭配	berbagai daerah	各地	1
@@ -79,26 +80,26 @@ B	搭配	bermain imbang	战平	1
 C	搭配	berorientasi ekspor	出口导向的	1
 B	搭配	bersamaan dengan itu	与此同时	1
 B	搭配	berskala besar	大规模的	1
-B	搭配	bertanggung jawab	负责任的	1
+A	搭配	bertanggung jawab	负责任的	1
 A	搭配	biaya hidup	生活费	1
 A	搭配	biaya kuliah	大学学费	1
-A	搭配	biaya produksi	生产成本	2
+B	搭配	biaya produksi	生产成本	2
 A	搭配	biji kopi	咖啡豆	1
 B	搭配	bijih nikel	镍矿	1
 B	搭配	budi daya	养殖	1
-B	搭配	bukan sekadar	不只是	1
-B	搭配	bulan berturut-turut	连续……个月	1
+A	搭配	bukan sekadar	不只是	1
+A	搭配	bulan berturut-turut	连续……个月	1
 B	搭配	bulan imunisasi anak sekolah	学龄儿童免疫月（BIAS）	1
 A	搭配	bulan sebelumnya	上个月	2
 A	搭配	bulan yang sama	同一个月	1
 A	搭配	bulu tangkis	羽毛球	2
 N	搭配	bundaran hi	印尼酒店环岛（Bundaran HI）	1
 N	搭配	bursa efek indonesia	印尼证券交易所（BEI）	1
-B	搭配	cabai rawit	小米辣	1
-A	搭配	cabang olahraga	运动项目	1
+A	搭配	cabai rawit	小米辣	1
+B	搭配	cabang olahraga	运动项目	1
 B	搭配	cadangan beras	储备大米	1
 B	搭配	cadangan devisa	外汇储备	1
-A	搭配	calon ibu	未来的母亲	1
+B	搭配	calon ibu	未来的母亲	1
 C	搭配	catatan kelam	黑暗的记录、污点	1
 N	搭配	catur brata penyepian	安宁日四戒（不点火、不工作、不出行、不娱乐）	1
 A	搭配	cek kesehatan gratis	免费体检（CKG）	1
@@ -110,13 +111,13 @@ B	搭配	daerah operasi	运营区	1
 B	搭配	daging ayam ras	肉鸡肉	1
 A	搭配	dalam dan luar negeri	国内外	1
 A	搭配	dalam negeri	国内	2
-A	搭配	dalam provinsi	省内	1
-A	搭配	dampak ekonomi	经济效益、经济影响	1
+B	搭配	dalam provinsi	省内	1
+B	搭配	dampak ekonomi	经济效益、经济影响	1
 C	搭配	dan turunannya	及其衍生品	1
 B	搭配	dana abadi	永久基金	1
-A	搭配	dana pinjaman	贷款资金	1
+B	搭配	dana pinjaman	贷款资金	1
 B	搭配	dari mancanegara	来自国外	1
-B	搭配	dari sisi	从……方面看	3
+A	搭配	dari sisi	从……方面看	3
 B	搭配	dari sisi sebaran	从分布上看	1
 C	搭配	dasar penghitungan	计算依据	1
 N	搭配	data center	数据中心	1
@@ -127,7 +128,7 @@ B	搭配	daya tarik	吸引力	1
 B	搭配	demam berdarah	登革热	1
 B	搭配	demam berdarah dengue	登革出血热（DBD）	1
 B	搭配	dengan asumsi	假设、按……计算	1
-B	搭配	dengan demikian	由此、因此	1
+A	搭配	dengan demikian	由此、因此	1
 A	搭配	dengan syarat	以……为条件	1
 N	搭配	deposit facility	存款便利（央行隔夜存款工具）	1
 N	搭配	deputi bidang	分管……的副局长	1
@@ -136,8 +137,8 @@ B	搭配	desa dan kelurahan	村和街道	1
 A	搭配	desa wisata	旅游村	1
 B	搭配	deteksi dini	早期发现	1
 A	搭配	detik terakhir	最后一刻	1
-B	搭配	di antaranya	其中	3
-A	搭配	di atas puncak	高出峰顶	1
+A	搭配	di antaranya	其中	3
+B	搭配	di atas puncak	高出峰顶	1
 A	搭配	di dalam negeri	在国内	1
 B	搭配	di kisaran	在……范围内	2
 A	搭配	di lapangan	在实地	1
@@ -148,7 +149,7 @@ B	搭配	di sisi pembangunan	建设方面	1
 A	搭配	di tengah	在……之中	2
 B	搭配	di tengah tekanan	在压力之下	1
 B	搭配	diarahkan untuk	面向、用于	1
-B	搭配	dibandingkan biasanya	比往常	1
+A	搭配	dibandingkan biasanya	比往常	1
 B	搭配	diikuti	其次是	1
 B	搭配	dinyatakan lolos	被宣布入选	1
 N	搭配	direktorat jenderal ketenagalistrikan	电力总司（Ditjen Gatrik）	1
@@ -158,12 +159,12 @@ B	搭配	direktur utama	总裁、总经理	2
 C	搭配	disulap menjadi	被改造成（像变魔术一样）	1
 C	搭配	ditopang oleh	由……支撑	1
 N	搭配	dki jakarta	雅加达首都特区	2
-B	搭配	dokter spesialis	专科医生	1
+A	搭配	dokter spesialis	专科医生	1
 B	搭配	domestik maupun mancanegara	国内外的	1
 A	搭配	drama keluarga	家庭剧情片	1
-B	搭配	dua bulan berturut-turut	连续两个月	1
+A	搭配	dua bulan berturut-turut	连续两个月	1
 B	搭配	dua dekade	二十年	1
-B	搭配	dua kali lipat	两倍、翻一番	1
+A	搭配	dua kali lipat	两倍、翻一番	1
 B	搭配	edukasi keuangan	金融知识教育	1
 B	搭配	edukasi konsumen	消费者教育	1
 B	搭配	ekonomi digital	数字经济	1
@@ -174,7 +175,7 @@ A	搭配	enam tahun terakhir	近六年	1
 B	搭配	energi baru terbarukan	新能源和可再生能源（EBT）	1
 N	搭配	energi dan sumber daya mineral	能源和矿产资源（ESDM）	1
 C	搭配	entitas bisnis	企业实体	1
-A	搭配	era modern	现代时代	1
+B	搭配	era modern	现代时代	1
 B	搭配	faktor utama	主要因素	1
 B	搭配	fase akhir	最后阶段	1
 B	搭配	fase grup	小组赛阶段	1
@@ -188,16 +189,16 @@ C	搭配	gabah kering giling	干谷（GKG，可直接碾米的干稻谷）	1
 N	搭配	gabungan industri kendaraan bermotor indonesia	印尼汽车工业协会（Gaikindo）	1
 B	搭配	ganda putra	男子双打	1
 B	搭配	garis kemiskinan	贫困线	1
-A	搭配	gas bumi	天然气	1
+B	搭配	gas bumi	天然气	1
 B	搭配	gas rumah kaca	温室气体	1
 A	搭配	gempa bumi	地震	2
-B	搭配	gempa susulan	余震	1
+A	搭配	gempa susulan	余震	1
 B	搭配	gempa utama	主震	1
 N	搭配	general manager	总经理	1
 B	搭配	gerhana bulan total	月全食	1
 B	搭配	gerhana matahari	日食	1
 C	搭配	girder terakhir	最后一根梁	1
-B	搭配	gizi seimbang	均衡营养	1
+A	搭配	gizi seimbang	均衡营养	1
 B	搭配	grafik perjalanan kereta api	列车运行图（Gapeka）	1
 B	搭配	guna memenuhi	以满足	1
 N	搭配	half marathon	半程马拉松	1
@@ -207,7 +208,7 @@ A	搭配	harga emas	金价	1
 A	搭配	harga jual	售价	1
 N	搭配	hari batik nasional	全国蜡染日	1
 N	搭配	hari belanja online nasional	全国网购节（Harbolnas）	1
-B	搭配	hari jadi	诞辰、建城纪念日	1
+A	搭配	hari jadi	诞辰、建城纪念日	1
 A	搭配	hari kerja	工作日	1
 A	搭配	hari libur	假日	1
 N	搭配	hari lingkungan hidup sedunia	世界环境日	1
@@ -242,17 +243,17 @@ B	搭配	jaminan kehilangan pekerjaan	失业保障（JKP）	1
 B	搭配	jaminan mutu	质量保障	1
 A	搭配	jarak dekat	近距离	1
 A	搭配	jarak jauh	长途	1
-A	搭配	jasa internet	互联网服务	1
-B	搭配	jatuh pada	（节日）落在某天	1
+B	搭配	jasa internet	互联网服务	1
+A	搭配	jatuh pada	（节日）落在某天	1
 A	搭配	jauh di bawah	远低于	1
 A	搭配	jauh lebih besar	远远更大	1
 N	搭配	jawa barat	西爪哇省	2
 N	搭配	jawa tengah	中爪哇省	2
 B	搭配	juta kaki kubik per hari	百万立方英尺/天	1
-B	搭配	kabut asap	烟霾	1
+A	搭配	kabut asap	烟霾	1
 B	搭配	kabut tipis	薄雾	1
 B	搭配	kalah telak	惨败	1
-B	搭配	kali lipat	……倍	1
+A	搭配	kali lipat	……倍	1
 N	搭配	kalimantan barat	西加里曼丹省	1
 N	搭配	kalimantan tengah	中加里曼丹省	1
 A	搭配	kampung halaman	家乡、老家	1
@@ -277,15 +278,15 @@ B	搭配	kegiatan belajar mengajar	教学活动	1
 B	搭配	kegiatan usaha	经营活动	1
 B	搭配	kejadian luar biasa	疫情暴发（KLB）	1
 C	搭配	kekebalan kelompok	群体免疫	1
-A	搭配	kelapa sawit	油棕	1
-A	搭配	kelas layanan	服务等级	1
+B	搭配	kelapa sawit	油棕	1
+B	搭配	kelas layanan	服务等级	1
 B	搭配	kelebihan pasokan	供过于求、供应过剩	1
 B	搭配	kelompok sensitif	敏感人群	1
 B	搭配	keluar sebagai pemenang	胜出、成为赢家	1
 B	搭配	kemampuan bayar	还款能力	1
 C	搭配	kembali bergeliat	再度活跃	1
 A	搭配	kembali lagi	再来、重返	1
-A	搭配	kembali mencatat	再度录得	1
+B	搭配	kembali mencatat	再度录得	1
 N	搭配	kementerian energi dan sumber daya mineral	能源与矿产资源部（ESDM）	1
 N	搭配	kementerian esdm	能矿部	1
 N	搭配	kementerian investasi dan hilirisasi	投资与下游化部	1
@@ -302,10 +303,10 @@ B	搭配	kemudahan berusaha	营商便利	1
 B	搭配	kendaraan bermotor	机动车	1
 A	搭配	kendaraan listrik	电动车	1
 C	搭配	kendati demikian	尽管如此	1
-B	搭配	kenyataan pahit	残酷的现实	1
+A	搭配	kenyataan pahit	残酷的现实	1
 N	搭配	kepala bps	统计局局长	1
 B	搭配	kepala daerah	地方首长	1
-B	搭配	kepala keluarga	户（户主）	1
+A	搭配	kepala keluarga	户（户主）	1
 N	搭配	kepala pusat	中心主任	1
 B	搭配	kepastian hukum	法律确定性	1
 B	搭配	keputusan presiden	总统决定（Keppres）	1
@@ -319,7 +320,7 @@ B	搭配	ketua umum	总主席	2
 N	搭配	kip kuliah	KIP 大学助学金	1
 B	搭配	kirab budaya	文化巡游	1
 B	搭配	klasemen akhir	最终排名榜	1
-A	搭配	klinik konsultasi	咨询门诊（现场答疑）	1
+B	搭配	klinik konsultasi	咨询门诊（现场答疑）	1
 B	搭配	kode qr	二维码	1
 C	搭配	kolom erupsi	喷发柱	1
 B	搭配	komoditas nonmigas	非油气商品	1
@@ -327,23 +328,23 @@ B	搭配	kompleks parlemen	国会大厦	1
 B	搭配	kondisi geografis	地理条件	1
 B	搭配	konferensi pers	新闻发布会	3
 C	搭配	konflik geopolitik	地缘政治冲突	1
-A	搭配	konsumsi pangan	粮食消费、食用	1
+B	搭配	konsumsi pangan	粮食消费、食用	1
 B	搭配	konsumsi rumah tangga	居民（家庭）消费	3
 B	搭配	kontak erat	密切接触者	1
 N	搭配	korea selatan	韩国	1
 A	搭配	kota besar	大城市	1
 N	搭配	kota jakarta	雅加达市	1
-A	搭配	kota-kota penting	重要城市	1
+B	搭配	kota-kota penting	重要城市	1
 B	搭配	kpr subsidi	补贴房贷	1
 B	搭配	kredit macet	坏账	1
-A	搭配	kualitas premium	优质	1
+B	搭配	kualitas premium	优质	1
 A	搭配	kualitas udara	空气质量	2
 B	搭配	kuartal keempat	第四季度	1
-A	搭配	kuda api	火马（丙午年）	1
-A	搭配	kuota produksi	生产配额	1
+B	搭配	kuda api	火马（丙午年）	1
+B	搭配	kuota produksi	生产配额	1
 A	搭配	kurang lebih	大约	1
-B	搭配	kurang mampu	贫困的、经济困难的	1
-A	搭配	kurang mendukung	不太有利	1
+A	搭配	kurang mampu	贫困的、经济困难的	1
+B	搭配	kurang mendukung	不太有利	1
 C	搭配	laga pamungkas	收官战	1
 B	搭配	laju pertumbuhan	增长速度	1
 A	搭配	lama tinggal	停留时间	1
@@ -351,15 +352,15 @@ C	搭配	landasan hukum	法律基础	1
 A	搭配	langit cerah	天空晴朗	1
 B	搭配	lapangan usaha	行业、经济部门	1
 B	搭配	larangan tegas	严格禁令	1
-A	搭配	latihan bebas	自由练习	1
+B	搭配	latihan bebas	自由练习	1
 N	搭配	layanan shuttle	接驳服务	1
-A	搭配	layar lebar	大银幕、电影	1
+B	搭配	layar lebar	大银幕、电影	1
 A	搭配	lebih awal	提早	1
 A	搭配	lebih cepat dibandingkan	比……更快	1
-B	搭配	lebih dini	更早	1
+A	搭配	lebih dini	更早	1
 A	搭配	lebih rendah	更低	1
 A	搭配	lebih sedikit	更少	1
-B	搭配	lebih tinggi daripada	比……更高	1
+A	搭配	lebih tinggi daripada	比……更高	1
 N	搭配	lembaga pengelola dana pendidikan	教育基金管理机构（LPDP）	1
 N	搭配	lending facility	贷款便利（央行隔夜贷款工具）	1
 C	搭配	level psikologis	心理关口	1
@@ -383,7 +384,7 @@ A	搭配	makanan dan minuman	餐饮（F&B）	1
 B	搭配	makanan, minuman, dan tembakau	食品、饮料和烟草	1
 N	搭配	maluku utara	北马鲁古省	1
 C	搭配	mandatori biodiesel	生物柴油强制掺混政策	1
-B	搭配	masa berlaku	有效期	1
+A	搭配	masa berlaku	有效期	1
 B	搭配	masa kerja	工龄、工作年限	2
 B	搭配	masa pengenalan lingkungan sekolah	学校环境认识期（MPLS）	2
 B	搭配	masa transisi	过渡期	2
@@ -392,23 +393,23 @@ C	搭配	masuk jajaran	跻身……之列	1
 C	搭配	mata sembab	哭肿的眼睛	1
 B	搭配	mata telanjang	肉眼	1
 N	搭配	maung bandung	“万隆猛虎”（Persib 绰号）	1
-A	搭配	medali perunggu	铜牌	1
+B	搭配	medali perunggu	铜牌	1
 A	搭配	media sosial	社交媒体	1
 B	搭配	melaju kencang	一路飞驰、势头强劲	1
-B	搭配	melakukan perjalanan	出行、旅行	1
+A	搭配	melakukan perjalanan	出行、旅行	1
 B	搭配	melampaui target	超过目标	1
 B	搭配	melebihi kapasitas	超负荷	1
 B	搭配	melonjak tajam	大幅飙升	1
 C	搭配	mematangkan kesepakatan	敲定协议	1
-A	搭配	memberi label	贴标签	1
+B	搭配	memberi label	贴标签	1
 C	搭配	membukukan transaksi	实现成交额	1
 C	搭配	memutus rantai penularan	切断传播链	1
 B	搭配	menang telak	大胜	1
-B	搭配	menarik perhatian	吸引注意	1
-B	搭配	mencetak rekor	创纪录	2
+A	搭配	menarik perhatian	吸引注意	1
+A	搭配	mencetak rekor	创纪录	2
 B	搭配	menempuh pendidikan	求学	1
 B	搭配	mengangkat trofi	捧起奖杯	1
-B	搭配	mengisi libur	度过假期	1
+A	搭配	mengisi libur	度过假期	1
 A	搭配	meninggal dunia	去世	2
 N	搭配	menteri kesehatan	卫生部长	1
 N	搭配	menteri pariwisata	旅游部长	1
@@ -417,40 +418,40 @@ N	搭配	menteri pendidikan dasar dan menengah	初中等教育部长	1
 N	搭配	menteri perdagangan	贸易部长	1
 N	搭配	menteri perhubungan	交通部长	2
 N	搭配	menteri sosial	社会部长	1
-B	搭配	menyentuh hati	感人的	1
+A	搭配	menyentuh hati	感人的	1
 A	搭配	merah putih	红白（指印尼国家队）	1
 C	搭配	merangkak naik	逐步上涨（爬升）	1
-A	搭配	merawat tradisi	守护传统	1
+B	搭配	merawat tradisi	守护传统	1
 A	搭配	meski begitu	尽管如此	2
-B	搭配	meski demikian	尽管如此	2
+A	搭配	meski demikian	尽管如此	2
 B	搭配	metrik ton	公吨	1
 B	搭配	mikrogram per meter kubik	每立方米微克	1
 A	搭配	minggu ke-8	第 8 周	1
 B	搭配	minim akses	缺乏机会、资源	1
-A	搭配	minyak bumi	原油、石油	1
-A	搭配	minyak kelapa sawit	棕榈油	1
-A	搭配	minyak sawit	棕榈油	1
+B	搭配	minyak bumi	原油、石油	1
+B	搭配	minyak kelapa sawit	棕榈油	1
+B	搭配	minyak sawit	棕榈油	1
 B	搭配	minyak sawit mentah	毛棕榈油（CPO）	1
 A	搭配	mobil listrik	电动汽车	2
 N	搭配	motor show	车展	1
 N	搭配	mrt jakarta	雅加达 MRT	1
-B	搭配	mudah diakses	交通便利	1
-B	搭配	mulai berlaku	开始生效	1
+A	搭配	mudah diakses	交通便利	1
+A	搭配	mulai berlaku	开始生效	1
 B	搭配	mulai beroperasi	开始运营	1
-B	搭配	mulai membaik	开始好转	1
+A	搭配	mulai membaik	开始好转	1
 A	搭配	musim hujan	雨季	2
-B	搭配	musim kemarau	旱季	2
-A	搭配	musim panen	收获季	1
+A	搭配	musim kemarau	旱季	2
+B	搭配	musim panen	收获季	1
 B	搭配	naik tipis	小幅上升	1
 N	搭配	natural gas liquid	天然气凝液（NGL）	1
 A	搭配	negara asal	来源国	1
-A	搭配	negara mitra	伙伴国家	1
+B	搭配	negara mitra	伙伴国家	1
 B	搭配	negara produsen	生产国	1
 A	搭配	negara tujuan	目的地国家	1
-A	搭配	negara tujuan ekspor	出口目的国	1
+B	搭配	negara tujuan ekspor	出口目的国	1
 A	搭配	negeri sendiri	本国	1
 B	搭配	neraca perdagangan	贸易差额	2
-A	搭配	nilai transaksi	交易额	1
+B	搭配	nilai transaksi	交易额	1
 B	搭配	nilai tukar	汇率	3
 B	搭配	nilai tukar petani	农民交换比价（NTP）	1
 B	搭配	nomor induk berusaha	营业识别号（NIB）	1
@@ -473,16 +474,16 @@ B	搭配	padat karya	劳动密集型	1
 A	搭配	pagi dan sore	早晚	1
 A	搭配	paket wisata	旅游套餐	1
 A	搭配	paling lambat	最迟	1
-A	搭配	panggung utama	主舞台	1
+B	搭配	panggung utama	主舞台	1
 B	搭配	pangsa pasar	客源、市场份额	1
 B	搭配	panjat tebing	攀岩	1
 N	搭配	papua nugini	巴布亚新几内亚	1
 N	搭配	papua pegunungan	山地巴布亚省	1
-A	搭配	partai final	决赛	1
+B	搭配	partai final	决赛	1
 C	搭配	paruh pertama	上半年	1
 B	搭配	pasar akhir	终端市场	1
-A	搭配	pasar global	全球市场	1
-A	搭配	pasar internasional	国际市场	2
+B	搭配	pasar global	全球市场	1
+B	搭配	pasar internasional	国际市场	2
 B	搭配	pasar keuangan global	全球金融市场	1
 B	搭配	pasar saham	股票市场	1
 B	搭配	pasar spot	现货市场	1
@@ -505,13 +506,13 @@ C	搭配	pembentukan modal tetap bruto	固定资本形成总额	1
 C	搭配	pemberantasan sarang nyamuk	清除蚊子孳生地（PSN）	1
 B	搭配	pemegang paspor	护照持有人	2
 B	搭配	pemenang tunggal	唯一赢家	1
-A	搭配	pemerintah daerah	地方政府	2
-A	搭配	pemerintah provinsi	省政府	2
+B	搭配	pemerintah daerah	地方政府	2
+B	搭配	pemerintah provinsi	省政府	2
 B	搭配	pemicu utama	主要原因	1
 B	搭配	pemutusan hubungan kerja	解雇、裁员（PHK）	1
 B	搭配	penanaman modal asing	外国直接投资（PMA）	1
 B	搭配	penanaman modal dalam negeri	国内投资（PMDN）	1
-A	搭配	penduduk miskin	贫困人口	1
+B	搭配	penduduk miskin	贫困人口	1
 B	搭配	penerima manfaat	受益人	1
 B	搭配	penerima upah	领工资者	1
 C	搭配	pengadaan sarana	车辆（设施）采购	1
@@ -529,13 +530,13 @@ B	搭配	per kapita per bulan	每人每月	1
 A	搭配	per kilogram	每公斤	2
 A	搭配	per liter	每升	1
 A	搭配	per ton	每吨	1
-A	搭配	perahu panjang	长船	1
+B	搭配	perahu panjang	长船	1
 B	搭配	peraturan pemerintah	政府条例（PP）	2
 C	搭配	peraturan perundang-undangan	法律法规	1
 B	搭配	peraturan presiden	总统条例（Perpres）	1
 B	搭配	perempat final	四分之一决赛、八强	1
 B	搭配	perguruan tinggi negeri	国立大学（PTN）	1
-A	搭配	peringkat kedua dunia	世界第二	1
+B	搭配	peringkat kedua dunia	世界第二	1
 B	搭配	peringkat keempat	第四名	1
 A	搭配	peringkat pertama	第一名	1
 A	搭配	periode yang sama	同期	6
@@ -544,13 +545,13 @@ B	搭配	perjalanan perdana	首发班次	1
 B	搭配	perkiraan awal	最初预测	1
 B	搭配	perluasan pasar	拓展市场	1
 B	搭配	permintaan domestik	国内需求	1
-B	搭配	permohonan maaf	道歉	1
+A	搭配	permohonan maaf	道歉	1
 B	搭配	pernyataan mandiri	自我声明	1
 B	搭配	pernyataan tertulis	书面声明	1
 B	搭配	persen poin	百分点	1
-B	搭配	persetujuan orang tua	家长同意	1
+A	搭配	persetujuan orang tua	家长同意	1
 B	搭配	persyaratan dasar	基本要求：申请营业许可的前置条件，例如 KKPR、环境审批、PBG 和 SLF	1
-B	搭配	pertama kalinya	第一次	1
+A	搭配	pertama kalinya	第一次	1
 B	搭配	perubahan iklim	气候变化	1
 B	搭配	pesanan ekspor baru	新出口订单	1
 B	搭配	peserta didik	在校学生	4
@@ -560,10 +561,10 @@ N	搭配	piala aff	东南亚杯（AFF 杯）	1
 N	搭配	piala asia	亚洲杯	1
 N	搭配	piala thomas	汤姆斯杯（世界男子羽毛球团体赛）	1
 N	搭配	piala uber	尤伯杯（世界女子羽毛球团体赛）	1
-B	搭配	pilah sampah	垃圾分类	1
+A	搭配	pilah sampah	垃圾分类	1
 B	搭配	pinjaman daring	网络借贷（pindar）	1
 C	搭配	pita frekuensi	频段	1
-B	搭配	plastik sekali pakai	一次性塑料制品	1
+A	搭配	plastik sekali pakai	一次性塑料制品	1
 B	搭配	platform digital	数字平台	1
 B	搭配	plts atap	屋顶光伏	1
 B	搭配	plus minus	上下浮动、正负	1
@@ -587,23 +588,23 @@ B	搭配	puncak musim kemarau	旱季高峰	1
 N	搭配	purchasing managers	（英语）采购经理人	1
 B	搭配	pusat data	数据中心	1
 N	搭配	pusat vulkanologi dan mitigasi bencana geologi	火山和地质灾害减灾中心（PVMBG）	1
-B	搭配	puskesmas	社区卫生中心	1
+A	搭配	puskesmas	社区卫生中心	1
 B	搭配	rapat dewan gubernur	（央行）理事会议	1
 B	搭配	rapat terbatas	（内阁）小范围会议	1
 C	搭配	rasio elektrifikasi	通电率	1
 C	搭配	rasio gini	基尼系数	1
 A	搭配	rata-rata	平均	2
-A	搭配	rata-rata lama sekolah	平均受教育年限	1
+C	搭配	rata-rata lama sekolah	平均受教育年限	1
 B	搭配	realisasi investasi	实际到位投资（额）	1
-A	搭配	rekor tahunan	年度纪录	1
+B	搭配	rekor tahunan	年度纪录	1
 A	搭配	rekor tertinggi	最高纪录	1
-B	搭配	relatif rendah	相对偏低	1
-B	搭配	relatif sama	大致相同	1
+A	搭配	relatif rendah	相对偏低	1
+A	搭配	relatif sama	大致相同	1
 N	搭配	remain over night	（英语）过夜停场（RON）	1
 A	搭配	remaja putri	少女	1
 B	搭配	rencana kerja dan anggaran biaya	工作与预算计划（RKAB）：矿企每年提交、由能矿部审批的产量计划	1
 B	搭配	republik indonesia	印度尼西亚共和国	1
-B	搭配	respons cepat	快速应对	1
+A	搭配	respons cepat	快速应对	1
 B	搭配	rombongan belajar	教学班（rombel）	1
 B	搭配	ruang digital	数字空间	1
 B	搭配	ruang penyimpanan	存储空间	1
@@ -623,28 +624,28 @@ A	搭配	sampai dengan	直到、至	1
 C	搭配	satu garis sejajar	排成一条直线	1
 N	搭配	satuan pelayanan pemenuhan gizi	营养供餐服务单位（SPPG）	1
 A	搭配	sebagai catatan	需要说明的是	1
-B	搭配	sebagai perbandingan	作为对比	2
-B	搭配	sebagian besar	大部分	2
-B	搭配	sebanyak-banyaknya	尽可能多	1
-B	搭配	secara bertahap	分阶段地	1
-B	搭配	secara bulanan	环比、按月	1
-B	搭配	secara daring	在线、通过网络	1
+A	搭配	sebagai perbandingan	作为对比	2
+A	搭配	sebagian besar	大部分	2
+A	搭配	sebanyak-banyaknya	尽可能多	1
+A	搭配	secara bertahap	分阶段地	1
+A	搭配	secara bulanan	环比、按月	1
+A	搭配	secara daring	在线、通过网络	1
 C	搭配	secara dinamis	动态地	1
 A	搭配	secara gratis	免费地	1
-B	搭配	secara keseluruhan	总体上	2
+A	搭配	secara keseluruhan	总体上	2
 C	搭配	secara kuartalan	按季度、环比	1
 B	搭配	secara kumulatif	累计来看	4
-B	搭配	secara mandiri	自行、独立地	1
+A	搭配	secara mandiri	自行、独立地	1
 C	搭配	secara nominal	按金额计算	1
 B	搭配	secara persentase	按百分比计算	1
 C	搭配	secara proporsional	按比例	1
 B	搭配	secara serentak	统一、同时	1
 B	搭配	secara tahunan	按年、同比	7
-B	搭配	sedikitnya	至少	1
+A	搭配	sedikitnya	至少	1
 A	搭配	sehari-hari	日常的	1
 A	搭配	sejak 2020	自 2020 年以来	1
 A	搭配	sejak awal	从一开始	1
-B	搭配	sejak dini	及早	1
+A	搭配	sejak dini	及早	1
 B	搭配	sejalan dengan	与……一致	2
 B	搭配	sekolah berasrama	寄宿制学校	1
 A	搭配	sekolah dasar	小学	1
@@ -656,7 +657,7 @@ B	搭配	sektor informal	非正规部门	1
 B	搭配	sektor logistik	物流行业	1
 A	搭配	selain itu	此外	2
 A	搭配	selama ini	一直以来	1
-B	搭配	selambat-lambatnya	最迟	1
+A	搭配	selambat-lambatnya	最迟	1
 A	搭配	seluruh wilayah	全境	1
 A	搭配	semakin awal	越早	1
 A	搭配	semakin dekat	越来越接近	1
@@ -666,19 +667,19 @@ C	搭配	sempat terganjal	一度受阻	1
 A	搭配	seni dan budaya	艺术与文化	1
 A	搭配	sepak bola	足球	1
 A	搭配	sepanjang masa	有史以来	1
-A	搭配	sepanjang sejarah	有史以来	1
+B	搭配	sepanjang sejarah	有史以来	1
 A	搭配	sepeda motor	摩托车	1
 N	搭配	service level agreement	服务水平协议（SLA）	1
 A	搭配	sesuai jadwal	按时刻表	1
-B	搭配	sesuai kebutuhan	按需	1
-B	搭配	setara dengan	相当于	3
+A	搭配	sesuai kebutuhan	按需	1
+A	搭配	setara dengan	相当于	3
 B	搭配	setara rp414 triliun	约合 414 万亿盾	1
 C	搭配	setengah menganggur	半失业	1
 A	搭配	setiap hari	每天	1
-B	搭配	setidaknya	至少	1
+A	搭配	setidaknya	至少	1
 N	搭配	shanghai futures exchange	上海期货交易所	1
-A	搭配	siap jual	可供销售的	1
-A	搭配	sistem elektronik	电子系统	1
+B	搭配	siap jual	可供销售的	1
+B	搭配	sistem elektronik	电子系统	1
 B	搭配	sistem penerimaan murid baru	新生录取系统（SPMB）	1
 B	搭配	sistem peringatan dini	预警系统	1
 B	搭配	skema pembiayaan	融资模式	1
@@ -691,33 +692,33 @@ B	搭配	sudah dialiri listrik	已通电	1
 B	搭配	suku bunga acuan	基准利率	1
 N	搭配	sulawesi tengah	中苏拉威西省	1
 N	搭配	sulawesi utara	北苏拉威西省	1
-B	搭配	sulit dijangkau	难以到达	1
+A	搭配	sulit dijangkau	难以到达	1
 N	搭配	sumatra barat	西苏门答腊省	1
 N	搭配	sumatra utara	北苏门答腊省	1
-A	搭配	sumber daya manusia	人力资源	1
+B	搭配	sumber daya manusia	人力资源	1
 C	搭配	sumber penghidupan	生计来源	1
 B	搭配	sumber pertumbuhan	增长来源	1
-A	搭配	sumur minyak masyarakat	民间油井	1
+B	搭配	sumur minyak masyarakat	民间油井	1
 B	搭配	surat edaran	通知、通告（部门发文）	1
 N	搭配	survei status gizi indonesia	印尼营养状况调查（SSGI）	1
 B	搭配	tahan kekeringan	耐旱	1
-B	搭配	tahun ajaran	学年	2
+A	搭配	tahun ajaran	学年	2
 A	搭配	tahun baru	新年	2
-B	搭配	tahun baru imlek	农历新年、春节	1
+A	搭配	tahun baru imlek	农历新年、春节	1
 B	搭配	tahun baru saka	塞迦历新年	1
 A	搭配	tahun depan	明年	1
 A	搭配	tahun ini	今年	1
 A	搭配	tahun kelima	第五年	1
 A	搭配	tahun lalu	去年	7
 A	搭配	tahun sebelumnya	上一年	3
-B	搭配	tahun-tahun sebelumnya	往年	1
-B	搭配	tanah air	祖国、国内	1
-B	搭配	tanah longsor	山体滑坡	1
+A	搭配	tahun-tahun sebelumnya	往年	1
+A	搭配	tanah air	祖国、国内	1
+A	搭配	tanah longsor	山体滑坡	1
 N	搭配	tanah papua	巴布亚地区	1
-A	搭配	tanaman pangan	粮食作物	1
+B	搭配	tanaman pangan	粮食作物	1
 A	搭配	tanda tangan	签字	1
 A	搭配	tanggal lahir	出生日期	1
-B	搭配	tanggung jawab	责任	1
+A	搭配	tanggung jawab	责任	1
 C	搭配	tanpa dipungut biaya	免费	1
 B	搭配	tanpa transit	无需中转	1
 A	搭配	target awal	最初目标	1
@@ -729,11 +730,11 @@ C	搭配	tata laksana	诊疗、处置	1
 B	搭配	tayang serentak	同步上映	1
 B	搭配	teknologi canggih	尖端技术	1
 C	搭配	tempat pemrosesan akhir	垃圾最终处理场（TPA）	1
-A	搭配	tenaga kerja	劳动力	2
+B	搭配	tenaga kerja	劳动力	2
 A	搭配	terakhir kali	上一次	1
 B	搭配	teraliri listrik	通电	1
 B	搭配	terapi pencegahan	预防治疗	1
-B	搭配	terdiri atas	由……组成	5
+A	搭配	terdiri atas	由……组成	5
 C	搭配	tergolong landai	属于平缓的	1
 B	搭配	tertinggal jauh	远远落后	1
 B	搭配	tes kemampuan akademik	学业能力测试（TKA）	1
@@ -745,7 +746,7 @@ B	搭配	tidak berdampak signifikan	没有明显影响	1
 C	搭配	tidak bisa tergantikan	无法替代	1
 A	搭配	tidak boleh	不允许、不得	1
 A	搭配	tidak hanya	不仅	2
-B	搭配	tidak lepas dari	与……分不开、离不开	1
+A	搭配	tidak lepas dari	与……分不开、离不开	1
 C	搭配	tidak memungkiri	不否认	1
 A	搭配	tidak sehat	不健康	1
 C	搭配	tidak serta-merta	不一定、并非直接	1
@@ -757,7 +758,7 @@ A	搭配	tim putri	女队	1
 C	搭配	timbulan sampah	垃圾产生量	1
 N	搭配	timnas indonesia	印尼国家队	1
 N	搭配	timor-leste	东帝汶	1
-B	搭配	tinggal serumah	同住一户	1
+A	搭配	tinggal serumah	同住一户	1
 B	搭配	tingkat kemiskinan	贫困率	1
 C	搭配	tingkat keyakinan	可信度	1
 B	搭配	tingkat konsumen	消费端、消费者层面	1
@@ -776,34 +777,34 @@ N	搭配	trade expo indonesia	印尼贸易博览会（TEI）	1
 A	搭配	transportasi umum	公共交通	1
 B	搭配	triwulan iii	第三季度	1
 N	搭配	troy ons	金衡盎司	1
-B	搭配	tuan rumah	东道主	1
+A	搭配	tuan rumah	东道主	1
 B	搭配	tulang punggung	支柱、骨干	1
 B	搭配	tunggal putra	男子单打	1
 B	搭配	tunggal putri	女子单打	1
 B	搭配	tunjangan hari raya	节日津贴（THR）	1
 A	搭配	uang tunai	现金	1
-B	搭配	uji coba	试用、测试	1
+A	搭配	uji coba	试用、测试	1
 B	搭配	ujian tulis berbasis komputer	机考、基于计算机的笔试	1
 B	搭配	umur harapan hidup	预期寿命	1
-A	搭配	unit terjual	销售量（辆）	1
-B	搭配	untuk pertama kalinya	第一次	1
-A	搭配	upacara bendera	升旗仪式	1
+B	搭配	unit terjual	销售量（辆）	1
+A	搭配	untuk pertama kalinya	第一次	1
+B	搭配	upacara bendera	升旗仪式	1
 B	搭配	upah minimum provinsi	省最低工资（UMP）	1
-A	搭配	usaha kecil	小型企业	1
+B	搭配	usaha kecil	小型企业	1
 B	搭配	usaha mikro	微型企业	1
 B	搭配	verifikasi usia	年龄验证	1
-A	搭配	wajib menang	必须取胜	1
+B	搭配	wajib menang	必须取胜	1
 B	搭配	wakil gubernur	副省长	1
 B	搭配	wakil kepala	副主任	1
 B	搭配	wakil menteri	副部长	2
 N	搭配	wakil menteri kesehatan	卫生部副部长	1
 N	搭配	wakil menteri pariwisata	旅游部副部长	1
 N	搭配	wakil sekretaris jenderal	副秘书长	1
-B	搭配	waktu tempuh	行程时间	1
+A	搭配	waktu tempuh	行程时间	1
 A	搭配	walau tanpa	虽然没有	1
 B	搭配	warga keturunan tionghoa	华裔民众	1
-B	搭配	warga negara asing	外国公民（WNA）	1
-B	搭配	warga setempat	当地居民	1
+A	搭配	warga negara asing	外国公民（WNA）	1
+A	搭配	warga setempat	当地居民	1
 C	搭配	warisan budaya takbenda	非物质文化遗产	1
 C	搭配	wilayah perluasan	扩大实施的地区	1
 B	搭配	wilayah terpencil	偏远地区	1
@@ -813,10 +814,10 @@ N	搭配	world athletics	世界田联	1
 N	搭配	year on year	同比	1
 C	搭配	zona musim	季节分区（BMKG 划分气候的单位）	1
 N	词	a	（Fase 2A 中的 A）	3
-B	词	abad	世纪	1
+A	词	abad	世纪	1
 B	词	abadi	永久的	1
 N	词	abdul	（人名）Abdul	2
-A	词	abu	灰、火山灰	1
+B	词	abu	灰、火山灰	1
 A	词	acara	活动、节目	2
 A	词	acaranya	其活动、节目	1
 C	词	acuan	基准、参照	1
@@ -827,10 +828,10 @@ N	词	adininggar	（人名）Adininggar	2
 N	词	aeki	印尼咖啡出口商协会（AEKI）	1
 N	词	aesi	印尼太阳能协会（AESI）	1
 N	词	aff	东盟足球联合会（AFF）	1
-B	词	agak	有点	1
+A	词	agak	有点	1
 A	词	agar	以便、为了	5
-A	词	agen	代理商	1
-A	词	agenda	议程、活动	2
+B	词	agen	代理商	1
+B	词	agenda	议程、活动	2
 N	词	agreement	协议（英语）	1
 N	词	agus	人名（Agus Gede Hendrayana Hermawan，巴厘省统计局局长）	1
 N	词	agusman	（人名）Agusman	1
@@ -845,12 +846,12 @@ B	词	ajaran	教学（tahun ajaran 学年）	3
 B	词	akademik	学术的、学业的	1
 A	词	akan	将要	14
 N	词	akane	（人名）Akane	1
-B	词	akar	根	1
+A	词	akar	根	1
 A	词	akhir	末尾	15
 A	词	akhirnya	最终	1
-B	词	akibat	由于；后果	8
+A	词	akibat	由于；后果	8
 A	词	akses	访问、进入	4
-A	词	aksi	行动	1
+B	词	aksi	行动	1
 A	词	aktivitas	活动	9
 C	词	akumulasi	累计	1
 A	词	akun	账户	1
@@ -859,7 +860,7 @@ B	词	alas	垫子、底（alas kaki 鞋类）	1
 A	词	alasan	理由	1
 B	词	alias	又称、即	1
 N	词	alif	（人名）Alif	1
-B	词	alumni	毕业生、校友	1
+A	词	alumni	毕业生、校友	1
 B	词	alur	河道、流向	1
 N	词	amalia	（人名）Amalia	2
 A	词	aman	安全的	5
@@ -872,7 +873,7 @@ N	词	an	（人名）安（An）	1
 A	词	anak	孩子	5
 A	词	anak-anak	孩子们	3
 A	词	anaknya	他们的孩子	1
-A	词	analisis	分析	4
+B	词	analisis	分析	4
 N	词	andi	（人名）Andi	1
 C	词	andil	贡献、拉动（百分点）	1
 N	词	andy	安迪（人名）	1
@@ -882,17 +883,17 @@ B	词	anggaran	预算	2
 A	词	anggota	成员	1
 A	词	angin	风	2
 A	词	angka	数字	18
-B	词	angkanya	其数字	1
+A	词	angkanya	其数字	1
 A	词	angkat	举起（angkat besi 举重）	1
 B	词	angkatan	队伍、群体（angkatan kerja 劳动力）	3
 B	词	angkut	运输、搬运	1
 B	词	angkutan	运输工具	1
-B	词	angpau	红包	1
-B	词	animasi	动画	1
+A	词	angpau	红包	1
+A	词	animasi	动画	1
 B	词	anjlok	骤降、暴跌	1
 N	词	antam	Antam（国有矿业公司 Aneka Tambang 的简称）	1
 A	词	antara	在……之间	6
-B	词	antaranya	其中	3
+A	词	antaranya	其中	3
 B	词	antarkabupaten	跨县的	1
 B	词	antarnegara	跨国的、国家之间的	1
 B	词	antarwilayah	地区之间的	1
@@ -915,7 +916,7 @@ C	词	arahan	指引、指示	1
 N	词	ardhasena	人名（Ardhasena Sopaheluwakan，BMKG 气候副局长）	1
 A	词	area	区域	3
 B	词	areal	区域、面积	1
-A	词	arena	赛场	1
+B	词	arena	赛场	1
 N	词	arif	（人名）Arif	1
 N	词	artha	阿尔塔（人名）	1
 C	词	artifisial	人工的	1
@@ -930,20 +931,20 @@ N	词	asia	亚洲	3
 N	词	asian	（英语）亚洲的（Asian Games 亚运会）	1
 A	词	asing	外国的	3
 B	词	asosiasi	协会	6
-A	词	asrama	宿舍	2
+B	词	asrama	宿舍	2
 C	词	asri	美丽清新（ASRI 运动）	1
 B	词	astronomi	天文	1
-A	词	asumsi	假设	1
+B	词	asumsi	假设	1
 C	词	asupan	摄入	1
 A	词	atap	屋顶	1
 A	词	atas	上面；（terdiri atas）由……组成	15
 A	词	atau	或者；也就是	34
 N	词	ateng	（人名）Ateng	5
 N	词	athletics	田径（英语）	1
-A	词	atraksi	节目、景点	1
+B	词	atraksi	节目、景点	1
 N	词	atto	（比亚迪车型名）	1
 A	词	aturan	规定	2
-A	词	aula	大厅、礼堂	1
+B	词	aula	大厅、礼堂	1
 N	词	australia	澳大利亚	5
 C	词	autentik	原汁原味的、真正的	1
 N	词	auto	（英语）汽车（Auto Show 车展）	1
@@ -952,7 +953,7 @@ A	词	awal	开始	18
 A	词	awan	云	1
 A	词	ayam	鸡	1
 N	词	b	B（B40、B50 中的字母）	4
-A	词	babak	轮次、回合	2
+B	词	babak	轮次、回合	2
 A	词	babi	猪	1
 A	词	badan	机构、局	22
 A	词	bagi	对……来说；给	19
@@ -970,10 +971,10 @@ N	词	bali	巴厘岛	5
 N	词	baliem	巴列姆（山谷名）	1
 A	词	balik	返回	1
 N	词	balikpapan	巴厘巴板（城市名）	1
-A	词	balita	五岁以下幼儿（bawah lima tahun）	2
+B	词	balita	五岁以下幼儿（bawah lima tahun）	2
 A	词	bandara	机场（bandar udara 的缩写）	4
 N	词	bandung	万隆	4
-A	词	bangkit	回升、崛起	1
+B	词	bangkit	回升、崛起	1
 A	词	bangun	建造；（人名）Bangun	1
 A	词	bangunan	建筑物	1
 N	词	banjarnegara	班查尔内加拉（县名）	1
@@ -998,10 +999,10 @@ A	词	batu	石头	3
 C	词	bauran	混合、结构（能源结构）	1
 A	词	bawah	下面	8
 A	词	bawang	葱、蒜类	1
-B	词	bayangan	影子	1
+A	词	bayangan	影子	1
 A	词	bayar	付款、偿还	1
 N	词	bbm	燃油（BBM）	1
-A	词	beasiswa	奖学金	2
+B	词	beasiswa	奖学金	2
 A	词	bebas	自由的；免费的	2
 A	词	beberapa	一些、几个	1
 A	词	begitu	那样	2
@@ -1015,8 +1016,8 @@ A	词	beli	买（daya beli 购买力）	2
 C	词	beliung	（puting beliung）龙卷风	1
 A	词	belum	还没有	10
 B	词	benang	纱线	1
-B	词	benar-benar	真正地	1
-B	词	bencana	灾害	3
+A	词	benar-benar	真正地	1
+A	词	bencana	灾害	3
 A	词	bendera	旗帜	1
 N	词	benjamin	（人名）Benjamin	1
 A	词	bentuk	形式	2
@@ -1032,10 +1033,10 @@ A	词	berat	重的；严重的	2
 A	词	berbagai	各种	7
 B	词	berbasis	以……为基础的	5
 A	词	berbeda	不同	2
-B	词	berburu	搜寻、淘（原义：打猎）	1
+A	词	berburu	搜寻、淘（原义：打猎）	1
 B	词	berdampak	产生影响、波及	2
 B	词	berdarah	出血的	2
-B	词	berdasarkan	根据、基于	13
+A	词	berdasarkan	根据、基于	13
 B	词	berdaya	有能力的（berdaya saing 有竞争力的）	1
 B	词	berebut	争夺	1
 B	词	beregu	团体的	1
@@ -1045,19 +1046,19 @@ C	词	bergeliat	活跃起来（原意伸懒腰）	1
 C	词	bergemuruh	轰鸣、沸腾	1
 A	词	bergerak	移动、走势	2
 B	词	bergizi	有营养的	3
-B	词	berhak	有权	3
+A	词	berhak	有权	3
 A	词	berharap	希望	5
 A	词	berhasil	成功	3
 A	词	berhenti	停止	2
 C	词	berhulu	发源于	1
-B	词	berikutnya	接下来的	1
+A	词	berikutnya	接下来的	1
 C	词	beriringan	并行、相伴	1
-B	词	berisi	装有、含有	1
+A	词	berisi	装有、含有	1
 B	词	berisiko	有风险的	1
 A	词	berjalan	进行、运行	8
-B	词	berjanji	承诺	1
-B	词	berjoget	跳舞	1
-B	词	berkat	多亏、由于	1
+A	词	berjanji	承诺	1
+A	词	berjoget	跳舞	1
+A	词	berkat	多亏、由于	1
 B	词	berkekuatan	强度为、具有……力量	1
 B	词	berkelanjutan	可持续的	3
 A	词	berkembang	发展、成长	1
@@ -1066,16 +1067,16 @@ B	词	berkonsep	以……为理念	1
 B	词	berkualitas	有质量的、优质的	1
 A	词	berkurang	减少	2
 B	词	berlaga	参赛、角逐	1
-B	词	berlaku	有效、生效	4
+A	词	berlaku	有效、生效	4
 B	词	berlangsung	进行、持续	13
-B	词	berlanjut	持续	3
+A	词	berlanjut	持续	3
 B	词	berlawanan	相反的	1
 B	词	berlokasi	位于	1
 C	词	bermagnitudo	震级为……	1
 A	词	bermain	比赛、踢（球）	2
-B	词	bermasalah	出问题	1
+A	词	bermasalah	出问题	1
 B	词	bermotor	机动的	2
-B	词	bernyanyi	唱歌	1
+A	词	bernyanyi	唱歌	1
 B	词	beroperasi	运营、运行	10
 C	词	berorientasi	以……为导向	1
 B	词	berpendidikan	有……学历	1
@@ -1094,16 +1095,16 @@ B	词	bertema	以……为主题	1
 A	词	bertemu	见面	1
 C	词	bertepatan	恰逢	1
 B	词	bertujuan	目的在于	2
-B	词	berturut-turut	连续地	4
+A	词	berturut-turut	连续地	4
 A	词	berubah	改变	1
 B	词	beruntun	连续的	1
 B	词	berupaya	努力、设法	1
-B	词	berusaha	经营；努力	1
+A	词	berusaha	经营；努力	1
 A	词	berusia	年龄为……	2
 A	词	berwarna	呈……颜色	1
 A	词	besar	大	14
 C	词	besaran	数额、幅度	1
-A	词	besi	铁（angkat besi 举重）	1
+B	词	besi	铁（angkat besi 举重）	1
 N	词	bev	纯电动汽车（battery electric vehicle）	1
 N	词	bezzecchi	（人名）贝泽基 Bezzecchi	1
 N	词	bgn	国家营养署（Badan Gizi Nasional）	1
@@ -1115,7 +1116,7 @@ B	词	bias	学龄儿童免疫月（BIAS）	1
 A	词	biasa	普通、平常	1
 A	词	biasanya	通常、往常	4
 A	词	biaya	费用、成本	7
-A	词	bidang	领域	15
+B	词	bidang	领域	15
 B	词	bidik	瞄准、以……为目标（标题中省略 meN-）	2
 N	词	bigo	（平台名 Bigo Live）	1
 A	词	biji	籽、豆	1
@@ -1144,15 +1145,15 @@ N	词	brunei	文莱	1
 C	词	bruto	总的、毛的	1
 N	词	bsd	BSD（丹格朗的新城区名）	2
 A	词	buang	丢弃、抛弃	1
-A	词	buaya	鳄鱼（地名 Rawa Buaya）	1
+B	词	buaya	鳄鱼（地名 Rawa Buaya）	1
 A	词	budaya	文化	4
 N	词	budi	（人名）Budi	4
 A	词	buka	开放	1
 A	词	bukan	不是	8
 A	词	bulan	月	20
-B	词	bulanan	每月的、按月的	1
+A	词	bulanan	每月的、按月的	1
 N	词	bulog	国家粮食物流局（Bulog）	1
-A	词	bulu	羽毛（bulu tangkis 羽毛球）	2
+B	词	bulu	羽毛（bulu tangkis 羽毛球）	2
 A	词	bumi	地球、大地（gempa bumi 地震）	4
 B	词	bundaran	环岛	1
 N	词	bung	兄（Bung Karno 对苏加诺的称呼）	1
@@ -1163,10 +1164,10 @@ A	词	butuh	需要	1
 N	词	bwf	世界羽毛球联合会（BWF）	1
 N	词	byd	比亚迪（汽车品牌）	2
 A	词	cabai	辣椒	2
-A	词	cabang	分支；（体育）项目	1
+B	词	cabang	分支；（体育）项目	1
 B	词	cadangan	储备	2
 C	词	cakupan	范围、覆盖面	4
-A	词	calon	候选的、未来的	1
+B	词	calon	候选的、未来的	1
 B	词	campak	麻疹	1
 C	词	campak-rubella	麻疹风疹（MR）	1
 B	词	candi-candi	众多神庙	1
@@ -1174,10 +1175,10 @@ B	词	canggih	先进的	1
 A	词	capai	达到（标题中省略 me-）	4
 B	词	capaian	成绩、达成值	12
 A	词	cara	方式、方法	2
-B	词	catat	记录、统计	1
+A	词	catat	记录、统计	1
 A	词	catatan	记录	2
 N	词	catur	四（梵语）	1
-B	词	cegah	防止	1
+A	词	cegah	防止	1
 A	词	cek	检查	1
 C	词	cemaran	污染（物）	1
 N	词	center	中心（英语）	1
@@ -1213,26 +1214,26 @@ N	词	d	D（字母，这里指 D 组）	2
 N	词	dadan	人名（Dadan Hindayana，国家营养署署长）	1
 A	词	daerah	地区、地方	9
 A	词	daftar	名单、榜单	2
-A	词	dagang	贸易、买卖	2
+B	词	dagang	贸易、买卖	2
 A	词	daging	肉	1
 N	词	daihatsu	大发（汽车品牌）	1
 A	词	dalam	在……之中	35
-A	词	dampak	影响	3
+B	词	dampak	影响	3
 A	词	dan	和、与	86
-A	词	dana	资金	2
+B	词	dana	资金	2
 N	词	danur	（电影名）Danur	1
 A	词	dapat	能够	16
 A	词	dapur	厨房	1
 B	词	daratan	陆地	2
 A	词	dari	从；……的	65
 B	词	daring	在线、线上（dalam jaringan 的缩写）	4
-B	词	daripada	比	2
-B	词	darurat	紧急	1
+A	词	daripada	比	2
+A	词	darurat	紧急	1
 A	词	dasar	基础、依据	5
 A	词	data	数据	20
 A	词	datang	来	5
 B	词	dataran	平地、高原（dataran tinggi）	1
-A	词	daya	力量；能力	8
+B	词	daya	力量；能力	8
 N	词	dbd	登革出血热（Demam Berdarah Dengue）	1
 N	词	dcf	迪昂文化节（DCF）	1
 N	词	ddt	双复线（Double-Double Track）	1
@@ -1253,39 +1254,39 @@ A	词	depan	前面；下一个	3
 N	词	depok	德波（城市名）	1
 B	词	deposit	存款	1
 B	词	deputi	副（职）、副局长	13
-B	词	deras	猛烈的、湍急的	1
+A	词	deras	猛烈的、湍急的	1
 A	词	desa	村	5
 A	词	desember	十二月	7
 B	词	destinasi	目的地	2
 B	词	deteksi	检测、发现	1
 A	词	detik	秒	1
 B	词	devisa	外汇	1
-A	词	dewan	委员会、理事会	1
+B	词	dewan	委员会、理事会	1
 N	词	dewata	神明（Pulau Dewata 巴厘岛）	1
 N	词	dewi	（人名）Dewi	1
 N	词	dharma	（名称）Dharma	1
 A	词	di	在	90
 B	词	diabetes	糖尿病	1
-B	词	diajak	被邀请、被带着（做某事）	2
+A	词	diajak	被邀请、被带着（做某事）	2
 B	词	diajukan	被提交、被提出（申请）	2
 B	词	diakses	被访问、可到达	1
 C	词	dialiri	被输送（电、水）	1
 C	词	dialokasikan	被分配	1
 B	词	diamati	被观察	1
-B	词	dianggap	被视为	1
+A	词	dianggap	被视为	1
 B	词	diarahkan	被导向、用于	1
 B	词	dibagikan	被分发	2
-B	词	dibanding	与……相比	4
+A	词	dibanding	与……相比	4
 A	词	dibandingkan	（与……）相比	37
 A	词	dibangun	被建设	1
 B	词	dibatasi	被限制	1
 A	词	dibayar	被支付	2
 B	词	dibayarkan	被支付、发放	1
-B	词	diberikan	被给予	2
+A	词	diberikan	被给予	2
 C	词	diberlakukan	被实施	1
 C	词	dibiayai	由……资助	1
 A	词	dibuka	被开放、被开启	4
-B	词	dibutuhkan	被需要	1
+A	词	dibutuhkan	被需要	1
 A	词	dicari	被寻找、受追捧	1
 C	词	dicatatkan	被记录、录得	1
 B	词	dicicil	被分期支付	1
@@ -1300,9 +1301,9 @@ B	词	digabung	被合并、加在一起	1
 B	词	digabungkan	被合并	1
 B	词	digelar	被举办	4
 B	词	digital	数字的	7
-B	词	digunakan	被使用	2
-B	词	diharapkan	被期望、有望	11
-B	词	diikuti	被参加、有……参加	6
+A	词	digunakan	被使用	2
+A	词	diharapkan	被期望、有望	11
+A	词	diikuti	被参加、有……参加	6
 C	词	diimbau	被呼吁	6
 N	词	diindonesiaaja	（话题标签）#就在印尼玩	1
 B	词	dijadwalkan	被安排在	1
@@ -1315,7 +1316,7 @@ B	词	dikendalikan	被控制	1
 A	词	dikirim	被发送	2
 B	词	dikunjungi	被参观、被造访	2
 B	词	dilaksanakan	被实施、进行	1
-B	词	dilakukan	被进行	6
+A	词	dilakukan	被进行	6
 B	词	dilengkapi	配备有	2
 B	词	diler	经销商	1
 B	词	diluncurkan	被推出	1
@@ -1332,20 +1333,20 @@ C	词	dinobatkan	被加冕、被评为	1
 B	词	dinyanyikan	被唱	1
 B	词	dinyatakan	被宣布	3
 B	词	diobati	被治疗	2
-B	词	dipakai	被使用	1
+A	词	dipakai	被使用	1
 B	词	dipandang	被看作、被视为	1
 B	词	dipastikan	确定、肯定	1
 C	词	dipatok	被设定	1
 B	词	dipengaruhi	受……影响	3
 B	词	dipenuhi	被满足	1
-B	词	diperbaiki	被改进、被修正	1
+A	词	diperbaiki	被改进、被修正	1
 B	词	diperbarui	被更新、调整	1
 B	词	diperbolehkan	被允许	1
 B	词	diperingati	被纪念	1
 B	词	diperkirakan	被估计为、预计	10
 B	词	diperkuat	被加强	2
 B	词	diperluas	被扩大	1
-B	词	diperlukan	被需要、必需	1
+A	词	diperlukan	被需要、必需	1
 B	词	diperoleh	被获得	1
 B	词	dipicu	被引发	2
 A	词	dipilih	被选择	1
@@ -1368,7 +1369,7 @@ B	词	disebabkan	由……造成	1
 A	词	disebut	被称为、据说	1
 B	词	disesuaikan	经调整的	2
 B	词	disetujui	被批准	1
-B	词	disiapkan	被准备	2
+A	词	disiapkan	被准备	2
 A	词	diskon	折扣	2
 C	词	disorot	被关注	1
 C	词	disparitas	差距	1
@@ -1380,7 +1381,7 @@ B	词	ditandatangani	被签署	1
 B	词	ditargetkan	被定为目标、计划	4
 B	词	ditempati	被占据	1
 B	词	ditempuh	被走完（路程）	1
-B	词	ditemukan	被发现	1
+A	词	ditemukan	被发现	1
 B	词	ditentukan	被规定	1
 B	词	diterapkan	被实施	1
 B	词	diterbitkan	被颁布、被签发	1
@@ -1389,16 +1390,16 @@ B	词	ditetapkan	被规定、被设定	4
 B	词	ditingkatkan	被提升	2
 C	词	ditopang	受到支撑	4
 C	词	ditujukan	针对、面向	3
-B	词	ditunda	被推迟、暂缓	1
+A	词	ditunda	被推迟、暂缓	1
 A	词	ditutup	被关闭	4
-B	词	diumumkan	被公布	5
+A	词	diumumkan	被公布	5
 B	词	diwajibkan	被要求必须	1
 C	词	diwariskan	被传承	1
 C	词	diwaspadai	被警惕	1
 N	词	djoko	（人名）Djoko	1
 N	词	dki	首都特区（Daerah Khusus Ibukota）	7
 A	词	dokter	医生	1
-A	词	doktor	博士	1
+B	词	doktor	博士	1
 A	词	dokumen	文件	1
 A	词	dolar	美元	1
 B	词	domestik	国内的	6
@@ -1416,10 +1417,10 @@ B	词	dusun	自然村	1
 N	词	ebt	新能源和可再生能源（EBT）	1
 C	词	edaran	通知、通告（surat edaran）	1
 N	词	edistasius	（人名）Edistasius	1
-A	词	edukasi	教育	2
+B	词	edukasi	教育	2
 B	词	edukatif	有教育意义的	1
 N	词	edy	（人名）Edy	4
-A	词	efek	证券；效果	1
+B	词	efek	证券；效果	1
 B	词	efektivitas	有效性	1
 N	词	ega	（人名）Ega	1
 B	词	ekonom	经济学家	1
@@ -1446,7 +1447,7 @@ N	词	endi	（人名）Endi	1
 A	词	energi	能源	3
 N	词	eniya	（人名）Eniya	1
 C	词	entitas	实体	1
-A	词	era	时代	1
+B	词	era	时代	1
 B	词	erat	密切的	1
 N	词	erick	（人名）Erick	3
 C	词	erupsi	喷发	1
@@ -1502,7 +1503,7 @@ N	词	games	（英语）运动会	1
 B	词	ganda	双打、双重	1
 N	词	gapeka	列车运行图（Gapeka）	1
 N	词	gapki	印尼棕榈油企业联合会（GAPKI）	1
-A	词	garis	线	2
+B	词	garis	线	2
 B	词	garmen	服装（成衣）	1
 N	词	garuda	神鹰（国家队绰号）	3
 A	词	gas	气体	2
@@ -1511,9 +1512,9 @@ N	词	gbla	万隆火海体育场（GBLA）	1
 N	词	gbt	月全食（GBT）	1
 N	词	gede	人名的一部分	1
 A	词	gedung	建筑物、大楼	1
-A	词	gelar	头衔、冠军称号	6
+B	词	gelar	头衔、冠军称号	6
 B	词	gelarnya	她的冠军头衔	1
-A	词	gelombang	波；批次	1
+B	词	gelombang	波；批次	1
 N	词	gelora	激情（体育区名 Gelora Bung Karno）	2
 A	词	gempa	地震	2
 C	词	genangan	积水	1
@@ -1532,9 +1533,9 @@ N	词	giias	印尼国际车展（GIIAS）	1
 B	词	giling	碾、磨	1
 B	词	gini	基尼（系数）	1
 B	词	girder	梁（桥梁）	1
-B	词	gizi	营养	2
+A	词	gizi	营养	2
 N	词	gkg	干谷（GKG）	1
-A	词	global	全球的	7
+B	词	global	全球的	7
 N	词	glodok	草埔（雅加达唐人街）	1
 N	词	goh	（人名）Goh	1
 N	词	gold	金（英语）	1
@@ -1542,7 +1543,7 @@ B	词	grafik	图表	1
 A	词	gram	克	1
 A	词	gratis	免费的	5
 A	词	grup	组、小组	3
-B	词	gubernur	（央行）行长；省长	5
+A	词	gubernur	（央行）行长；省长	5
 B	词	gudang	仓库	1
 B	词	guna	为了；用处	1
 N	词	gunadi	（人名）Gunadi	1
@@ -1554,7 +1555,7 @@ B	词	h	H 日（H-7 指节日前 7 天）	1
 B	词	hadapan	面前	1
 N	词	hafid	（人名）Hafid	2
 A	词	hal	事情	7
-B	词	halaman	院子；页	1
+A	词	halaman	院子；页	1
 N	词	half	一半（英语）	1
 A	词	hamil	怀孕	2
 A	词	hampir	几乎	4
@@ -1587,7 +1588,7 @@ N	词	hermawan	人名的一部分	1
 N	词	heru	（人名）Heru	1
 B	词	hewani	动物的	1
 N	词	hi	（Bundaran HI）印尼酒店（Hotel Indonesia）	1
-B	词	hiasan	装饰品	1
+A	词	hiasan	装饰品	1
 A	词	hiburan	娱乐	1
 N	词	hidayat	（人名）Hidayat	1
 B	词	hidrasi	补水	1
@@ -1602,7 +1603,7 @@ N	词	hodak	（人名）Hodak	1
 N	词	homestay	民宿（英语）	1
 N	词	hong	（Hong Kong 香港）	1
 B	词	honor	酬劳	1
-B	词	horor	恐怖片	1
+A	词	horor	恐怖片	1
 N	词	horsens	霍森斯（丹麦城市）	1
 A	词	hotel	酒店	3
 B	词	hotspot	（英语）热点	1
@@ -1611,7 +1612,7 @@ N	词	hubula	胡布拉族	1
 A	词	hubungan	关系	2
 B	词	hubungkan	连接	1
 A	词	hujan	雨	3
-A	词	hukum	法律	3
+B	词	hukum	法律	3
 B	词	hulu	上游	2
 N	词	human	人类（英语）	1
 N	词	hut	周年纪念日（Hari Ulang Tahun）	2
@@ -1628,9 +1629,9 @@ N	词	ii	二（罗马数字，这里指第二季度）	4
 N	词	iii	三（罗马数字，这里指第三季度）	4
 N	词	iims	印尼国际车展（IIMS）	1
 A	词	iklim	气候	3
-B	词	ikuti	参加（标题中省略 meN-）	1
+A	词	ikuti	参加（标题中省略 meN-）	1
 B	词	imbang	平局、持平	2
-B	词	imlek	农历新年、春节	1
+A	词	imlek	农历新年、春节	1
 B	词	implementasi	实施	2
 A	词	impor	进口	4
 B	词	importir	进口商	1
@@ -1647,7 +1648,7 @@ N	词	indosat	（公司名）Indosat	1
 N	词	indra	（人名）Indra	1
 N	词	indri	（人名）Indri	1
 B	词	induk	母体；主要的	1
-A	词	industri	工业	12
+B	词	industri	工业	12
 B	词	inflasi	通货膨胀	2
 B	词	informal	非正规的	1
 A	词	informasi	信息	3
@@ -1663,7 +1664,7 @@ A	词	internet	互联网	1
 C	词	intervensi	干预措施	1
 B	词	inti	核心	1
 B	词	investasi	投资	5
-A	词	investor	投资者	1
+B	词	investor	投资者	1
 N	词	ipm	人类发展指数（IPM）	1
 N	词	iqair	IQAir（空气质量监测网站）	1
 N	词	ismartini	（人名）Ismartini	2
@@ -1684,7 +1685,7 @@ C	词	jajaran	行列	1
 N	词	jakarta	雅加达	43
 N	词	jakpro	雅加达房地产开发公司（Jakarta Propertindo）	1
 A	词	jalan	路（peta jalan 路线图）	3
-A	词	jalur	线路	3
+B	词	jalur	线路	3
 A	词	jam	小时；钟表	5
 N	词	jambi	占碑省	1
 B	词	jaminan	保障	2
@@ -1693,7 +1694,7 @@ B	词	jangkau	覆盖、惠及（标题中省略 me-）	1
 A	词	januari	一月	24
 A	词	jarak	距离、间隔	3
 B	词	jaringan	网络、电网	1
-A	词	jasa	服务	9
+B	词	jasa	服务	9
 B	词	jati	（人名）Jati	1
 A	词	jatuh	落下；（节日）适逢	3
 A	词	jauh	远；远远	6
@@ -1713,7 +1714,7 @@ N	词	jfk	雅加达 Kemayoran 博览会（Jakarta Fair Kemayoran）	1
 N	词	jica	日本国际协力机构（JICA）	1
 N	词	jiexpo	雅加达国际会展中心（JIEXPO）	2
 A	词	jika	如果	7
-A	词	jiwa	人（统计人数用）；灵魂	3
+B	词	jiwa	人（统计人数用）；灵魂	3
 N	词	jkp	失业保障（JKP）	1
 N	词	joaquin	（人名）Joaquin	1
 N	词	john	（人名）John	1
@@ -1746,65 +1747,65 @@ A	词	kalau	如果、每逢	1
 A	词	kalender	日历、历法	1
 A	词	kali	次；倍	6
 N	词	kalimantan	加里曼丹	2
-B	词	kalinya	……次（pertama kalinya 第一次）	2
+A	词	kalinya	……次（pertama kalinya 第一次）	2
 A	词	kamar	房间	1
 A	词	kamis	星期四	13
-A	词	kampanye	宣传活动	1
+B	词	kampanye	宣传活动	1
 A	词	kampung	村子；老家	2
 N	词	kanada	加拿大	1
 A	词	kanker	癌症	1
 A	词	kantor	办公室	1
 A	词	kapal	船	2
-A	词	kapasitas	容量	5
+B	词	kapasitas	容量	5
 B	词	kapita	人（per kapita 人均）	2
-A	词	karakter	品格	1
+B	词	karakter	品格	1
 N	词	karapan	赛（牛、猪等）	1
 A	词	karena	因为	17
 B	词	karhutla	森林和土地火灾（kebakaran hutan dan lahan）	2
 N	词	karina	（人名）Karina	2
 N	词	karisma	魅力	1
-B	词	karnaval	嘉年华	1
+A	词	karnaval	嘉年华	1
 N	词	karno	（人名）Karno	2
 N	词	karo	卡罗（县名）	1
 B	词	karung	袋、麻袋	1
 A	词	karya	作品、劳动	1
 C	词	kasta	等级	1
-A	词	kasus	病例；案例	5
+B	词	kasus	病例；案例	5
 A	词	kata	说；词	17
 A	词	katanya	他说	2
-A	词	kategori	类别、级别	3
+B	词	kategori	类别、级别	3
 N	词	katrin	人名（Meidy Katrin Lengkey，APNI 秘书长）	1
-A	词	kawasan	地区、区域	9
+B	词	kawasan	地区、区域	9
 N	词	kcic	印中高铁公司（KCIC）	1
 A	词	ke	到、向	38
 B	词	keagamaan	宗教的	1
-B	词	kebahagiaan	幸福	1
-B	词	kebakaran	火灾	2
+A	词	kebahagiaan	幸福	1
+A	词	kebakaran	火灾	2
 B	词	kebencanaan	灾害事务、防灾	1
-B	词	keberangkatan	出发	3
+A	词	keberangkatan	出发	3
 B	词	keberhasilan	成功	1
-B	词	kebersamaan	团结、共处	1
-B	词	keberuntungan	好运	1
-B	词	kebiasaan	习惯	1
+A	词	kebersamaan	团结、共处	1
+A	词	keberuntungan	好运	1
+A	词	kebiasaan	习惯	1
 B	词	kebijakan	政策	3
-B	词	kebutuhan	需求	7
+A	词	kebutuhan	需求	7
 B	词	kecamatan	区（县以下行政单位）	1
 B	词	kecerdasan	智能	1
 A	词	kecil	小	4
 C	词	kecukupan	充足	1
 A	词	kedua	第二	3
-B	词	keduanya	两者都	1
-B	词	keempat	第四	4
+A	词	keduanya	两者都	1
+A	词	keempat	第四	4
 A	词	keenam	第六	2
-B	词	kegiatan	活动	5
+A	词	kegiatan	活动	5
 B	词	kegiatannya	其活动	1
 B	词	kehadiran	出现、到来	2
-B	词	kehidupan	生活	1
-B	词	kehilangan	失去	1
+A	词	kehidupan	生活	1
+A	词	kehilangan	失去	1
 B	词	kehutanan	林业	1
-B	词	kejadian	事件	1
+A	词	kejadian	事件	1
 B	词	kejar	追赶、补（imunisasi kejar 补种）	3
-B	词	kekalahan	失利、失败	1
+A	词	kekalahan	失利、失败	1
 B	词	kekayaan	财富、丰富	1
 C	词	kekebalan	免疫力	1
 C	词	kekerabatan	亲缘关系	1
@@ -1814,61 +1815,61 @@ A	词	kelapa	椰子（kelapa sawit 油棕）	2
 A	词	kelas	级别、组别；班级	3
 B	词	kelautan	海洋（事务）	1
 C	词	kelayakan	资质、可行性	1
-B	词	kelebihan	过剩、超出	1
-B	词	kelima	（这）五个	3
+A	词	kelebihan	过剩、超出	1
+A	词	kelima	（这）五个	3
 B	词	kelola	管理	1
 A	词	kelompok	群体、组	4
 A	词	keluar	出来；成为	2
 A	词	keluarga	家庭	6
 A	词	keluarganya	他们的家庭	1
-B	词	keluhan	投诉、抱怨	1
+A	词	keluhan	投诉、抱怨	1
 B	词	kelurahan	村、街道（城市基层行政单位）	2
 B	词	kemajuan	进展、进度	1
-B	词	kemampuan	能力	2
-B	词	kemarau	干旱（musim kemarau 旱季）	2
-B	词	kematian	死亡	2
+A	词	kemampuan	能力	2
+A	词	kemarau	干旱（musim kemarau 旱季）	2
+A	词	kematian	死亡	2
 N	词	kemayoran	Kemayoran（雅加达地名）	2
 A	词	kembali	再次；回来	10
-B	词	kemenangan	胜利	1
+A	词	kemenangan	胜利	1
 N	词	kemendag	贸易部（Kementerian Perdagangan）	2
 N	词	kemendikdasmen	初中等教育部	1
 N	词	kemenhub	交通部（Kementerian Perhubungan 的缩写）	2
 N	词	kemenkes	卫生部（Kementerian Kesehatan）	6
 N	词	kemenpar	旅游部（Kemenpar）	1
-A	词	kementerian	部（政府部门）	28
+B	词	kementerian	部（政府部门）	28
 B	词	kemiskinan	贫困	1
 N	词	kemnaker	人力部（Kementerian Ketenagakerjaan）	2
 B	词	kemudahan	便利	1
 A	词	kemudian	随后	2
-B	词	kemungkinan	可能性	1
-B	词	kenaikan	增长、上升（名词）	8
-B	词	kenali	认识、了解（标题中省略 meN-）	1
+A	词	kemungkinan	可能性	1
+A	词	kenaikan	增长、上升（名词）	8
+A	词	kenali	认识、了解（标题中省略 meN-）	1
 A	词	kenapa	为什么	1
-B	词	kencang	快速的、强劲的	1
+A	词	kencang	快速的、强劲的	1
 B	词	kendala	障碍	1
 A	词	kendaraan	车辆	4
 C	词	kendati	尽管	1
-B	词	kenyataan	现实、事实	1
-B	词	kepada	向、对（人）	6
+A	词	kenyataan	现实、事实	1
+A	词	kepada	向、对（人）	6
 B	词	kepadatan	拥挤、密集	1
 A	词	kepala	头；负责人、局长	12
 B	词	kepastian	确定性	1
 C	词	kepatuhan	合规	1
-B	词	kepercayaan	信任	2
-B	词	keputusan	决定	2
+A	词	kepercayaan	信任	2
+A	词	keputusan	决定	2
 A	词	kereta	车厢；火车	5
 A	词	kering	干的	3
 A	词	kerja	工作	10
 C	词	kerumitan	复杂、麻烦	1
-B	词	kerusakan	损坏	1
+A	词	kerusakan	损坏	1
 A	词	kesehatan	健康、卫生	7
-B	词	keselamatan	安全	1
+A	词	keselamatan	安全	1
 B	词	keseluruhan	全部、整体	2
-B	词	kesempatan	机会	1
+A	词	kesempatan	机会	1
 C	词	kesepahaman	谅解、共识	1
 B	词	kesepakatan	协议	1
 C	词	kesesuaian	符合性	1
-B	词	kesuksesan	成功	1
+A	词	kesuksesan	成功	1
 C	词	ketahanan	安全、韧性（ketahanan energi 能源安全）	2
 N	词	ketapang	格打邦（外南梦港口名）	1
 A	词	ketat	严格的	1
@@ -1883,8 +1884,8 @@ A	词	ketika	当……时	4
 C	词	ketimpangan	不平等	2
 A	词	ketua	主席、负责人	4
 B	词	keturunan	后裔、血统	1
-B	词	keuangan	金融、财政	3
-B	词	keuntungan	利润、盈利	1
+A	词	keuangan	金融、财政	3
+A	词	keuntungan	利润、盈利	1
 C	词	kewaspadaan	警惕	1
 B	词	keyakinan	信心；可信度	1
 A	词	khas	特有的、有特色的	1
@@ -1896,7 +1897,7 @@ B	词	kinerja	绩效、表现	2
 A	词	kini	现在、如今	13
 N	词	kip	KIP（印尼智慧卡助学项目）	1
 B	词	kirab	巡游	1
-B	词	kisahnya	它的故事	1
+A	词	kisahnya	它的故事	1
 B	词	kisaran	区间、范围	4
 A	词	kita	我们（包括听话人）	4
 N	词	kkp	海洋与渔业部（KKP）	1
@@ -1920,46 +1921,46 @@ B	词	komitmen	承诺	1
 B	词	komitmennya	（其）承诺	1
 B	词	komoditas	商品、大宗商品	2
 N	词	komodo	科莫多	1
-A	词	kompak	整齐一致	1
-A	词	kompetisi	比赛、联赛	1
-A	词	kompleks	建筑群、综合区	1
+B	词	kompak	整齐一致	1
+B	词	kompetisi	比赛、联赛	1
+B	词	kompleks	建筑群、综合区	1
 C	词	kompromi	妥协	1
 A	词	komputer	电脑	1
 A	词	komunikasi	传播、通信	7
-A	词	komunitas	社区	1
+B	词	komunitas	社区	1
 C	词	kondensat	凝析油	1
 A	词	kondisi	情况、状况	8
 C	词	kondusif	有利的、良好的（环境）	1
 B	词	koneksi	连接	1
 C	词	konektivitas	连接、联通	2
 B	词	konferensi	会议	4
-A	词	konflik	冲突	1
+B	词	konflik	冲突	1
 N	词	kong	（Hong Kong 香港）	1
 N	词	kongzili	孔子纪年	1
 C	词	konsentrasi	浓度	1
-A	词	konsep	理念、概念	1
+B	词	konsep	理念、概念	1
 A	词	konser	音乐会	1
 C	词	konservasi	节约、保护	1
 B	词	konsisten	持续一贯的	1
-A	词	konstruksi	建筑业	2
-A	词	konsultasi	咨询	1
+B	词	konstruksi	建筑业	2
+B	词	konsultasi	咨询	1
 B	词	konsumen	消费者	4
-A	词	konsumsi	消费	6
-A	词	kontainer	集装箱	1
+B	词	konsumsi	消费	6
+B	词	kontainer	集装箱	1
 A	词	kontak	接触	1
 C	词	kontingen	代表团	1
-A	词	kontribusi	贡献、占比	3
+B	词	kontribusi	贡献、占比	3
 B	词	kontributor	贡献者、来源	1
-A	词	koordinasi	协调	1
+B	词	koordinasi	协调	1
 A	词	kopi	咖啡	1
 N	词	korea	韩国	3
 B	词	koridor	走廊、通道	1
 N	词	kosambi	（市场名）Kosambi	1
 A	词	kota	城市；（雅加达）Kota 地区	9
-B	词	kota-kota	城市（复数）	1
+A	词	kota-kota	城市（复数）	1
 N	词	kpr	住房贷款（KPR）	1
-A	词	kredit	贷款、信贷	2
-A	词	krisis	危机	1
+B	词	kredit	贷款、信贷	2
+B	词	krisis	危机	1
 C	词	kritikal	关键的	1
 N	词	krl	电力通勤列车（KRL）	1
 C	词	krusial	关键的	1
@@ -1977,10 +1978,10 @@ N	词	kulon	西（爪哇语，村名 Dieng Kulon）	1
 C	词	kumulatif	累计的	6
 A	词	kunci	钥匙；关键	2
 A	词	kunjungan	访问、到访（人次）	5
-A	词	kuno	古老的	1
-A	词	kuota	配额	5
+B	词	kuno	古老的	1
+B	词	kuota	配额	5
 A	词	kurang	少于；不够	7
-B	词	kurangnya	缺乏	1
+A	词	kurangnya	缺乏	1
 A	词	kursi	椅子；名额、席位	2
 N	词	kuta	（村名）Kuta	1
 A	词	label	标签	2
@@ -1988,8 +1989,8 @@ N	词	labuan	（地名 Labuan Bajo）	1
 N	词	laen	不一样（agak laen 有点不一样，棉兰方言）	1
 B	词	laga	比赛	3
 A	词	lagi	再、又	2
-B	词	lagu-lagu	歌曲（复数）	1
-A	词	lahan	土地	3
+A	词	lagu-lagu	歌曲（复数）	1
+B	词	lahan	土地	3
 C	词	lahar	火山泥流	1
 A	词	lahir	出生	2
 N	词	lai	（人名）Lai	1
@@ -2006,22 +2007,22 @@ A	词	lampion	灯笼	2
 C	词	landai	平缓的	1
 C	词	landasan	基础	1
 A	词	langit	天空	1
-A	词	langka	罕见	1
+B	词	langka	罕见	1
 A	词	langkah	步骤、举措	3
 A	词	langsung	直接	6
-B	词	lanjutan	后续的	1
+A	词	lanjutan	后续的	1
 A	词	lansia	老年人（lanjut usia）	1
 C	词	lanskap	景观	1
 A	词	lapangan	场地；领域（lapangan usaha 行业）	2
 N	词	lapi	LAPI（万隆理工学院下属研究机构）	1
 A	词	laporan	报告	2
-B	词	larangan	禁令	1
+A	词	larangan	禁令	1
 N	词	last	最后的（英语）	1
 A	词	latihan	练习、训练	1
 B	词	lautan	海洋（体育场名 Lautan Api）	1
-A	词	layak	体面的、合适的	1
+B	词	layak	体面的、合适的	1
 A	词	layanan	服务	8
-B	词	layani	服务、运送（标题中省略 me-）	2
+A	词	layani	服务、运送（标题中省略 me-）	2
 A	词	layar	屏幕	2
 N	词	league	联赛（英语）	1
 A	词	lebar	宽	2
@@ -2036,11 +2037,11 @@ N	词	lending	（英语）贷款	1
 A	词	lengkap	完整的、齐全的	1
 N	词	lengkey	人名（Meidy Katrin Lengkey，APNI 秘书长）	1
 N	词	leo	（公司名 Leo Pictures）	1
-A	词	lepas	脱离、松开（tidak lepas dari 与……分不开）	1
+B	词	lepas	脱离、松开（tidak lepas dari 与……分不开）	1
 B	词	lestari	永续、保持原样	1
 A	词	level	水平；价位	10
 A	词	lewat	通过	1
-B	词	lewati	超过、越过（标题中省略 me-）	1
+A	词	lewati	超过、越过（标题中省略 me-）	1
 N	词	liang	（村名 Compang Liang Ndara）	1
 A	词	libur	假期	4
 C	词	lifting	提油量（可售产量）	1
@@ -2051,7 +2052,7 @@ N	词	line	线路（英语）	1
 A	词	lingkungan	环境、周边	4
 N	词	link	链接	1
 B	词	lintas	跨越	3
-B	词	lipat	折叠；倍	2
+A	词	lipat	折叠；倍	2
 N	词	liquid	液体（英语）	1
 N	词	listiani	（人名）Listiani	1
 A	词	listrik	电	5
@@ -2062,11 +2063,11 @@ B	词	logistik	物流	1
 A	词	lokal	本地的	2
 A	词	lokasi	地点	3
 N	词	lolita	（人名）Lolita	1
-A	词	lolos	通过、晋级	4
+B	词	lolos	通过、晋级	4
 A	词	lomba	比赛	2
 N	词	lombok	龙目岛	1
 N	词	london	伦敦	1
-B	词	longsor	滑坡、塌方	1
+A	词	longsor	滑坡、塌方	1
 B	词	lonjakan	激增	6
 N	词	lpdp	教育基金管理机构（LPDP）	1
 N	词	lrt	轻轨（Light Rail Transit）	1
@@ -2078,7 +2079,7 @@ N	词	m	（人名缩写）M.	4
 A	词	maaf	道歉、原谅	1
 A	词	macet	堵塞；坏账（kredit macet）	1
 B	词	magister	硕士	1
-A	词	magnet	磁铁；吸引力	1
+B	词	magnet	磁铁；吸引力	1
 C	词	magnitudo	震级	1
 N	词	mahmud	（人名）Mahmud	4
 A	词	makan	吃；餐	3
@@ -2101,7 +2102,7 @@ A	词	manfaat	好处、利益	3
 N	词	manggarai	Manggarai（雅加达地名）	3
 B	词	manufaktur	制造业	1
 A	词	manusia	人类、人	2
-B	词	marathon	马拉松	1
+A	词	marathon	马拉松	1
 N	词	marc	（人名）Marc	1
 N	词	marco	（人名）Marco	1
 A	词	maret	三月	7
@@ -2110,50 +2111,50 @@ N	词	marquez	（人名）马奎斯 Marquez	1
 N	词	martin	（人名）Martin	1
 N	词	maruarar	（人名）Maruarar	1
 A	词	masa	时期	9
-B	词	masa-masa	时期	1
+A	词	masa-masa	时期	1
 A	词	masalah	问题	1
 A	词	masih	仍然、还	36
-B	词	masing-masing	各自	2
+A	词	masing-masing	各自	2
 A	词	masjid	清真寺	1
 A	词	masker	口罩	2
 A	词	masuk	进入	7
-B	词	masukan	意见、建议	1
+A	词	masukan	意见、建议	1
 A	词	masyarakat	民众、社会	23
 A	词	mata	眼睛	2
 A	词	matahari	太阳	1
-B	词	matematika	数学	1
-A	词	materi	内容、材料	1
+A	词	matematika	数学	1
+B	词	materi	内容、材料	1
 N	词	maung	虎（巽他语）	1
 A	词	maupun	以及（baik…maupun…）	4
-A	词	mayoritas	多数	1
+B	词	mayoritas	多数	1
 N	词	mbg	免费营养餐计划（Makan Bergizi Gratis）	2
-A	词	medali	奖牌	2
+B	词	medali	奖牌	2
 A	词	media	媒体	1
 N	词	medium	中等的	1
-B	词	medsos	社交媒体（media sosial）	1
+A	词	medsos	社交媒体（media sosial）	1
 B	词	megawatt	兆瓦	1
 A	词	mei	五月	13
 N	词	meidy	人名（Meidy Katrin Lengkey，APNI 秘书长）	1
 B	词	mekanisme	机制	1
 B	词	melaju	前进、飞驰	2
-B	词	melakukan	进行、做	9
-B	词	melalui	通过、经由	9
+A	词	melakukan	进行、做	9
+A	词	melalui	通过、经由	9
 C	词	melambangkan	象征	1
 B	词	melambat	放缓	2
 B	词	melampaui	超过、超越	7
 B	词	melanda	袭击、侵袭（灾害）	1
-B	词	melanjutkan	继续	1
+A	词	melanjutkan	继续	1
 B	词	melaporkan	报告	6
-B	词	melarang	禁止	1
-B	词	melawan	对阵、对抗	2
-B	词	melayani	服务；运送（乘客）	5
+A	词	melarang	禁止	1
+A	词	melawan	对阵、对抗	2
+A	词	melayani	服务；运送（乘客）	5
 B	词	melebihi	超过	3
 B	词	melemah	走弱、减弱	3
 B	词	melepas	放手、让……离开	1
 B	词	melesat	飙升	1
-B	词	melewati	超过、越过	2
+A	词	melewati	超过、越过	2
 B	词	melimpah	充足、丰富	1
-B	词	melindungi	保护	1
+A	词	melindungi	保护	1
 B	词	melintasi	穿过、途经	1
 C	词	melonggarkan	放松、放宽	2
 B	词	melonjak	猛增、飙升	6
@@ -2164,12 +2165,12 @@ C	词	memadati	挤满	2
 A	词	memakai	使用	2
 B	词	memandang	看待、视为	1
 B	词	memanfaatkan	利用	2
-B	词	memang	确实	3
+A	词	memang	确实	3
 C	词	memangkas	削减、免去	1
 C	词	memaparkannya	向……汇报它（memaparkan + -nya）	1
-B	词	memastikan	确保	6
-B	词	memasuki	进入	1
-B	词	memasukkan	输入、放入	1
+A	词	memastikan	确保	6
+A	词	memasuki	进入	1
+A	词	memasukkan	输入、放入	1
 C	词	mematangkan	使成熟、敲定	1
 B	词	mematuhi	遵守	1
 B	词	membahas	讨论、讲解	1
@@ -2177,7 +2178,7 @@ B	词	membaik	好转	2
 B	词	membakar	焚烧	1
 A	词	membangun	建设	1
 A	词	membantu	帮助	2
-B	词	membatasi	限制	1
+A	词	membatasi	限制	1
 B	词	membatik	制作蜡染	1
 A	词	membayar	付款、支付	3
 B	词	membentuk	形成	1
@@ -2189,21 +2190,21 @@ A	词	membuat	使、制造	3
 A	词	membuka	打开、开设	5
 C	词	membukukan	录得、实现（业绩）	3
 B	词	memburuk	恶化	2
-B	词	membutuhkan	需要	2
+A	词	membutuhkan	需要	2
 B	词	memengaruhi	影响	2
-B	词	memenuhi	满足	1
+A	词	memenuhi	满足	1
 B	词	memenuhinya	满足它	1
 C	词	memeriahkan	使热闹、增添喜庆	1
-B	词	memeriksa	检查、核对	2
+A	词	memeriksa	检查、核对	2
 A	词	memilih	选择	3
 A	词	memiliki	拥有	7
 A	词	memimpin	领跑、领导	1
 B	词	memindai	扫描	1
-B	词	meminjam	借	1
+A	词	meminjam	借	1
 A	词	meminta	要求、请求	5
 C	词	memitigasi	缓解、减轻	1
-B	词	mempelajari	研究、学习	1
-B	词	memperbaiki	改善、修正	2
+A	词	mempelajari	研究、学习	1
+A	词	memperbaiki	改善、修正	2
 B	词	memperbarui	更新	1
 B	词	memperbesar	扩大、加大	1
 B	词	mempercepat	加快	2
@@ -2213,7 +2214,7 @@ B	词	memperkirakan	预计、估计	4
 B	词	memperkuat	加强	6
 B	词	memperluas	扩大	4
 B	词	memperoleh	获得	3
-B	词	mempersiapkan	筹备	1
+A	词	mempersiapkan	筹备	1
 C	词	mempersulit	使更困难、刁难	1
 B	词	mempertahankan	保住、卫冕	1
 B	词	mempertimbangkan	考虑、权衡	1
@@ -2223,18 +2224,18 @@ C	词	memproyeksikan	预测	2
 B	词	memudahkan	使便利	1
 C	词	memungkiri	否认	1
 B	词	memutus	切断	1
-B	词	memutuskan	决定	1
+A	词	memutuskan	决定	1
 B	词	menahan	冻结、保持不变	1
-B	词	menaikkan	提高、上调	1
+A	词	menaikkan	提高、上调	1
 C	词	menakjubkan	令人惊叹的	1
 A	词	menambah	增加	3
-B	词	menambahkan	补充说；添加	1
-B	词	menampilkan	展示、呈现	1
+A	词	menambahkan	补充说；添加	1
+A	词	menampilkan	展示、呈现	1
 B	词	menampung	收集、容纳（意见）	1
 B	词	menandai	标志着	1
 B	词	menandatangani	签署	1
 A	词	menang	赢	2
-B	词	menangani	执教、处理	1
+A	词	menangani	执教、处理	1
 B	词	menargetkan	把……定为目标	12
 A	词	menarik	吸引	3
 B	词	menata	整顿、规范	1
@@ -2246,13 +2247,13 @@ A	词	mencatat	记录、统计	31
 C	词	mencatatkan	录得、记录	2
 A	词	mencegah	防止	2
 C	词	mencerminkan	反映	1
-B	词	mencetak	印刷；创下（纪录）	3
+A	词	mencetak	印刷；创下（纪录）	3
 B	词	menciptakan	创造、营造	1
 A	词	mendapat	获得	2
-B	词	mendarat	降落、着陆	1
-B	词	mendekati	接近	2
+A	词	mendarat	降落、着陆	1
+A	词	mendekati	接近	2
 A	词	mendengar	听到、听取	1
-B	词	menderita	患有；遭受	1
+A	词	menderita	患有；遭受	1
 B	词	mendesak	紧迫的	1
 B	词	mendominasi	主导、占优势	2
 B	词	mendorong	推动	7
@@ -2264,9 +2265,9 @@ B	词	menembus	突破、穿过	4
 B	词	menempati	占据（名次）	2
 B	词	menempatkan	使处于	1
 B	词	menempuh	走过、攻读	1
-B	词	menemui	接触、会见	1
+A	词	menemui	接触、会见	1
 B	词	menengah	中等的	3
-B	词	menentukan	确定	1
+A	词	menentukan	确定	1
 B	词	menerapkan	实施、采用	2
 B	词	menerbitkan	签发、发放	2
 A	词	menerima	接受、收到	4
@@ -2276,24 +2277,24 @@ C	词	mengacu	参照、依据	1
 A	词	mengajak	邀请、号召	1
 A	词	mengajar	教	1
 B	词	mengajukan	提出（申请）	1
-B	词	mengakhiri	结束	1
+A	词	mengakhiri	结束	1
 B	词	mengakses	访问、使用	1
-B	词	mengakui	承认、认可	1
+A	词	mengakui	承认、认可	1
 B	词	mengalahkan	击败	2
-B	词	mengalami	经历、遭遇	7
+A	词	mengalami	经历、遭遇	7
 B	词	mengalir	流淌、源源不断	1
 B	词	menganggur	失业、闲着	2
-B	词	mengangkat	举起	1
+A	词	mengangkat	举起	1
 B	词	mengantisipasi	预防、应对	3
 B	词	mengarahkan	引导、指导	2
 A	词	mengatakan	说、表示	10
-B	词	mengecek	检查、查询	2
+A	词	mengecek	检查、查询	2
 C	词	mengedepankan	突出、优先	1
-B	词	mengejar	追赶、冲刺（目标）	1
+A	词	mengejar	追赶、冲刺（目标）	1
 B	词	mengekspor	出口	1
-B	词	mengeluarkan	发布、发出	1
-B	词	mengembangkan	发展	1
-B	词	mengenakan	穿戴	1
+A	词	mengeluarkan	发布、发出	1
+A	词	mengembangkan	发展	1
+A	词	mengenakan	穿戴	1
 A	词	mengenal	认识、了解	2
 B	词	mengendalikan	控制	1
 B	词	menggantikan	取代	1
@@ -2302,51 +2303,51 @@ C	词	menggenjot	大力推动	1
 B	词	menggeser	挤下、取代	1
 A	词	menggunakan	使用	5
 B	词	mengguncang	震动、撼动	2
-B	词	menghabiskan	花费、度过	2
-B	词	menghadapi	面临	1
+A	词	menghabiskan	花费、度过	2
+A	词	menghadapi	面临	1
 B	词	menghadirkan	提供、带来	5
-B	词	menghasilkan	产生	1
+A	词	menghasilkan	产生	1
 B	词	menghemat	节约	1
-B	词	menghentikan	停止（某事）	1
-B	词	menghormati	尊重	1
+A	词	menghentikan	停止（某事）	1
+A	词	menghormati	尊重	1
 B	词	menghubungkan	连接	2
 B	词	mengidap	患有	1
 A	词	mengikuti	跟随；参加	7
 A	词	menginap	过夜、住宿	1
-B	词	mengingatkan	提醒	4
-B	词	menginginkan	希望、想要	1
+A	词	mengingatkan	提醒	4
+A	词	menginginkan	希望、想要	1
 A	词	mengirim	派出、发送	1
-B	词	mengisi	填充、度过	1
+A	词	mengisi	填充、度过	1
 B	词	mengoleksi	积得、收集	1
 C	词	mengoptimalkan	优化	1
 B	词	menguat	走强、上涨	2
 A	词	mengubah	改变	1
 B	词	mengubur	埋葬（喻：使落空）	1
-B	词	mengumpulkan	收集、获得	2
-B	词	mengumumkan	宣布	2
+A	词	mengumpulkan	收集、获得	2
+A	词	mengumumkan	宣布	2
 B	词	mengungkapkan	透露、表示	1
 B	词	mengungsi	撤离、避难	1
-B	词	mengurangi	减少	4
+A	词	mengurangi	减少	4
 B	词	mengusung	打出（主题）、高举	3
 C	词	mengutamakan	把……放在首位	2
-B	词	menikmati	享受、欣赏	1
-B	词	menilai	评价、认为	9
+A	词	menikmati	享受、欣赏	1
+A	词	menilai	评价、认为	9
 A	词	meninggal	去世	2
 A	词	meningkat	增长、上升	13
-B	词	meningkatkan	提高	5
+A	词	meningkatkan	提高	5
 B	词	meningkatnya	……的增加	3
 A	词	menit	分钟	4
 A	词	menjadi	成为	53
 B	词	menjadikan	使成为	2
 B	词	menjadikannya	使它成为	1
 A	词	menjaga	维持、守住	3
-B	词	menjalani	度过、经历	1
+A	词	menjalani	度过、经历	1
 B	词	menjalankan	执行、奉行	2
 B	词	menjamin	保证	1
 B	词	menjangkau	覆盖、惠及	2
 B	词	menjauhi	远离	1
-B	词	menjelang	临近、快到……时	4
-B	词	menjelaskan	解释、说明	3
+A	词	menjelang	临近、快到……时	4
+A	词	menjelaskan	解释、说明	3
 B	词	menjuarai	夺得……冠军	2
 C	词	menopang	支撑	1
 N	词	menpora	青年和体育部长（Menteri Pemuda dan Olahraga）	1
@@ -2354,39 +2355,39 @@ B	词	mentah	生的、未加工的	1
 A	词	menteri	部长	20
 A	词	menuju	前往、迈向	3
 A	词	menunggu	等待	4
-B	词	menunjukkan	显示、表明	9
-B	词	menurun	下降	2
-B	词	menurunkan	降低、下调	4
+A	词	menunjukkan	显示、表明	9
+A	词	menurun	下降	2
+A	词	menurunkan	降低、下调	4
 A	词	menurut	根据；据……说	27
 A	词	menurutnya	据他说	3
-B	词	menyaksikan	观看、见证	1
+A	词	menyaksikan	观看、见证	1
 B	词	menyala	点亮、燃起	1
 C	词	menyalurkan	输送、供应	2
 C	词	menyamai	赶上、与……持平	1
-B	词	menyambut	迎接	3
-B	词	menyampaikan	传达、公布	5
-B	词	menyatakan	表示、声明	1
-B	词	menyebabkan	导致	1
+A	词	menyambut	迎接	3
+A	词	menyampaikan	传达、公布	5
+A	词	menyatakan	表示、声明	1
+A	词	menyebabkan	导致	1
 A	词	menyebut	提到、表示	4
 C	词	menyederhanakan	简化	1
-B	词	menyediakan	提供	7
-B	词	menyelesaikan	完成	1
+A	词	menyediakan	提供	7
+A	词	menyelesaikan	完成	1
 C	词	menyeluruh	全面的	1
 C	词	menyempitnya	其收窄	1
 B	词	menyentuh	触动	1
 B	词	menyesuaikan	调整、使适应	3
 C	词	menyiagakan	部署待命	1
-B	词	menyiapkan	准备	5
+A	词	menyiapkan	准备	5
 C	词	menyuguhkan	呈现	1
 B	词	menyumbang	贡献	6
 C	词	menyusui	哺乳	1
 C	词	menyusut	缩小、萎缩	4
 A	词	merah	红色	4
-B	词	meraih	获得	5
+A	词	meraih	获得	5
 C	词	merangkak	爬行（喻：缓慢上升）	1
 B	词	meranking	排名	1
 A	词	merawat	守护、照料	1
-B	词	merayakan	庆祝	2
+A	词	merayakan	庆祝	2
 B	词	merchant	商户（英语借词）	2
 A	词	merek	品牌	3
 A	词	mereka	他们	6
@@ -2395,8 +2396,8 @@ B	词	meriah	热闹	1
 B	词	merilis	发布	1
 C	词	meroket	飙升（像火箭一样上升）	2
 C	词	merujuk	参照、根据	1
-B	词	merupakan	是、构成	12
-B	词	merusak	损坏、破坏	1
+A	词	merupakan	是、构成	12
+A	词	merusak	损坏、破坏	1
 N	词	mesir	埃及	1
 A	词	meski	尽管	15
 A	词	meskipun	尽管	1
@@ -2415,22 +2416,22 @@ B	词	migrasi	迁移	1
 B	词	mikro	微型的	1
 B	词	mikrogram	微克	1
 A	词	miliar	十亿	9
-A	词	minat	兴趣	1
+B	词	minat	兴趣	1
 B	词	mineral	矿物、矿产	2
 N	词	minerba	矿产与煤炭（Mineral dan Batu Bara 的缩写）	1
 A	词	minggu	星期日；周、星期	11
 B	词	minim	极少、缺乏	1
 A	词	minimal	至少、最低	2
-A	词	minimum	最低的	1
+B	词	minimum	最低的	1
 A	词	minuman	饮料	2
 B	词	minus	减、负	1
 A	词	minyak	油	3
 N	词	mirror	（英语）镜像	1
 A	词	misalnya	例如	1
-A	词	misi	任务、使命	1
+B	词	misi	任务、使命	1
 A	词	miskin	贫穷的	1
 C	词	mitigasi	减灾	1
-A	词	mitra	合作伙伴	2
+B	词	mitra	合作伙伴	2
 N	词	mitsubishi	三菱（汽车品牌）	1
 N	词	mms	多种微量营养素补充剂（MMS）	1
 N	词	mmscfd	百万立方英尺/天（MMSCFD）	1
@@ -2438,7 +2439,7 @@ A	词	mobil	汽车	2
 N	词	mobile	移动（英语）	1
 C	词	mobilisasi	动员、集中报到	1
 B	词	mobilitas	流动性、人员流动	2
-A	词	modal	资本	3
+B	词	modal	资本	3
 A	词	model	型号、车型	1
 A	词	modern	现代的	2
 N	词	moh	（人名缩写）Moh	2
@@ -2462,7 +2463,7 @@ A	词	mulai	开始	21
 N	词	multi	多种（英语）	1
 C	词	multiproduk	综合商品的	1
 A	词	muncul	出现	2
-B	词	mundur	后退；推迟	1
+A	词	mundur	后退；推迟	1
 A	词	murah	便宜	1
 A	词	murid	学生	2
 B	词	murni	纯的	1
@@ -2478,7 +2479,7 @@ A	词	naik	上升、增加	35
 B	词	naikkan	上调（标题中省略 meN-）	1
 A	词	nama	名字	1
 A	词	namun	然而、不过	17
-B	词	nantinya	将来、今后	1
+A	词	nantinya	将来、今后	1
 B	词	narasumber	讲者、发言人	1
 N	词	narosa	（地名）Narosa	1
 A	词	nasional	全国的	27
@@ -2509,7 +2510,7 @@ A	词	nomor	号、编号	5
 B	词	nonmigas	非油气	2
 B	词	nonsubsidi	非补贴的	1
 A	词	normal	正常的	2
-B	词	normalnya	其正常（价格）	1
+A	词	normalnya	其正常（价格）	1
 B	词	nota	照会、备忘录	1
 B	词	notifikasi	通报	1
 A	词	november	十一月	6
@@ -2538,17 +2539,17 @@ N	词	on	（英语）对比（year on year 同比）	1
 A	词	online	线上（英语）	3
 B	词	ons	盎司	1
 N	词	open	公开赛（英语）	1
-A	词	operasi	行动	2
+B	词	operasi	行动	2
 B	词	operasional	运营（的）	3
 B	词	operator	运营商	1
 B	词	optimal	最佳的	2
 B	词	optimistis	乐观的	4
 A	词	orang	人；（量词）个人	17
-A	词	organisasi	组织	1
+B	词	organisasi	组织	1
 B	词	orientasi	导向	1
 N	词	oss	线上单一提交系统（Online Single Submission）	1
 A	词	otomatis	自动的	1
-A	词	otomotif	汽车（行业）	2
+B	词	otomotif	汽车（行业）	2
 B	词	otoritas	当局	2
 N	词	outstanding	余额（贷款）	1
 N	词	over	（英语）越过	1
@@ -2561,20 +2562,20 @@ A	词	padat	密集的	1
 B	词	padati	挤满	1
 A	词	padi	稻谷	1
 A	词	pagi	早上、上午	3
-B	词	pahit	苦的	1
+A	词	pahit	苦的	1
 A	词	pakai	使用	1
 N	词	pakansari	（体育场名）Pakansari	1
 A	词	paket	套餐	1
 A	词	paling	最	9
-B	词	pameran	展览会	4
+A	词	pameran	展览会	4
 C	词	pamungkas	最后的、收官的	1
 B	词	panahan	射箭	1
 A	词	panas	热的	2
 B	词	panduan	指南	1
 B	词	panel	面板	1
 A	词	panen	收获	2
-A	词	pangan	粮食	4
-A	词	panggung	舞台	1
+B	词	pangan	粮食	4
+B	词	panggung	舞台	1
 B	词	pangkas	削减、砍	1
 B	词	pangsa	份额	1
 A	词	panitia	委员会、主办方	2
@@ -2586,11 +2587,11 @@ N	词	papua	巴布亚	4
 A	词	para	（表示复数的人）诸位、各	3
 B	词	pariwisata	旅游业	7
 B	词	parlemen	国会	1
-A	词	partai	场次（体育）；政党	1
+B	词	partai	场次（体育）；政党	1
 B	词	partisipasi	参与	1
 B	词	paru	肺	1
 C	词	paruh	一半（paruh pertama 上半年）	1
-B	词	pasangan	组合、搭档	1
+A	词	pasangan	组合、搭档	1
 A	词	pasar	市场	11
 N	词	pasaribu	人名（Todotua Pasaribu，投资与下游化部副部长）	1
 B	词	pascagempa	地震后	1
@@ -2613,7 +2614,7 @@ B	词	pejabat	官员	1
 A	词	pekan	周	2
 A	词	pekerja	工人、员工	5
 A	词	pekerjaan	工作	2
-B	词	pelabuhan	港口	2
+A	词	pelabuhan	港口	2
 C	词	pelacakan	追踪	1
 A	词	pelajar	学生	1
 B	词	pelaksana	执行者（Plt 代理）	4
@@ -2621,13 +2622,13 @@ B	词	pelaksanaan	实施、举行	1
 B	词	pelaku	行为者；（pelaku usaha）企业主	7
 A	词	pelanggan	顾客、乘客	1
 C	词	pelarangan	禁止	1
-B	词	pelari	跑者	1
+A	词	pelari	跑者	1
 A	词	pelatih	教练	1
-B	词	pelayanan	服务	1
+A	词	pelayanan	服务	1
 C	词	pelemahan	走弱	1
 C	词	pelestarian	保护、传承	1
 C	词	pelindungan	保护	1
-A	词	peluang	机会	1
+B	词	peluang	机会	1
 B	词	pemahaman	理解、认识	1
 A	词	pemain	选手、球员	1
 B	词	pemanfaatan	利用	2
@@ -2638,10 +2639,10 @@ B	词	pembahasan	讨论、审议	1
 B	词	pembangkit	发电站、发生器	2
 B	词	pembangunan	建设	5
 B	词	pembatasan	限制	1
-B	词	pembayaran	付款、支付	1
+A	词	pembayaran	付款、支付	1
 B	词	pembelajaran	学习、教学	1
 A	词	pembeli	买家	1
-B	词	pembelian	购买	1
+A	词	pembelian	购买	1
 B	词	pembentukan	形成	1
 C	词	pemberantasan	清除、消灭	1
 C	词	pemberdayaan	赋能、扶持	1
@@ -2652,25 +2653,25 @@ B	词	pemegang	持有者	3
 A	词	pemenang	获胜者、中标者	1
 C	词	pemenuhan	满足、保障	2
 C	词	pemerataan	均衡分布	2
-B	词	pemeriksaan	检查	1
+A	词	pemeriksaan	检查	1
 A	词	pemerintah	政府	30
 B	词	pemicu	诱因、导火索	1
 C	词	pemilahan	分类	1
 B	词	peminjam	借款人	1
 C	词	pemrosesan	处理	1
 A	词	pemuda	青年	1
-B	词	pemudik	返乡者	1
+A	词	pemudik	返乡者	1
 C	词	pemurnian	精炼、提纯	1
 C	词	pemutusan	中断、解除	1
 B	词	penambang	矿商、采矿者	1
 B	词	penanaman	种植；（penanaman modal）投资	1
 C	词	penanggulangan	应对、治理	3
-B	词	penari	舞者	1
+A	词	penari	舞者	1
 B	词	pencapaiannya	其成绩	1
 B	词	pencegahan	预防	2
 B	词	pencinta	爱好者	1
 B	词	pendaftar	报名者	1
-B	词	pendaftaran	报名、注册	1
+A	词	pendaftaran	报名、注册	1
 C	词	pendanaan	资金、融资	1
 A	词	pendek	短	1
 B	词	penderita	患者	1
@@ -2679,18 +2680,18 @@ A	词	penduduk	人口、居民	4
 B	词	penentuan	决定	1
 B	词	penerapan	实施、应用	2
 B	词	penerapannya	其实施	1
-B	词	penerbangan	航班、飞行	3
+A	词	penerbangan	航班、飞行	3
 B	词	penerima	接收者、受益人	3
 B	词	penerimaan	接收、录取	2
 B	词	penetapan	规定、确定	4
 C	词	penetrasi	普及、渗透	1
 C	词	pengadaan	采购、收购	2
 B	词	pengaduan	投诉	1
-B	词	pengalaman	经验、体验	1
+A	词	pengalaman	经验、体验	1
 B	词	pengamat	观察人士	3
 B	词	penganggur	失业者	1
 B	词	pengangguran	失业	2
-A	词	pengaruh	影响	2
+B	词	pengaruh	影响	2
 B	词	pengaturan	安排、调控	1
 B	词	pengawas	监管者	1
 B	词	pengelola	管理者	2
@@ -2707,20 +2708,20 @@ A	词	pengguna	用户	4
 C	词	penghidupan	生计	1
 B	词	penghitungan	计算	1
 C	词	penghunian	入住	1
-B	词	penginapan	住宿处、旅馆	2
+A	词	penginapan	住宿处、旅馆	2
 B	词	pengisian	加注、填充	1
-B	词	pengobatan	治疗	2
+A	词	pengobatan	治疗	2
 B	词	pengolahan	加工、处理	4
 B	词	penguatan	加强	2
 B	词	pengungsi	避难者、撤离的人	1
 B	词	pengungsian	避难所、安置点；撤离	1
 A	词	pengunjung	访客、参观者	4
-A	词	pengusaha	企业家	1
+B	词	pengusaha	企业家	1
 B	词	penilaian	评估	1
 B	词	peningkatan	提高、增长	7
 B	词	penipuan	诈骗	1
 A	词	penjual	卖家	1
-B	词	penjualan	销售、销量	4
+A	词	penjualan	销售、销量	4
 A	词	penonton	观众	5
 C	词	penopang	支柱、支撑	2
 A	词	penting	重要的	3
@@ -2730,9 +2731,9 @@ A	词	penumpang	乘客	5
 B	词	penundaan	暂停、推迟	1
 B	词	penurunan	下降（名词）	8
 B	词	penutupan	关闭	3
-B	词	penyakit	疾病	5
+A	词	penyakit	疾病	5
 C	词	penyaluran	投放、发放	3
-B	词	penyebab	原因	1
+A	词	penyebab	原因	1
 B	词	penyeberangan	渡口、摆渡	2
 B	词	penyelenggara	主办方；提供者	5
 B	词	penyelenggaraan	实施、举办	5
@@ -2746,11 +2747,11 @@ C	词	penyusutan	减少、缩小	1
 A	词	per	每；截至	23
 A	词	perahu	船	1
 C	词	perajin	手艺人	1
-A	词	perak	银	1
+B	词	perak	银	1
 B	词	peraturan	条例、规章	3
-B	词	perayaan	庆祝活动	1
-B	词	perbaikan	改善	1
-B	词	perbandingan	比较	3
+A	词	perayaan	庆祝活动	1
+A	词	perbaikan	改善	1
+A	词	perbandingan	比较	3
 B	词	perbankan	银行业	1
 B	词	percepatan	加速	1
 B	词	perdagangan	贸易	8
@@ -2761,33 +2762,33 @@ B	词	perempat	四分之一（perempat final 八强）	1
 A	词	perempuan	女性	1
 B	词	pergerakan	移动、流动	1
 B	词	perguruan	学府（perguruan tinggi 高等院校）	1
-B	词	perhatian	注意、关注	1
+A	词	perhatian	注意、关注	1
 C	词	perhelatan	盛会、活动	2
 C	词	perhubungan	交通	2
 B	词	perikanan	渔业	1
 B	词	peringatan	警告；纪念	4
-A	词	peringkat	名次、排名	5
-A	词	periode	时期、期间	19
+B	词	peringkat	名次、排名	5
+B	词	periode	时期、期间	19
 B	词	perizinan	许可（事务）	1
-B	词	perjalanan	旅程、出行	8
+A	词	perjalanan	旅程、出行	8
 B	词	perjuangan	奋斗、征程	1
 B	词	perkebunan	种植园	1
 B	词	perkembangan	发展、变动	1
 B	词	perkiraan	估计、预计	3
 B	词	perkotaan	城市	1
-B	词	perlahan	慢慢地	1
+A	词	perlahan	慢慢地	1
 B	词	perlindungannya	其保护程度	1
 A	词	perlu	需要	9
 B	词	perluasan	扩大	3
-B	词	permainan	游戏	1
-B	词	permintaan	需求	5
+A	词	permainan	游戏	1
+A	词	permintaan	需求	5
 B	词	permohonan	申请	2
 C	词	permukiman	居住区	1
 A	词	pernah	曾经	2
-B	词	pernak-pernik	小饰品、小玩意	1
+A	词	pernak-pernik	小饰品、小玩意	1
 B	词	pernyataan	声明	2
 C	词	perolehan	获得（的成绩）	1
-B	词	peron	站台	2
+A	词	peron	站台	2
 B	词	perpanjangan	延长	2
 C	词	perpeloncoan	欺凌式迎新	1
 B	词	perpindahan	迁移、变更	1
@@ -2810,17 +2811,17 @@ N	词	pertalite	Pertalite（补贴汽油品牌）	1
 A	词	pertama	第一	14
 N	词	pertamax	Pertamax（非补贴汽油品牌）	1
 N	词	pertamina	印尼国家石油公司 Pertamina	2
-B	词	pertandingan	比赛	1
+A	词	pertandingan	比赛	1
 B	词	pertanian	农业	3
-B	词	pertemuan	会面	1
-B	词	pertengahan	中期、中间	1
+A	词	pertemuan	会面	1
+A	词	pertengahan	中期、中间	1
 B	词	pertumbuhan	增长	10
 B	词	pertumbuhannya	它的增长	2
-B	词	perubahan	变化	1
+A	词	perubahan	变化	1
 N	词	perum	国营公司（Perusahaan Umum）	1
-B	词	perumahan	住房	1
+A	词	perumahan	住房	1
 C	词	perundang-undangan	法律法规（总称）	1
-A	词	perunggu	青铜（medali perunggu 铜牌）	2
+B	词	perunggu	青铜（medali perunggu 铜牌）	2
 A	词	perusahaan	公司、企业	5
 A	词	pesan	信息	1
 A	词	pesanan	订单	1
@@ -2830,9 +2831,9 @@ A	词	peta	地图（peta jalan 路线图）	1
 N	词	petak	格、块（Petak Sembilan 地名）	1
 A	词	petani	农民	3
 N	词	phk	解雇、裁员（PHK）	1
-A	词	piala	奖杯、杯赛	2
+B	词	piala	奖杯、杯赛	2
 N	词	pictures	影业（英语）	1
-A	词	pihak	方面、一方	1
+B	词	pihak	方面、一方	1
 B	词	pihaknya	他那一方（指所在机构）	2
 N	词	pik	（地名 PIK）	1
 B	词	pilah	分拣、分类	1
@@ -2843,7 +2844,7 @@ A	词	pinjaman	贷款	2
 B	词	pinjol	网贷（pinjaman online）	1
 B	词	pita	带、频段	1
 A	词	plastik	塑料	1
-A	词	platform	平台	1
+B	词	platform	平台	1
 N	词	pln	国家电力公司（PLN）	1
 N	词	plt	代理（Plt.）	1
 N	词	plts	太阳能光伏电站（PLTS）	1
@@ -2854,42 +2855,42 @@ N	词	pmdn	国内投资（penanaman modal dalam negeri）	1
 N	词	pmi	采购经理人指数（PMI）	1
 N	词	pmtb	固定资本形成总额（PMTB）	1
 B	词	podium	领奖台	1
-A	词	poin	点（basis poin 基点）	4
+B	词	poin	点（basis poin 基点）	4
 B	词	pokok	基本的、主要的	1
-A	词	pola	模式、规律	2
+B	词	pola	模式、规律	2
 A	词	polusi	污染	1
 A	词	ponsel	手机（telepon seluler 的缩写）	1
 B	词	popularitas	知名度	1
-A	词	populasi	人口	2
+B	词	populasi	人口	2
 A	词	populer	流行的	1
-B	词	porsi	份额、占比	4
+A	词	porsi	份额、占比	4
 A	词	pos	岗亭、站点	2
 A	词	posisi	位置、名次	8
 A	词	positif	正面的、肯定的	3
 B	词	posko	指挥所、服务站（pos komando 的缩写）	4
-A	词	potensi	潜在风险、可能	2
+B	词	potensi	潜在风险、可能	2
 N	词	pp	政府条例（Peraturan Pemerintah 的缩写）	2
 N	词	prabowo	（人名）普拉博沃	1
 N	词	pramono	（人名）Pramono	2
 N	词	prancis	法国	2
 N	词	pratama	（人名）Pratama	1
-A	词	prediksi	预测	1
-A	词	premium	优质的	1
+B	词	prediksi	预测	1
+B	词	premium	优质的	1
 A	词	presiden	总统	4
 C	词	prevalensi	患病率	1
 C	词	primadona	最受欢迎者	1
 B	词	primer	初级的	1
 A	词	produk	产品	2
-A	词	produksi	生产；产量	8
+B	词	produksi	生产；产量	8
 B	词	produsen	生产者、生产国	3
 A	词	program	计划、项目	8
-A	词	progres	进度	1
+B	词	progres	进度	1
 A	词	promo	促销、优惠	1
 A	词	promosi	推广	1
 N	词	propertindo	（公司名）Propertindo	1
 C	词	proporsional	按比例的	2
 A	词	proses	过程、流程	1
-A	词	protein	蛋白质	1
+B	词	protein	蛋白质	1
 A	词	provinsi	省	13
 B	词	provinsi-provinsi	各省（重叠表示复数）	1
 A	词	proyek	项目、工程	2
@@ -2913,7 +2914,7 @@ N	词	puradan	（巴布亚传统游戏）	1
 N	词	purchasing	（英语）采购	1
 N	词	purwagandhi	人名（Dudy Purwagandhi，交通部长）	2
 A	词	pusat	中心	18
-B	词	puskesmas	社区卫生中心（Pusat Kesehatan Masyarakat）	2
+A	词	puskesmas	社区卫生中心（Pusat Kesehatan Masyarakat）	2
 N	词	puspa	布斯巴（人名）	1
 A	词	putih	白色	2
 B	词	puting	旋转的（puting beliung＝龙卷风）	1
@@ -2930,7 +2931,7 @@ B	词	radius	半径	1
 B	词	rahim	子宫	1
 N	词	rahmawati	（人名）Rahmawati	1
 N	词	rai	（人名，机场名的一部分）	1
-B	词	raih	获得（标题中省略 meN-）	1
+A	词	raih	获得（标题中省略 meN-）	1
 A	词	rakyat	人民（Sekolah Rakyat 人民学校）	2
 A	词	ramadan	斋月	1
 A	词	ramah	友善的	1
@@ -2940,7 +2941,7 @@ B	词	rampung	完成	2
 B	词	rancangan	草案	1
 B	词	rangkaian	系列	3
 N	词	rano	（人名）Rano	1
-A	词	rantai	链	1
+B	词	rantai	链	1
 A	词	rapat	会议	2
 B	词	ras	品种（ayam ras 肉鸡）	1
 B	词	rasio	比率	2
@@ -2948,7 +2949,7 @@ A	词	rata-rata	平均	13
 N	词	raul	（人名）Raul	1
 N	词	rawa	沼泽（地名 Rawa Buaya）	1
 B	词	rawit	小（cabai rawit 小米辣）	1
-B	词	raya	大的（hari raya 节日）	2
+A	词	raya	大的（hari raya 节日）	2
 N	词	raymond	（人名）Raymond	1
 N	词	rdg	理事会议（Rapat Dewan Gubernur）	1
 B	词	realisasi	实现；（投资）实际到位额	5
@@ -2982,12 +2983,12 @@ N	词	rider	（英语）车手	1
 B	词	riil	实际的、真实的	2
 B	词	rinciannya	其明细、具体是	2
 A	词	ringan	轻的、轻度的	1
-A	词	risiko	风险	7
+B	词	risiko	风险	7
 N	词	rizal	（人名）Rizal	1
 N	词	rkab	工作与预算计划（缩写）	1
 N	词	roblox	（平台名）Roblox	1
 N	词	roeslani	人名（Rosan Roeslani，投资与下游化部部长）	1
-B	词	rombongan	群、组（rombongan belajar 教学班）	1
+A	词	rombongan	群、组（rombongan belajar 教学班）	1
 N	词	ron	过夜停场（remain over night）	1
 N	词	rosan	人名（Rosan Roeslani，投资与下游化部部长）	1
 N	词	rp	印尼盾（Rupiah 的缩写）	23
@@ -3022,7 +3023,7 @@ N	词	saka	塞迦历	1
 A	词	salah	错误的（salah satu 之一）	7
 A	词	salam	问候	1
 A	词	sama	相同的	17
-B	词	sama-sama	同样都	1
+A	词	sama-sama	同样都	1
 A	词	sambut	迎接（标题中省略 meN-）	1
 A	词	sampah	垃圾	1
 A	词	sampai	到、直到	6
@@ -3038,12 +3039,12 @@ B	词	sasaran	目标	2
 A	词	satu	一	14
 B	词	satuan	单位	2
 A	词	satunya	其一（salah satunya 其中之一）	2
-A	词	sawit	油棕（kelapa sawit）	2
+B	词	sawit	油棕（kelapa sawit）	2
 N	词	sd	小学（Sekolah Dasar）	4
 N	词	se	（人名）洗（Se）	1
 A	词	sebagai	作为	20
-B	词	sebagian	一部分	3
-B	词	sebaiknya	最好	1
+A	词	sebagian	一部分	3
+A	词	sebaiknya	最好	1
 C	词	sebanding	相称的、成比例的	1
 A	词	sebanyak	数量为、多达	22
 B	词	sebanyak-banyaknya	尽可能多	1
@@ -3056,13 +3057,13 @@ N	词	secretary	秘书（英语）	2
 A	词	sedang	中等的；正在	3
 A	词	sedangkan	而	14
 A	词	sedikit	一点、少许	3
-B	词	sedikitnya	至少	2
+A	词	sedikitnya	至少	2
 A	词	sedunia	全世界的	1
 A	词	segar	新鲜的	1
 A	词	segera	尽快	1
 A	词	sehari	一天	1
 A	词	sehari-hari	日常的	2
-B	词	seharusnya	本应	1
+A	词	seharusnya	本应	1
 A	词	sehat	健康的	3
 A	词	sehingga	以致、从而	9
 B	词	seimbang	均衡的	2
@@ -3075,14 +3076,14 @@ A	词	sejarah	历史	4
 A	词	sejumlah	若干、一些	10
 B	词	sekadar	仅仅	2
 A	词	sekali	一次；非常	2
-B	词	sekaligus	同时	3
+A	词	sekaligus	同时	3
 A	词	sekarang	现在	1
 A	词	sekitar	大约	37
 A	词	sekitarnya	周边	1
 A	词	sekolah	学校	9
-B	词	sekolah-sekolah	学校（复数）	1
+A	词	sekolah-sekolah	学校（复数）	1
 B	词	sekretaris	秘书	3
-A	词	sektor	领域、行业	12
+B	词	sektor	领域、行业	12
 C	词	sektoral	行业的	1
 A	词	selain	除了	8
 A	词	selalu	总是	1
@@ -3099,12 +3100,12 @@ B	词	seluler	移动通信的	1
 A	词	seluruh	全部、整个	12
 A	词	semakin	越来越	9
 C	词	sembab	浮肿	1
-B	词	sembarangan	随意、马虎	1
+A	词	sembarangan	随意、马虎	1
 A	词	sembilan	九	1
 N	词	semen	水泥（球队名 Semen Padang）	1
 A	词	sementara	暂时的；而、同时	21
-B	词	semester	半年、学期	5
-B	词	semifinal	半决赛	1
+A	词	semester	半年、学期	5
+A	词	semifinal	半决赛	1
 A	词	sempat	一度、曾经（有机会）	4
 A	词	semua	所有	3
 A	词	semuanya	全都	1
@@ -3113,15 +3114,15 @@ A	词	sendiri	自己	3
 A	词	seni	艺术	1
 A	词	senin	星期一	14
 B	词	sensitif	敏感的	1
-B	词	sentimeter	厘米	1
-B	词	sentuh	触及、达到（标题中省略 meN-）	1
+A	词	sentimeter	厘米	1
+A	词	sentuh	触及、达到（标题中省略 meN-）	1
 A	词	seorang	一个（人）	2
 A	词	sepak	踢	1
 A	词	sepanjang	整个……期间；沿着	27
-B	词	separuh	一半	1
+A	词	separuh	一半	1
 A	词	sepatu	鞋	1
 A	词	sepeda	自行车（sepeda motor 摩托车）	1
-B	词	sepenuhnya	完全地	2
+A	词	sepenuhnya	完全地	2
 A	词	seperti	像、例如	8
 A	词	september	九月	14
 C	词	serap	吸收	1
@@ -3133,23 +3134,23 @@ N	词	series	系列（英语）	1
 B	词	serikat	联合的（Amerika Serikat 美国）	3
 A	词	serta	以及	8
 C	词	serta-merta	立即、直接	1
-A	词	sertifikat	证书	2
-B	词	serumah	同一屋子	1
+B	词	sertifikat	证书	2
+A	词	serumah	同一屋子	1
 N	词	service	服务（英语）	1
-A	词	sesi	环节、场次	1
+B	词	sesi	环节、场次	1
 A	词	sesuai	符合、按照	4
 A	词	setahun	一年	1
-B	词	setara	相当于	6
+A	词	setara	相当于	6
 A	词	setelah	在……之后	15
 B	词	setempat	当地的	1
 A	词	setengah	一半	1
 A	词	setiap	每个	6
-B	词	setidaknya	至少	2
+A	词	setidaknya	至少	2
 N	词	sf	（人名缩写）SF	1
 N	词	shanghai	上海	1
 N	词	show	（英语）展览	2
 N	词	shuttle	接驳车（英语）	1
-A	词	siaga	戒备（三级警报）	1
+B	词	siaga	戒备（三级警报）	1
 A	词	siang	中午	2
 A	词	siap	准备好的	3
 N	词	sigi	锡吉县（中苏拉威西）	1
@@ -3157,14 +3158,14 @@ B	词	signifikan	显著的	3
 N	词	sikasep	（系统名）SiKasep	1
 B	词	siklus	周期、循环	1
 N	词	sikoko	（巴布亚传统游戏）	1
-A	词	simbol	象征、符号	1
-A	词	simulasi	模拟	1
+B	词	simbol	象征、符号	1
+B	词	simulasi	模拟	1
 N	词	sinabung	锡纳朋（火山名）	1
 N	词	singapura	新加坡	3
 N	词	singingi	辛京（地名）	1
 N	词	single	单一（英语）	1
 N	词	sirait	（人名）Sirait	1
-A	词	sirkuit	赛道	1
+B	词	sirkuit	赛道	1
 A	词	sisa	剩余	1
 A	词	sisanya	其余的	1
 A	词	sisi	方面、边	11
@@ -3172,7 +3173,7 @@ A	词	sistem	系统	7
 A	词	siswa	学生	4
 N	词	siswanto	（人名）Siswanto	1
 A	词	situasi	局势、情况	2
-A	词	situs	网站	1
+B	词	situs	网站	1
 B	词	skema	方案、模式	1
 N	词	skk	特别工作组（SKK Migas）	1
 A	词	skor	比分	1
@@ -3184,7 +3185,7 @@ N	词	smp	初中（Sekolah Menengah Pertama）	2
 N	词	snbt	全国考试选拔（Seleksi Nasional Berdasarkan Tes）	1
 N	词	snpmb	国立大学新生全国选拔（SNPMB）	1
 N	词	soekarno-hatta	苏加诺-哈达（机场）	1
-A	词	solar	柴油	1
+B	词	solar	柴油	1
 B	词	solid	稳固的、稳健的	1
 N	词	solo	梭罗（城市名）	2
 B	词	solusinya	（其）解决办法	1
@@ -3203,22 +3204,22 @@ N	词	sppg	营养供餐服务单位（Satuan Pelayanan Pemenuhan Gizi）	1
 N	词	sprint	（英语）冲刺	1
 N	词	sragen	Sragen（中爪哇县名）	1
 N	词	ssgi	印尼营养状况调查（SSGI）	1
-A	词	stabil	稳定的	2
+B	词	stabil	稳定的	2
 C	词	stabilisasi	稳定（化）	1
 B	词	stabilitas	稳定性	1
-B	词	stadion	体育场	2
+A	词	stadion	体育场	2
 C	词	stagnan	停滞的	1
 A	词	standar	标准的	2
 A	词	stasiun	站	4
 B	词	statistik	统计	15
 A	词	status	级别、状态	4
 N	词	stem	理工科（STEM）	2
-A	词	stok	库存	3
-A	词	strategi	策略	2
+B	词	stok	库存	3
+B	词	strategi	策略	2
 B	词	strategis	战略性的	2
 B	词	struktur	结构	1
 B	词	stunting	发育迟缓	1
-B	词	suatu	某个	1
+A	词	suatu	某个	1
 N	词	subianto	（人名）Subianto	1
 N	词	submission	提交（英语）	1
 C	词	subsektor	子行业	1
@@ -3227,13 +3228,13 @@ A	词	sudah	已经	18
 N	词	sugiarto	（人名）Sugiarto	1
 N	词	suite	豪华（英语）	1
 A	词	sukses	成功（地）	3
-A	词	suku	部分；（suku bunga 利率）	2
+B	词	suku	部分；（suku bunga 利率）	2
 N	词	sulawesi	苏拉威西	2
 A	词	sulit	困难	1
 N	词	sumatra	苏门答腊	4
-A	词	sumber	来源	5
+B	词	sumber	来源	5
 N	词	sumiwi	（人名）Sumiwi	1
-A	词	sumur	井	1
+B	词	sumur	井	1
 A	词	sungai	河	1
 N	词	super	超级	2
 B	词	suplemen	补充剂	1
@@ -3246,23 +3247,23 @@ B	词	survei	调查	3
 B	词	surya	太阳	2
 B	词	suspek	疑似病例	1
 B	词	susulan	后续的（gempa susulan 余震）	1
-A	词	swasta	私营的	3
+B	词	swasta	私营的	3
 A	词	syarat	条件	1
 N	词	sze	（人名）Sze	1
 A	词	tabungan	储蓄	1
 B	词	tadinya	原本、之前	1
-B	词	tagar	话题标签（tanda pagar）	1
+A	词	tagar	话题标签（tanda pagar）	1
 A	词	tahan	耐、抗	1
-A	词	tahap	阶段、批次	2
+B	词	tahap	阶段、批次	2
 B	词	tahapan	阶段	1
 A	词	tahun	年	56
 B	词	tahun-tahun	年年、多年	2
 A	词	tahunan	每年的；按年	12
-A	词	tajam	锐利的；急剧的	3
+B	词	tajam	锐利的；急剧的	3
 C	词	takbenda	无形的、非物质的	1
 C	词	takluk	败给、屈服	1
 N	词	takwin	（人名）Takwin	1
-B	词	tambahan	额外的、追加的	1
+A	词	tambahan	额外的、追加的	1
 B	词	tambang	矿；矿业	1
 A	词	tampil	登台、亮相	1
 B	词	tampilnya	……的亮相	1
@@ -3278,25 +3279,25 @@ A	词	tanggal	日期	2
 B	词	tanggung	承担（tanggung jawab 责任）	1
 B	词	tangkis	挡（bulu tangkis 羽毛球）	2
 A	词	tanpa	没有、无	6
-B	词	tantangan	挑战	4
+A	词	tantangan	挑战	4
 N	词	tapera	国民住房储蓄（Tapera）	1
 A	词	target	目标	15
 B	词	targetkan	定目标	1
 A	词	tarian	舞蹈	1
 A	词	tarif	票价、费率	3
-B	词	tarik	吸引	2
+A	词	tarik	吸引	2
 B	词	tata	秩序、规则（tata laksana 诊治）	3
-B	词	tayang	上映、播出	1
+A	词	tayang	上映、播出	1
 N	词	tb	结核病（TB）	1
 N	词	tbc	结核病（TBC）	1
 N	词	tbk	上市公司（Terbuka 的缩写）	2
 B	词	tebing	悬崖	1
-A	词	tegas	强调说；坚决的	3
+B	词	tegas	强调说；坚决的	3
 N	词	tei	印尼贸易博览会（TEI）	1
 B	词	tekanan	压力	4
-A	词	teknis	技术的	2
+B	词	teknis	技术的	2
 A	词	teknologi	技术	2
-A	词	tekstil	纺织品	1
+B	词	tekstil	纺织品	1
 A	词	telah	已经（书面语）	20
 B	词	telak	惨重的、彻底的	2
 B	词	telanjang	裸的	1
@@ -3306,7 +3307,7 @@ N	词	telkomsel	（公司名）Telkomsel	1
 A	词	telur	蛋	1
 A	词	tema	主题	3
 A	词	teman	朋友	2
-A	词	tembakau	烟草	1
+B	词	tembakau	烟草	1
 B	词	tembus	突破（标题中省略 me-）	15
 A	词	tempat	地方	2
 B	词	tempuh	走完（路程），waktu tempuh 行程时间	1
@@ -3321,14 +3322,14 @@ C	词	tepian	岸边	1
 A	词	terakhir	最后的、最近的	10
 B	词	teraliri	通上（电、水）	1
 B	词	teramati	被观测到	1
-A	词	terapi	治疗、疗法	1
+B	词	terapi	治疗、疗法	1
 A	词	terbaik	最好的	1
 A	词	terbanyak	最多的	6
 B	词	terbarukan	可再生的	1
-B	词	terbatas	有限的；小范围的	2
+A	词	terbatas	有限的；小范围的	2
 A	词	terbesar	最大的	10
 A	词	terbuka	开放的、公开的	2
-B	词	terburuk	最差的	2
+A	词	terburuk	最差的	2
 C	词	tercantum	被列明、写在	1
 B	词	tercapai	达成、实现	3
 B	词	tercatat	记录为、据统计为	18
@@ -3336,7 +3337,7 @@ C	词	terdampak	受影响的	3
 B	词	terdapat	有、存在	3
 C	词	terdegradasi	降级	1
 C	词	terdepresiasi	贬值	1
-B	词	terdiri	由……组成（terdiri atas）	6
+A	词	terdiri	由……组成（terdiri atas）	6
 C	词	terealisasi	得以实现	1
 A	词	terendah	最低的	5
 B	词	terganggu	受到干扰、被打乱	2
@@ -3350,44 +3351,44 @@ C	词	terinfeksi	被感染	1
 B	词	terisi	被填满、住满	1
 A	词	terjadi	发生	15
 B	词	terjaga	被保持、得到维护	4
-B	词	terjauh	最远的	1
+A	词	terjauh	最远的	1
 A	词	terjual	被卖出	2
 B	词	terkait	相关的	3
 A	词	terkena	遭受、受到	1
 C	词	terkendali	受控制的	1
 C	词	terkonfirmasi	已确诊	1
 C	词	terkontraksi	收缩	1
-B	词	terlaris	最畅销的	4
+A	词	terlaris	最畅销的	4
 B	词	terlepas	脱离	1
 A	词	terlihat	看起来	3
 A	词	termasuk	包括	7
 A	词	terminal	客运站、航站楼	1
-A	词	teror	恐怖	1
+B	词	teror	恐怖	1
 B	词	terpadat	最拥挤的	1
 B	词	terpadu	综合的、一体化的	1
-B	词	terpaksa	被迫	2
+A	词	terpaksa	被迫	2
 B	词	terpasang	已安装的	1
 C	词	terpecahkan	被打破	1
 B	词	terpencil	偏远的	1
 A	词	terpilih	被选中	1
 C	词	terpusat	集中于	1
 B	词	tersambung	连通	1
-B	词	tersebar	分布、散布	4
+A	词	tersebar	分布、散布	4
 A	词	tersebut	上述的、该（公文高频词）	35
 A	词	tersedia	有供应、可获得	2
 B	词	terserap	被吸收；（预算）被使用	1
-B	词	tersimpan	被存放	1
+A	词	tersimpan	被存放	1
 C	词	tersingkir	被淘汰	2
-B	词	tersisa	剩余的	2
+A	词	tersisa	剩余的	2
 B	词	tertekan	受压、被压低	1
-B	词	tertentu	特定的、某些	1
-B	词	tertinggal	落后	2
+A	词	tertentu	特定的、某些	1
+A	词	tertinggal	落后	2
 A	词	tertinggi	最高的	17
-B	词	tertipu	上当受骗	1
+A	词	tertipu	上当受骗	1
 C	词	tertuang	被写入、载于	1
-B	词	tertular	被传染	1
+A	词	tertular	被传染	1
 B	词	tertulisnya	其书面的	1
-B	词	tertutup	被盖住；被弥补	1
+A	词	tertutup	被盖住；被弥补	1
 B	词	terukur	有分寸的、可控的	1
 A	词	terus	继续、不断	16
 A	词	terutama	尤其、主要	6
@@ -3435,20 +3436,20 @@ N	词	tpt	公开失业率（Tingkat Pengangguran Terbuka）	3
 N	词	trade	贸易（英语）	1
 A	词	tradisi	传统	4
 A	词	tradisional	传统的	1
-A	词	transaksi	交易	6
+B	词	transaksi	交易	6
 C	词	transformasi	转型	1
 B	词	transisi	过渡	2
 B	词	transit	中转	1
 A	词	transportasi	交通运输	2
-A	词	tren	趋势	3
+B	词	tren	趋势	3
 N	词	tri	人名（Tri Winarno，矿产与煤炭总司长）	1
-A	词	tribun	看台	1
-A	词	triliun	万亿	12
+B	词	tribun	看台	1
+B	词	triliun	万亿	12
 N	词	trip	趟、次（行程）	1
 N	词	triple	三重（英语）	1
 B	词	triwulan	季度	7
 C	词	triwulanan	季度的、按季的	1
-A	词	trofi	奖杯	1
+B	词	trofi	奖杯	1
 B	词	troy	金衡（troy ons 金衡盎司）	1
 A	词	tua	老的（orang tua 父母）	3
 B	词	tuan	主人、先生	1
@@ -3465,7 +3466,7 @@ B	词	tunas	嫩芽（条例名 PP Tunas）	1
 B	词	tunggal	单打、单一	2
 B	词	tunjangan	津贴	1
 N	词	turbo	涡轮（Turbo）	1
-A	词	turnamen	锦标赛	1
+B	词	turnamen	锦标赛	1
 A	词	turun	下降	13
 C	词	turunannya	其衍生品	1
 B	词	turut	也、一同	2
@@ -3479,24 +3480,24 @@ A	词	ujar	说	11
 B	词	ujarnya	他说	2
 A	词	uji	测试	1
 A	词	ujian	考试	1
-B	词	ujungnya	最终、归根到底	1
+A	词	ujungnya	最终、归根到底	1
 A	词	ukur	量、测量	1
-A	词	umat	信众、教徒	1
+B	词	umat	信众、教徒	1
 N	词	umkm	中小微企业（Usaha Mikro, Kecil, dan Menengah）	8
 N	词	ump	省最低工资（Upah Minimum Provinsi）	1
 A	词	umum	公共的	5
 A	词	umumnya	普遍地	1
 A	词	umur	年龄、寿命	1
 N	词	unesco	联合国教科文组织 UNESCO	1
-A	词	unggul	占优、优秀	2
+B	词	unggul	占优、优秀	2
 B	词	ungkap	说、表示	3
-A	词	unit	台、辆、个（量词）	5
+B	词	unit	台、辆、个（量词）	5
 N	词	united	联合（英语，球队名）	1
 A	词	untuk	为了；用于	50
-A	词	upacara	仪式	1
-A	词	upah	工资	2
+B	词	upacara	仪式	1
+B	词	upah	工资	2
 B	词	urban	城市的	1
-B	词	urutan	顺序、名次	1
+A	词	urutan	顺序、名次	1
 A	词	usaha	企业、经营	4
 A	词	usai	结束后	1
 A	词	usia	年龄	4
@@ -3517,7 +3518,7 @@ B	词	verifikasi	核查、核实	2
 N	词	victor	（人名）Victor	1
 N	词	vietnam	越南	1
 N	词	vihara	佛寺、寺院	1
-A	词	volume	数量、量	4
+B	词	volume	数量、量	4
 N	词	vp	副总裁（VP）	2
 C	词	vulkanologi	火山学	1
 N	词	wae	（村名 Wae Lolos）	1
@@ -3529,19 +3530,19 @@ A	词	walau	虽然	1
 N	词	wamena	瓦梅纳（城市名）	1
 C	词	wanprestasi	违约	1
 A	词	warga	居民、市民	9
-B	词	warisan	遗产	1
+A	词	warisan	遗产	1
 N	词	warjiyo	（人名）Warjiyo	1
 A	词	warna	颜色	1
-A	词	waspada	警惕的	4
+B	词	waspada	警惕的	4
 N	词	who	世界卫生组织（WHO）	1
 N	词	wholesales	批发销量（英语，指从工厂到经销商）	2
 N	词	whoosh	Whoosh（雅加达—万隆高铁名称）	1
 N	词	wib	西部印尼时间（Waktu Indonesia Barat）	8
 N	词	widyasanti	（人名）Widyasanti	2
-A	词	wilayah	地区、区域	9
+B	词	wilayah	地区、区域	9
 N	词	winarno	人名（Tri Winarno，矿产与煤炭总司长）	1
 A	词	wisata	旅游	4
-B	词	wisatawan	游客	10
+A	词	wisatawan	游客	10
 N	词	wisman	外国游客（wisatawan mancanegara 的缩写）	4
 B	词	wisnus	国内游客（wisatawan nusantara）	2
 N	词	wit	东部时间（WIT）	1
@@ -3563,4 +3564,4 @@ N	词	young	（人名）英（Young）	1
 N	词	youtube	（平台名）YouTube	1
 B	词	yoy	同比（year on year）	3
 N	词	yusuf	（人名）Yusuf	1
-A	词	zona	区域、分区	1
+B	词	zona	区域、分区	1

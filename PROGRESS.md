@@ -40,7 +40,9 @@
 
 - 2026-12-11：完成阶段 3 初稿。规则初分 + 逐词人工审阅。词：A 490 / B 1410 / C 248 / 不分级 604；搭配：A 147 / B 452 / C 90 / 不分级 120。预览：harbolnas-2026（初级）现有 10 个重点词全是 B/C 级；nikel-2027（中级）有 6 个 A 级词被标成重点（karena itu 等）。
 
-- 2026-12-11：分级表第二轮。你的抽查意见：rumah ibadah 应为 B；capai、hotel、impor、Tionghoa、harga jual 这类生活常用的简单词应为 A。按同一方向批量调整：日常常用词、一看就懂的国际外来词（hotel、teknologi、aplikasi…）、常见简单派生词（berakhir、dibuka、pembeli…）共 424 个升为 A；书面/专业词仍为 B/C。分级标准：A＝生活常用或一看就懂；B＝新闻常用的派生词和书面词；C＝公文、专业术语、复杂词缀。
+- 2026-12-11：分级表第二轮。你的抽查意见：rumah ibadah 应为 B；capai、hotel、impor、Tionghoa、harga jual 这类生活常用的简单词应为 A。按同一方向批量调整：日常常用词、一看就懂的国际外来词（hotel、teknologi、aplikasi…）、常见简单派生词（berakhir、dibuka、pembeli…）共 424 个升为 A；书面/专业词仍为 B/C。（此标准已被第三轮取代，见下条。）
+
+- 2026-12-11：分级表第三轮，按你的标准“看日常生活里用不用得上”：A＝生活中常用的词和表达（含句型、比较、数量说法，如 dari sisi、di antaranya、kali lipat、lebih tinggi daripada、masa berlaku）；B＝新闻/专业领域词和抽象词，即使看得懂也算 B（如 asumsi、atraksi、klinik konsultasi、konsumsi pangan、kuota produksi）；C＝公文、专业术语、复杂书面词。A→B 词 143 个、搭配 59 个；B→A 词 264 个、搭配 79 个。结果：词 A 1034 / B 864 / C 247 / 不分级 607；搭配 A 245 / B 351 / C 92 / 不分级 121。
 
 ## 已扩写文章
 
