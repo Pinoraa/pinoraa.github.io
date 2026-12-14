@@ -362,10 +362,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-10-19",
   "added": "2026-12-07T15:57",
-  "summary": "2026 年前三季度印尼实际到位投资达 1539.2 万亿印尼盾，完成全年目标的 75.4%；第三季度下游化投资同比增长 19.4%。",
-  "summaryVi": "Ba quý đầu năm 2026, vốn đầu tư thực hiện tại Indonesia đạt 1.539,2 nghìn tỷ rupiah, hoàn thành 75,4% mục tiêu cả năm; riêng quý III, đầu tư vào lĩnh vực hạ nguồn hóa tăng 19,4% so với cùng kỳ.",
-  "words": 160,
-  "keys": 14
+  "summary": "投资与下游化部：2026 年 1–9 月实际到位投资 1539.2 万亿印尼盾，完成全年目标的 75.4%；下游化投资 480 万亿盾，镍和铝土矿居前；外资主要来自新加坡和香港；三季度爪哇投资增速远超爪哇以外地区。",
+  "summaryVi": "Bộ Đầu tư và Hạ nguồn hóa: vốn đầu tư thực hiện tháng 1–9/2026 đạt 1.539,2 nghìn tỷ rupiah, bằng 75,4% mục tiêu năm; đầu tư hạ nguồn hóa đạt 480 nghìn tỷ, dẫn đầu là niken và bô-xít; vốn FDI chủ yếu đến từ Singapore và Hồng Kông; quý III đầu tư ở Java tăng nhanh hơn nhiều so với ngoài Java.",
+  "words": 419,
+  "keys": 38
  },
  {
   "id": "tei-2026",
@@ -762,10 +762,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-08-03",
   "added": "2026-12-08T23:44",
-  "summary": "印尼棕榈油企业联合会（GAPKI）预计，由于 B50 生物柴油强制政策增加国内消耗、而产量增长不足 2%，2026 年棕榈油出口量将减少；上半年毛棕榈油均价为每吨 1432 美元，预计价格将保持高位。",
-  "summaryVi": "Liên hiệp Doanh nghiệp Dầu cọ Indonesia (GAPKI) dự báo do chính sách bắt buộc diesel sinh học B50 làm tăng tiêu thụ trong nước trong khi sản lượng tăng chưa đến 2%, lượng xuất khẩu dầu cọ năm 2026 sẽ giảm; giá dầu cọ thô trung bình nửa đầu năm là 1.432 USD/tấn và dự kiến duy trì ở mức cao.",
-  "words": 119,
-  "keys": 11
+  "summary": "印尼棕榈油协会预计，B50 使国内消费大增、产量增长放缓，2026 年棕榈油出口将减少；毛棕榈油价格仍将维持高位；政府还出台出口税、外汇留存和由 Danantara 管理出口的新规定。",
+  "summaryVi": "Hiệp hội Doanh nghiệp Cọ dầu Indonesia dự báo B50 làm tiêu thụ trong nước tăng mạnh, trong khi sản lượng tăng chậm, nên xuất khẩu dầu cọ năm 2026 sẽ giảm; giá CPO vẫn ở mức cao; chính phủ còn ban hành quy định mới về thuế xuất khẩu, giữ ngoại tệ và quản lý xuất khẩu qua Danantara.",
+  "words": 443,
+  "keys": 40
  },
  {
   "id": "kemarau-el-nino-2026",
@@ -810,10 +810,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-07-20",
   "added": "2026-12-07T16:55",
-  "summary": "印尼自 2026 年 7 月起强制推行 B50（柴油中掺 50% 棕榈油生物柴油），7 月 20 日已有 57% 的加油站供应，能矿部目标 10 月 1 日前全覆盖；预计全年减排 4446 万吨二氧化碳当量。",
-  "summaryVi": "Indonesia bắt buộc áp dụng B50 (pha 50% diesel sinh học từ dầu cọ vào dầu diesel) từ tháng 7/2026; đến 20/7 đã có 57% cây xăng cung cấp, Bộ Năng lượng đặt mục tiêu phủ toàn bộ trước 1/10; dự kiến giảm 44,46 triệu tấn CO2 tương đương trong năm.",
-  "words": 101,
-  "keys": 9
+  "summary": "能矿部目标在 2026 年 10 月 1 日前让全部加油站供应 B50 生物柴油；B50 自 7 月 1 日起强制实施，设三个月过渡期，12 月全面评估；目前已有 57% 的加油站供应，预计可减排 4446 万吨二氧化碳当量、节省外汇约 170 万亿盾。",
+  "summaryVi": "Bộ Năng lượng và Tài nguyên Khoáng sản đặt mục tiêu đến 1/10/2026 tất cả cây xăng đều cung cấp dầu diesel sinh học B50; B50 bắt buộc từ 1/7 với ba tháng chuyển tiếp và đánh giá toàn diện vào tháng 12; hiện 57% cây xăng đã cung cấp, dự kiến giảm 44,46 triệu tấn CO2 tương đương và tiết kiệm khoảng 170 nghìn tỷ rupiah ngoại tệ.",
+  "words": 412,
+  "keys": 37
  },
  {
   "id": "sekolah-rakyat-2026",
@@ -1066,10 +1066,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-06-03",
   "added": "2026-12-08T23:47",
-  "summary": "上游油气特别工作组（SKK Migas）称，截至 2026 年 5 月 31 日石油提油量约为每天 57.62 万桶，低于国家预算设定的 61 万桶目标；天然气产量相对较好，机构希望年底前接近目标。",
-  "summaryVi": "Lực lượng Đặc nhiệm Thượng nguồn Dầu khí (SKK Migas) cho biết tính đến 31/5/2026, sản lượng dầu khai thác bán được khoảng 576.200 thùng/ngày, thấp hơn mục tiêu 610.000 thùng trong ngân sách nhà nước; sản lượng khí khả quan hơn, cơ quan này kỳ vọng đến cuối năm sẽ gần đạt mục tiêu.",
-  "words": 123,
-  "keys": 11
+  "summary": "截至 2026 年 5 月底，石油提油量仅 57.62 万桶/日，低于 61 万桶的年度目标；年初管道泄漏和停电拖累产量，SKK Migas 推出 Triple 100 计划追赶目标；天然气产量已接近目标的 95%。",
+  "summaryVi": "Tính đến cuối tháng 5/2026, sản lượng dầu xuất bán chỉ đạt 576,2 nghìn thùng/ngày, thấp hơn mục tiêu năm 610 nghìn thùng; rò rỉ đường ống và sự cố điện đầu năm kéo sản lượng xuống, SKK Migas triển khai chương trình Triple 100 để bù đắp; sản lượng khí đã đạt gần 95% mục tiêu.",
+  "words": 402,
+  "keys": 36
  },
  {
   "id": "padi-april-2026",

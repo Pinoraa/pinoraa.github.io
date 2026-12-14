@@ -3565,3 +3565,145 @@ N	词	youtube	（平台名）YouTube	1
 B	词	yoy	同比（year on year）	3
 N	词	yusuf	（人名）Yusuf	1
 B	词	zona	区域、分区	1
+A	词	apakah	是否（疑问词）	1
+A	词	melihat	看；考察	1
+A	词	nanti	以后、到时候	1
+A	词	menemukan	找到、发现	1
+A	词	milik	属于……的、……所有	1
+A	词	campuran	混合物；混合的	1
+A	词	pulih	恢复	1
+A	词	kebun	园子、种植园	1
+A	词	tol	收费公路	1
+A	词	km	公里（缩写）；高速公路里程桩	1
+A	词	sebaliknya	相反	1
+A	词	dihitung	被计算	1
+A	词	gangguan	故障、干扰	1
+A	词	kekurangan	不足、缺口	1
+A	词	mengganggu	干扰、影响	1
+B	词	kontrak	合同	1
+B	词	penggunaan	使用	2
+B	词	beralih	转向、转换	1
+B	词	mengelola	管理、经营	1
+B	词	alokasi	分配、配额	2
+B	词	bergeser	移动、转变	1
+B	词	bertransaksi	进行交易	1
+B	词	diatur	被规定、被管理	1
+B	词	dikejar	被追赶、被赶上	1
+B	词	dinaikkan	被提高	1
+B	词	diresmikan	被正式启用、被揭幕	1
+B	词	direvisi	被修订	1
+B	词	disalurkan	被输送、被分配	2
+B	词	disiarkan	被播出、被转播	1
+B	词	keseimbangan	平衡	1
+B	词	kontraktor	承包商	1
+B	词	manajemen	管理	1
+B	词	melaporkannya	报告此事	1
+B	词	membelanjakan	花费、支出	1
+B	词	mengandalkan	依靠、倚重	1
+B	词	mengevaluasi	评估	1
+B	词	menggembirakan	令人高兴的、喜人的	1
+B	词	menurunnya	其下降	1
+B	词	menyerap	吸收；吸纳（劳动力）	1
+B	词	pemasok	供应商	1
+B	词	pencampuran	混合、掺混	1
+B	词	penggunaannya	其使用	1
+B	词	penyalurannya	其供应、其分发	1
+B	词	penyebabnya	其原因	1
+B	词	peresmian	正式启用（仪式）、揭幕	1
+B	词	porsinya	其份额、其占比	1
+B	词	potensinya	其潜力	1
+B	词	realisasinya	其实际完成量	1
+B	词	senilai	价值为……、金额为	1
+B	词	tambahannya	其增加量	1
+B	词	terbantu	得到帮助	1
+B	词	tertahan	被阻挡、受抑制	1
+B	词	totalnya	其总量	1
+B	词	capaiannya	其完成情况、成绩	1
+B	词	anggarannya	其预算	1
+B	词	kisarannya	其区间、其范围	1
+B	词	tembaga	铜	1
+B	词	kiloliter	千升	1
+C	词	pungutan	征收的费用（专项费、税费）	1
+C	词	seusai	在……之后（书面语）	1
+C	词	berimbang	均衡的、平衡的	1
+C	词	industrialisasi	工业化	1
+C	词	eksplorasi	勘探	1
+C	词	peremajaan	更新、翻种（使恢复年轻）	1
+C	词	feroaloi	铁合金	1
+C	词	bauksit	铝土矿	1
+N	词	bahlil	人名（Bahlil Lahadalia，能源与矿产资源部部长）	1
+N	词	lahadalia	人名（Bahlil Lahadalia）	1
+N	词	perkasa	人名（Rosan Perkasa Roeslani，投资与下游化部部长）	1
+N	词	rikky	人名（Rikky Rahmat Firdaus，SKK Migas 副主任）	1
+N	词	rahmat	人名（Rikky Rahmat Firdaus）	1
+N	词	firdaus	人名（Rikky Rahmat Firdaus）	1
+N	词	medco	公司名（Medco E&P）	1
+N	词	petrochina	公司名（中石油印尼公司）	1
+N	词	grissik	地名/区块名（Grissik，南苏门答腊）	1
+N	词	jabung	区块名（Jabung，占碑）	1
+N	词	cikampek	地名（芝甘北，西爪哇）	1
+N	词	dsi	缩写：PT Danantara Sumberdaya Indonesia	1
+N	词	ebtke	缩写：新能源、可再生能源与节能（总司）	1
+N	词	kepmen	部长决定（keputusan menteri 的缩写）	1
+N	词	kl	千升（kiloliter 的缩写）	1
+N	词	phr	缩写：Pertamina Hulu Rokan	1
+N	词	tgi	缩写：PT Transportasi Gas Indonesia（印尼天然气运输公司）	1
+N	词	terubuk-forel	项目名（Terubuk-Forel 油田）	1
+N	词	e	E&P 中的 E（exploration，勘探）	1
+N	词	fracturing	英语：压裂	1
+N	词	afrika	非洲	1
+N	词	bangladesh	孟加拉国	1
+N	词	rusia	俄罗斯	1
+A	搭配	lapangan kerja	就业岗位	1
+A	搭配	sejauh ini	到目前为止	1
+A	搭配	masuk akal	合理、说得通	1
+A	搭配	terlebih dahulu	首先、预先	1
+A	搭配	semester i	上半年	1
+A	搭配	semester ii	下半年	1
+A	搭配	rest area	（高速公路）服务区	1
+A	搭配	di tengah tahun	年中	1
+B	搭配	badan usaha	企业、经营实体	1
+B	搭配	besi baja	钢铁	1
+B	搭配	di sela	在……间隙、……期间顺便	1
+B	搭配	emisi karbon	碳排放	1
+B	搭配	energi baru	新能源	1
+B	搭配	hulu maupun hilir	上游和下游	1
+B	搭配	kebocoran pipa	管道泄漏	1
+B	搭配	kelautan dan perikanan	海洋与渔业	1
+B	搭配	keputusan menteri	部长决定	1
+B	搭配	konservasi energi	节能	1
+B	搭配	membuka lapangan kerja	创造就业	1
+B	搭配	menghemat devisa	节省外汇	1
+B	搭配	minyak dan gas bumi	石油和天然气（油气）	1
+B	搭配	nilai tambah	附加值	2
+B	搭配	pasar nontradisional	非传统市场	1
+B	搭配	pasir silika	硅砂	1
+B	搭配	pasokan dan permintaan	供给与需求	1
+B	搭配	perawatan kebun	种植园养护	1
+B	搭配	perkebunan dan kehutanan	种植园与林业	1
+B	搭配	produk olahan	加工产品	1
+B	搭配	secara virtual	线上、以视频方式	1
+B	搭配	satu dekade	十年	1
+C	搭配	devisa hasil ekspor	出口外汇收入（DHE）	1
+C	搭配	hilirisasi mineral	矿产下游化（在国内加工矿产）	1
+C	搭配	kualitas agronomi	农艺质量	1
+C	搭配	peremajaan kebun	种植园翻种（更新老树）	1
+C	搭配	pungutan ekspor	出口专项费（出口征费）	1
+C	搭配	rapat dengar pendapat	听证会（国会委员会与政府机构的会议）	1
+C	搭配	salur gas	外输气量（输送给用户的天然气）	1
+C	搭配	sumur eksplorasi	勘探井	1
+C	搭配	sumur pengembangan	开发井	1
+C	搭配	wilayah kerja	工作区（油气区块）	1
+N	搭配	banyu urip infill clastic	Banyu Urip 碎屑岩加密井项目	1
+N	搭配	filling the gap	填补缺口（增产计划名）	1
+N	搭配	ipa convex	印尼石油协会年会暨展览	1
+N	搭配	komisi xii dpr	国会第十二委员会（主管能源、矿产等）	1
+N	搭配	lapangan banyu urip	Banyu Urip 油田	1
+N	搭配	pekan riset sawit	棕榈油研究周（活动名）	1
+N	搭配	pertamina hulu rokan	Pertamina 罗坎上游公司（PHR）	1
+N	搭配	pt danantara sumberdaya indonesia	Danantara 资源公司（DSI）	1
+N	搭配	pt transportasi gas indonesia	印尼天然气运输公司（TGI）	1
+N	搭配	sulawesi tenggara	东南苏拉威西省	1
+N	搭配	terminal dumai	杜迈码头（原油外输终端）	1
+N	搭配	uni eropa	欧盟	1
+N	搭配	multistage fracturing	多级压裂	1

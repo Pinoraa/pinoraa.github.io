@@ -42,6 +42,7 @@
 ## 6. 做完后
 
 ```
+python3 tools/apply_rewrite.py 改写稿.json   # 套用改写稿（正文、译文、新词条、新搭配）
 python3 tools/set_keys.py 文章id   # 按分级表设重点词
 python3 tools/shared_dict.py     # 新的重复词并入共享词库
 python3 tools/build_index.py     # 更新首页词数、重点词数和搜索索引
