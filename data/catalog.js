@@ -26,10 +26,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-12-03",
   "added": "2026-12-08T23:50",
-  "summary": "印尼央行公布，2026 年 10 月底外汇储备为 1468 亿美元，比 9 月小幅增加，可支付约 5.3 个月进口；但与 2025 年底相比已减少约 97 亿美元。卢比兑美元从 2025 年 12 月的 16,777 跌至 2026 年 11 月的 18,332，央行持续干预稳定汇率。",
-  "summaryVi": "Ngân hàng Trung ương Indonesia công bố dự trữ ngoại hối cuối tháng 10/2026 là 146,8 tỷ USD, tăng nhẹ so với tháng 9, đủ chi trả khoảng 5,3 tháng nhập khẩu; nhưng so với cuối năm 2025 đã giảm khoảng 9,7 tỷ USD. Tỷ giá rupiah so với USD giảm từ 16.777 tháng 12/2025 xuống 18.332 tháng 11/2026, ngân hàng trung ương liên tục can thiệp ổn định tỷ giá.",
-  "words": 114,
-  "keys": 10
+  "summary": "2026 年 10 月底印尼外汇储备为 1468 亿美元，环比微增，但比 2025 年底减少 97 亿美元；储备可支付 5.3 个月进口，高于国际标准。卢比从 2025 年 12 月的 16,777 跌至 2026 年 11 月的 18,332，央行加息并入市干预。",
+  "summaryVi": "Dự trữ ngoại hối Indonesia cuối tháng 10/2026 đạt 146,8 tỷ USD, tăng nhẹ so với tháng trước nhưng giảm 9,7 tỷ USD so với cuối năm 2025; đủ chi trả 5,3 tháng nhập khẩu, cao hơn chuẩn quốc tế. Đồng rupiah mất giá từ 16.777 (12/2025) xuống 18.332 (11/2026), BI tăng lãi suất và can thiệp thị trường.",
+  "words": 403,
+  "keys": 36
  },
  {
   "id": "nikel-2027",
@@ -714,10 +714,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-08-05",
   "added": "2026-12-07T16:55",
-  "summary": "印尼 2026 年二季度经济同比增长 5.29%，低于一季度的 5.61%，但高于 2025 年同期；上半年累计增长 5.45%，为五年来最高。",
-  "summaryVi": "Kinh tế Indonesia quý II/2026 tăng 5,29% so với cùng kỳ, thấp hơn mức 5,61% của quý I nhưng cao hơn cùng kỳ năm 2025; cả nửa đầu năm tăng 5,45%, cao nhất trong 5 năm.",
-  "words": 121,
-  "keys": 11
+  "summary": "统计局：2026 年二季度印尼经济同比增长 5.29%，比一季度放缓，但高于去年同期和多数经济学家预期；家庭消费仍是最大动力，上半年累计增长 5.45%，为五年来最高。",
+  "summaryVi": "Cục Thống kê: kinh tế Indonesia quý II/2026 tăng 5,29% so với cùng kỳ, chậm lại so với quý I nhưng cao hơn cùng kỳ năm trước và dự báo của phần lớn chuyên gia; tiêu dùng hộ gia đình vẫn là động lực lớn nhất, cả nửa đầu năm tăng 5,45%, cao nhất trong năm năm.",
+  "words": 403,
+  "keys": 36
  },
  {
   "id": "hpv-laki-laki-2026",
@@ -1178,10 +1178,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-05-20",
   "added": "2026-12-07T16:55",
-  "summary": "印尼央行 5 月理事会议决定将基准利率 BI-Rate 上调 50 个基点至 5.25%，幅度超出多数经济学家预期，目的是稳定持续走弱的印尼盾汇率。",
-  "summaryVi": "Ngân hàng Trung ương Indonesia quyết định tại cuộc họp Hội đồng Thống đốc tháng 5 nâng lãi suất cơ bản BI-Rate thêm 50 điểm cơ bản lên 5,25%, mạnh hơn dự đoán của đa số chuyên gia, nhằm ổn định tỷ giá rupiah đang suy yếu.",
-  "words": 113,
-  "keys": 10
+  "summary": "印尼央行在 2026 年 5 月理事会会议上把基准利率上调 50 个基点至 5.25%，为两年来首次加息，主要为稳住卢比、预防性控制通胀；同时继续实行宽松的宏观审慎政策支持增长。会前经济学家对加息幅度看法不一。",
+  "summaryVi": "Ngân hàng Indonesia nâng lãi suất cơ bản thêm 50 điểm cơ bản lên 5,25% tại cuộc họp Hội đồng Thống đốc tháng 5/2026, lần tăng đầu tiên sau hai năm, chủ yếu để ổn định đồng rupiah và phòng ngừa lạm phát; đồng thời tiếp tục chính sách an toàn vĩ mô nới lỏng để hỗ trợ tăng trưởng. Trước cuộc họp, các nhà kinh tế có ý kiến khác nhau về mức tăng.",
+  "words": 403,
+  "keys": 36
  },
  {
   "id": "internet-apjii-2026",
@@ -1226,10 +1226,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-05-05",
   "added": "2026-12-07T16:55",
-  "summary": "印尼统计局公布 2026 年一季度经济同比增长 5.61%，居民消费仍是主要动力；2026 年 2 月公开失业率为 4.68%，失业人数 724 万。",
-  "summaryVi": "Cục Thống kê Indonesia công bố kinh tế quý I/2026 tăng 5,61% so với cùng kỳ, tiêu dùng của người dân vẫn là động lực chính; tỷ lệ thất nghiệp mở tháng 2/2026 là 4,68%, với 7,24 triệu người thất nghiệp.",
-  "words": 106,
-  "keys": 10
+  "summary": "统计局：2026 年一季度印尼经济同比增长 5.61%，为 14 个季度以来最高，主要靠家庭消费和政府支出拉动；2 月公开失业率降至 4.68%，失业人数 724 万。",
+  "summaryVi": "Cục Thống kê: kinh tế Indonesia quý I/2026 tăng 5,61% so với cùng kỳ, cao nhất trong 14 quý, chủ yếu nhờ tiêu dùng hộ gia đình và chi tiêu chính phủ; tỷ lệ thất nghiệp mở tháng 2 giảm xuống 4,68%, với 7,24 triệu người thất nghiệp.",
+  "words": 410,
+  "keys": 37
  },
  {
   "id": "udang-2026",

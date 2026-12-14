@@ -3707,3 +3707,129 @@ N	搭配	sulawesi tenggara	东南苏拉威西省	1
 N	搭配	terminal dumai	杜迈码头（原油外输终端）	1
 N	搭配	uni eropa	欧盟	1
 N	搭配	multistage fracturing	多级压裂	1
+A	词	gaji	工资	2
+A	词	laut	海	1
+A	词	kuat	强的、强劲的	1
+A	词	menjual	卖、出售	1
+A	词	pajak	税	1
+A	词	perang	战争	1
+A	词	sempit	窄的	1
+A	词	soal	问题；关于	1
+A	词	lainnya	其他的	1
+A	词	lulusan	毕业生	1
+A	词	mengambil	采取；拿	1
+A	词	pandangan	看法、观点	1
+A	词	pendapat	意见、看法	2
+A	词	dahulu	先；从前	2
+A	词	kecuali	除了……以外	1
+A	词	prioritas	优先（的）、重点	1
+A	词	idulfitri	开斋节	1
+A	词	diambil	被采取、被拿	1
+A	词	ditambah	加上、被增加	1
+B	词	upaya	努力、措施	2
+B	词	dicatat	被记录	1
+B	词	berupa	形式为、包括	1
+B	词	tujuannya	其目的	1
+B	词	pedesaan	农村	1
+B	词	posisinya	其水平、其位置	1
+B	词	komponen	组成部分、分项	1
+B	词	aliran	流动、流入	1
+B	词	agresif	激进的、大幅的	1
+B	词	berpandangan	持……看法	1
+B	词	bersifat	具有……性质	1
+B	词	diartikan	被理解为、被解释为	1
+B	词	dilaporkan	据报道；被报告	1
+B	词	fundamental	基本面	1
+B	词	kebijakannya	其政策	1
+B	词	kewajiban	义务；债务	1
+B	词	longgar	宽松的	1
+B	词	makroekonomi	宏观经济	2
+B	词	memadai	充足的、足够的	1
+B	词	memulihkan	恢复	1
+B	词	menguasai	占据、掌握	1
+B	词	menstabilkan	使稳定	2
+B	词	menyangkut	涉及、关系到	1
+B	词	meyakini	确信、相信	1
+B	词	penarikan	提取、撤回	1
+B	词	persepsi	看法、认知	1
+B	词	pertambangan	采矿业	2
+B	词	prospek	前景	1
+B	词	ramalan	预测	1
+B	词	serupa	类似的	1
+B	词	sinergi	协同、配合	1
+B	词	stimulus	刺激（措施）	2
+C	词	adapun	至于（书面语，引出新话题）	1
+C	词	dihimpun	被收集、被汇总	1
+C	词	gejolak	动荡、波动	2
+C	词	guncangan	冲击、震荡	1
+C	词	jangkar	锚；（政策）锚定	1
+C	词	konsensus	共识；（市场）一致预期	1
+C	词	kredibilitas	公信力、可信度	1
+C	词	menguras	耗尽、大量消耗	1
+C	词	mereda	平息、减弱	1
+C	词	meredam	缓和、抑制	1
+C	词	pre-emptive	预防性的、先发制人的（英语）	1
+C	词	pro-stabilitas	维稳优先的、以稳定为重的	1
+C	词	rentang	范围、区间	1
+C	词	tecermin	得到反映	1
+C	词	tenor	期限（金融产品）	1
+N	词	asn	缩写：国家公务员（Aparatur Sipil Negara）	1
+N	词	tni	缩写：印尼国民军	1
+N	词	polri	缩写：印尼国家警察	1
+N	词	klm	缩写：宏观审慎流动性激励（Kebijakan Insentif Likuiditas Makroprudensial）	1
+N	词	srbi	缩写：印尼央行卢比证券（Sekuritas Rupiah Bank Indonesia）	1
+N	词	smk	缩写：职业高中（Sekolah Menengah Kejuruan）	1
+N	词	damayanti	人名（Destry Damayanti）	1
+N	词	destry	人名（Destry Damayanti，央行高级副行长）	1
+N	词	denny	人名（Ramdan Denny Prakoso）	1
+N	词	ramdan	人名（Ramdan Denny Prakoso，央行传播部执行主任）	1
+N	词	prakoso	人名（Ramdan Denny Prakoso）	1
+N	词	fakhrul	人名（Fakhrul Fulvian，首席经济学家）	1
+N	词	fulvian	人名（Fakhrul Fulvian）	1
+N	词	purbaya	人名（Purbaya Yudhi Sadewa，财政部长）	1
+N	词	yudhi	人名（Purbaya Yudhi Sadewa）	1
+N	词	sadewa	人名（Purbaya Yudhi Sadewa）	1
+N	词	riefky	人名（Teuku Riefky，经济学家）	1
+N	词	q-to-q	环比（季度对季度）	2
+A	搭配	angkutan darat	陆路运输	1
+A	搭配	dengan kata lain	换句话说	1
+B	搭配	arus modal asing	外国资本流动	1
+B	搭配	bank sentral	中央银行	1
+B	搭配	kepala ekonom	首席经济学家	1
+B	搭配	konsumsi pemerintah	政府消费	2
+B	搭配	menteri keuangan	财政部长	1
+B	搭配	modal asing	外国资本	1
+B	搭配	paket stimulus	刺激方案	1
+B	搭配	pinjaman luar negeri	外国贷款	1
+B	搭配	utang luar negeri	外债	1
+B	搭配	produk domestik bruto	国内生产总值（GDP，印尼语缩写 PDB）	2
+B	搭配	jatuh tempo	到期	1
+B	搭配	direktur eksekutif	执行主任	1
+B	搭配	kebijakan moneter	货币政策	1
+B	搭配	kisaran sasaran	目标区间	1
+B	搭配	tahun dasar	基年	1
+B	搭配	pasar valuta asing	外汇市场	1
+B	搭配	setengah pengangguran	半失业（工作时间不足）	1
+B	搭配	stabilitas makroekonomi	宏观经济稳定	1
+B	搭配	ekspor neto	净出口	1
+B	搭配	deputi gubernur senior	高级副行长	1
+C	搭配	atas dasar harga berlaku	按现价计算	2
+C	搭配	atas dasar harga konstan	按不变价计算	2
+C	搭配	imbal hasil	收益率、回报	1
+C	搭配	insentif likuiditas makroprudensial	宏观审慎流动性激励	1
+C	搭配	kebijakan makroprudensial	宏观审慎政策	1
+C	搭配	ketahanan eksternal	外部韧性（抵御外部冲击的能力）	1
+C	搭配	sektor riil	实体经济	1
+C	搭配	stabilitas sistem keuangan	金融体系稳定	1
+C	搭配	pengadaan listrik dan gas	电力和燃气供应（业）	1
+C	搭配	penyediaan akomodasi dan makan minum	住宿和餐饮业	2
+C	搭配	pertambangan dan penggalian	采矿和采石业	1
+N	搭配	bali dan nusa tenggara	巴厘与努沙登加拉（地区）	2
+N	搭配	maluku dan papua	马鲁古与巴布亚（地区）	1
+N	搭配	departemen komunikasi	（央行）传播部	1
+N	搭配	kementerian koordinator bidang perekonomian	经济统筹部	1
+N	搭配	lpem feb ui	印尼大学经济与商业学院经济与社会研究所	1
+N	搭配	pertemuan tahunan bank indonesia	印尼央行年会	1
+N	搭配	sekuritas rupiah bank indonesia	印尼央行卢比证券（SRBI）	1
+N	搭配	trimegah sekuritas indonesia	Trimegah 证券公司	1
+N	搭配	timur tengah	中东	1
