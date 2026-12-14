@@ -122,10 +122,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-11-26",
   "added": "2026-12-07T16:55",
-  "summary": "通信和数字部表示，《国家人工智能路线图（2026–2029）》和《人工智能伦理指南》两项条例仍在等待总统签署；路线图将指导各行业发展 AI，并强调伦理、安全与包容。",
-  "summaryVi": "Bộ Truyền thông và Kỹ thuật số cho biết hai văn bản – Lộ trình AI quốc gia 2026–2029 và Hướng dẫn đạo đức AI – vẫn đang chờ Tổng thống ký; lộ trình sẽ định hướng phát triển AI cho các ngành, nhấn mạnh tính đạo đức, an toàn và bao trùm.",
-  "words": 117,
-  "keys": 11
+  "summary": "通信与数字部表示，《国家人工智能路线图》和《人工智能伦理指南》两项总统条例已完成跨部委讨论，目前在国务秘书部排队等待总统签署；路线图提出四个重点方向和十个优先领域，政府还计划以此为试点制定人工智能法。",
+  "summaryVi": "Bộ Truyền thông và Kỹ thuật số cho biết hai quy định của Tổng thống về Lộ trình AI quốc gia và Hướng dẫn đạo đức AI đã hoàn tất thảo luận liên bộ, hiện đang chờ Tổng thống ký tại Bộ Thư ký Nhà nước; lộ trình đề ra bốn trọng tâm và mười lĩnh vực ưu tiên, chính phủ còn dự định lấy đây làm bước thử để xây dựng luật AI.",
+  "words": 411,
+  "keys": 37
  },
  {
   "id": "ump-2027",
@@ -554,10 +554,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-09-07",
   "added": "2026-12-08T23:37",
-  "summary": "印尼太阳能协会称，全国太阳能发电装机从 2024 年的 0.9 吉瓦增至 2026 年年中的 1.5 吉瓦；能矿部数据显示上半年新能源在电力结构中占 17.3%，但太阳能只占 0.51%，距离总统提出的 100 吉瓦目标还很远。",
-  "summaryVi": "Hiệp hội Năng lượng Mặt trời Indonesia cho biết công suất điện mặt trời cả nước tăng từ 0,9 GW năm 2024 lên 1,5 GW giữa năm 2026; số liệu Bộ Năng lượng cho thấy năng lượng tái tạo chiếm 17,3% cơ cấu điện nửa đầu năm, nhưng điện mặt trời chỉ 0,51%, còn xa mục tiêu 100 GW mà Tổng thống đề ra.",
-  "words": 117,
-  "keys": 11
+  "summary": "印尼太阳能电站装机到 2026 年年中仅 1.5 吉瓦，在能源结构中的占比只有 0.51%；可再生能源占比为 17.3%，装机增长平缓。总统提出 100 吉瓦目标，政府还设定 2034 年可再生能源占比 30% 的目标，业界指出实现目标面临不少障碍。",
+  "summaryVi": "Công suất điện mặt trời lắp đặt ở Indonesia đến giữa năm 2026 chỉ đạt 1,5 GW, chiếm 0,51% cơ cấu năng lượng; tỷ trọng năng lượng tái tạo là 17,3% và công suất tăng chậm. Tổng thống đặt mục tiêu 100 GW, chính phủ cũng nhắm tới 30% năng lượng tái tạo vào năm 2034, trong khi giới doanh nghiệp chỉ ra nhiều trở ngại.",
+  "words": 402,
+  "keys": 36
  },
  {
   "id": "sinabung-2026",
@@ -794,10 +794,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-07-21",
   "added": "2026-12-08T23:37",
-  "summary": "通信与数字部 7 月 21 日公布 700 MHz 和 2.6 GHz 频段拍卖结果，Telkomsel、Indosat 和 XLSmart 中标；中标方须在第五年让 5G 覆盖至少 51% 的人口，并为 538 个村庄提供 4G 服务。",
-  "summaryVi": "Bộ Truyền thông và Kỹ thuật số ngày 21/7 công bố kết quả đấu giá băng tần 700 MHz và 2,6 GHz, Telkomsel, Indosat và XLSmart trúng thầu; bên thắng phải phủ sóng 5G tối thiểu 51% dân số vào năm thứ năm và cung cấp 4G cho 538 làng.",
-  "words": 120,
-  "keys": 11
+  "summary": "通信与数字部正式确定 700 MHz 和 2.6 GHz 频谱拍卖结果：Telkomsel、Indosat 和 XLSMART 三家都中标，Telkomsel 获得的频谱最多；中标者须在第五年让 5G 覆盖至少 51% 的人口，并在 538 个村改善 4G 服务。下一步将准备 900 MHz 频段。",
+  "summaryVi": "Bộ Truyền thông và Kỹ thuật số chính thức công bố kết quả đấu giá băng tần 700 MHz và 2,6 GHz: cả ba nhà mạng Telkomsel, Indosat và XLSMART đều trúng, Telkomsel nhận nhiều phổ tần nhất; bên trúng phải phủ 5G cho ít nhất 51% dân số vào năm thứ năm và cải thiện 4G ở 538 làng. Bước tiếp theo là chuẩn bị băng tần 900 MHz.",
+  "words": 403,
+  "keys": 36
  },
  {
   "id": "b50-biodiesel-2026",
@@ -1498,10 +1498,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-02-02",
   "added": "2026-12-07T16:55",
-  "summary": "印尼统计局公布 2025 年贸易顺差 410.5 亿美元，大于 2024 年；出口增长 6.15%，进口增长 2.83%；非油气顺差抵消了油气逆差，顺差已连续 68 个月。",
-  "summaryVi": "Cục Thống kê Indonesia công bố thặng dư thương mại năm 2025 đạt 41,05 tỷ USD, lớn hơn năm 2024; xuất khẩu tăng 6,15%, nhập khẩu tăng 2,83%; thặng dư phi dầu khí bù cho thâm hụt dầu khí, đã 68 tháng liên tiếp thặng dư.",
-  "words": 118,
-  "keys": 11
+  "summary": "统计局：2025 年印尼贸易顺差 410.5 亿美元，比 2024 年增加 97.2 亿美元；出口增长 6.15%，进口增长 2.83%，其中资本货物进口大增 20.06%；非油气顺差 607.5 亿美元，油气逆差 197 亿美元；制造业出口增长 14.47%，贸易顺差已连续 68 个月。",
+  "summaryVi": "Cục Thống kê: thặng dư thương mại năm 2025 của Indonesia đạt 41,05 tỷ USD, tăng 9,72 tỷ USD so với năm 2024; xuất khẩu tăng 6,15%, nhập khẩu tăng 2,83%, trong đó hàng tư liệu sản xuất tăng mạnh 20,06%; thặng dư phi dầu khí 60,75 tỷ USD, thâm hụt dầu khí 19,70 tỷ USD; xuất khẩu công nghiệp chế biến tăng 14,47%, cán cân thương mại thặng dư 68 tháng liên tiếp.",
+  "words": 416,
+  "keys": 37
  },
  {
   "id": "emas-antam-rekor",
