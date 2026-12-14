@@ -234,10 +234,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-11-05",
   "added": "2026-12-08T23:56",
-  "summary": "印尼统计局公布，2026 年人类发展指数（IPM）为 76.59，比上年提高 0.69 点，属“高”水平；预期寿命、预期受教育年限、平均受教育年限和人均实际支出都有所提高，但地区差距依然存在。",
-  "summaryVi": "Cục Thống kê Indonesia công bố chỉ số phát triển con người (IPM) năm 2026 là 76,59, tăng 0,69 điểm so với năm trước, thuộc mức \"cao\"; tuổi thọ, số năm đi học kỳ vọng, số năm đi học trung bình và chi tiêu thực bình quân đầu người đều tăng, nhưng chênh lệch giữa các vùng vẫn còn.",
-  "words": 115,
-  "keys": 10
+  "summary": "统计局：2026 年印尼人类发展指数为 76.59，比上一年提高 0.69 点，预期寿命、受教育年限和人均支出全部改善；雅加达最高（85.88），巴布亚山地省最低；巴厘、东加里曼丹升入“很高”等级。",
+  "summaryVi": "BPS: IPM của Indonesia năm 2026 đạt 76,59, tăng 0,69 điểm so với năm trước; tuổi thọ, số năm đi học và chi tiêu bình quân đều cải thiện; Jakarta cao nhất (85,88), Papua Pegunungan thấp nhất; Bali và Đông Kalimantan vào nhóm rất cao.",
+  "words": 408,
+  "keys": 37
  },
  {
   "id": "krl-oktober-2026",
@@ -394,10 +394,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-10-14",
   "added": "2026-12-08T23:44",
-  "summary": "人力部统计，2026 年 1–9 月通过失业保障系统登记被裁员的工人有 63,789 人，西爪哇最多；出口导向的纺织、服装和制鞋业受国际需求下滑冲击最大，上游纺织品产量上半年下降约 5%。",
-  "summaryVi": "Bộ Nhân lực thống kê từ tháng 1 đến tháng 9/2026 có 63.789 lao động đăng ký bị sa thải qua hệ thống bảo hiểm mất việc, nhiều nhất ở Tây Java; ngành dệt, may và giày dép hướng xuất khẩu chịu tác động nặng nhất do nhu cầu quốc tế giảm, sản lượng dệt thượng nguồn nửa đầu năm giảm khoảng 5%.",
-  "words": 109,
-  "keys": 10
+  "summary": "人力部：2026 年 1–9 月共 63,789 名工人通过失业保障系统报告被解雇，西爪哇最多（13,044 人），6 月最多（10,086 人）；总统顾问 Said Iqbal 认为出口需求下降和生产成本上升是纺织、服装、制鞋企业倒闭的主因，而不是最低工资。",
+  "summaryVi": "Bộ Nhân lực: tháng 1–9/2026 có 63.789 người lao động báo cáo bị PHK qua hệ thống JKP, nhiều nhất ở Tây Java (13.044 người) và vào tháng 6 (10.086 người); cố vấn Tổng thống Said Iqbal cho rằng nhu cầu xuất khẩu giảm và chi phí sản xuất tăng, chứ không phải lương tối thiểu, là nguyên nhân chính khiến doanh nghiệp dệt, may, giày dép đóng cửa.",
+  "words": 405,
+  "keys": 36
  },
  {
   "id": "motogp-mandalika-2026",
@@ -474,10 +474,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-10-01",
   "added": "2026-12-08T23:47",
-  "summary": "印尼统计局称，2026 年 9 月全国农民交换比价（NTP）升至 131.11，环比上升 1.49%，创历史新高；农民所得价格指数涨幅高于所付价格指数，所有农业子行业的 NTP 都上升。",
-  "summaryVi": "Cục Thống kê Indonesia cho biết chỉ số trao đổi của nông dân (NTP) cả nước tháng 9/2026 tăng lên 131,11, tăng 1,49% so với tháng trước, cao kỷ lục; chỉ số giá nông dân nhận được tăng nhanh hơn chỉ số giá nông dân phải trả, NTP của mọi phân ngành nông nghiệp đều tăng.",
-  "words": 113,
-  "keys": 10
+  "summary": "统计局：2026 年 9 月农民交换比价创纪录，达 131.11，环比上涨 1.49%；所有子行业都上涨，园艺涨幅最大（4.04%）；1–9 月累计 127.03，同比提高 3.44%；碾米厂优质米每公斤 15,185 印尼盾，同比上涨 10.52%。",
+  "summaryVi": "BPS: NTP tháng 9/2026 lập kỷ lục 131,11, tăng 1,49% so với tháng trước; mọi phân ngành đều tăng, rau quả tăng mạnh nhất (4,04%); lũy kế tháng 1–9 đạt 127,03, tăng 3,44%; gạo cao cấp tại nhà máy xay xát 15.185 rupiah/kg, tăng 10,52% so với cùng kỳ.",
+  "words": 414,
+  "keys": 37
  },
  {
   "id": "qris-antarnegara-2026",
@@ -778,10 +778,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-07-30",
   "added": "2026-12-08T23:50",
-  "summary": "印尼气象局预测，2026 年旱季高峰主要在 8 月（占陆地面积 48.84%）和 9 月（25.41%），厄尔尼诺将持续到 2027 年初，使旱季比往年更干，干旱、缺水和森林火灾风险上升。",
-  "summaryVi": "Cơ quan Khí tượng Indonesia dự báo đỉnh mùa khô năm 2026 chủ yếu vào tháng 8 (48,84% diện tích đất liền) và tháng 9 (25,41%), El Nino kéo dài đến đầu năm 2027 khiến mùa khô khô hạn hơn mọi năm, nguy cơ hạn hán, thiếu nước và cháy rừng tăng.",
-  "words": 118,
-  "keys": 11
+  "summary": "气象局：2026 年旱季高峰在 8–9 月，分别覆盖 48.84% 和 25.41% 的陆地面积；厄尔尼诺已属强级并持续到 2027 年初，7 月底已出现 4900 个热点；建议调整播种、节约用水、不要烧地。",
+  "summaryVi": "BMKG: cao điểm mùa khô năm 2026 rơi vào tháng 8–9, lần lượt chiếm 48,84% và 25,41% diện tích đất liền; El Nino đã ở mức mạnh và kéo dài đến đầu năm 2027, cuối tháng 7 đã có 4.900 điểm nóng; khuyến nghị điều chỉnh lịch gieo trồng, tiết kiệm nước, không đốt đất.",
+  "words": 407,
+  "keys": 37
  },
  {
   "id": "lelang-5g-2026",
