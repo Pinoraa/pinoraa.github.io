@@ -4234,3 +4234,87 @@ A	词	terlambat	迟到、逾期	1
 A	词	datanya	那些数据	1
 A	词	nilainya	其数额、其价值	1
 A	词	separuhnya	其中一半	1
+C	搭配	per kapita	人均	1
+B	搭配	jasa perusahaan	商务服务	1
+A	搭配	makin banyak	越来越多	1
+B	词	berbanding	相比、比	1
+A	词	bersama-sama	一起、共同	1
+N	词	covid	新冠（Covid-19）	1
+B	词	pandemi	大流行、疫情	1
+A	词	pendapatan	收入	1
+B	词	pergudangan	仓储	1
+B	搭配	turun tipis	小幅下降	1
+B	搭配	emas perhiasan	黄金首饰	1
+A	搭配	tiket pesawat	机票	1
+A	搭配	awal tahun	年初	2
+A	搭配	minyak goreng	食用油	1
+C	搭配	inflasi tahunan	同比通胀	1
+C	搭配	penyumbang inflasi terbesar	通胀的最大推手	1
+B	搭配	harga emas dunia	国际金价	1
+N	词	aceh	亚齐（省名，在苏门答腊北端）	1
+A	词	bensin	汽油	1
+A	词	ikan	鱼	1
+N	词	kediri	谏义里（东爪哇地名）	1
+A	词	mahal	贵的	2
+B	词	pasokannya	其供应	1
+B	词	permintaannya	其需求	1
+B	词	peternak	养殖户	1
+N	词	situbondo	诗都文罗（东爪哇地名）	1
+B	搭配	menyusut tajam	大幅缩小	1
+B	搭配	nilai ekspor	出口额	1
+B	搭配	nilai impor	进口额	1
+B	搭配	minyak mentah	原油	1
+C	搭配	hasil minyak	成品油	1
+A	搭配	pada saat yang sama	与此同时	1
+B	搭配	batu bara	煤炭	1
+A	词	akibatnya	结果、因此	2
+A	词	berarti	意味着、表示	3
+N	词	brasil	巴西	1
+B	词	diimpor	被进口	1
+N	词	filipina	菲律宾	1
+N	词	kazakhstan	哈萨克斯坦	1
+B	词	lemak	脂肪、油脂	1
+B	词	nabati	植物的	1
+N	词	nigeria	尼日利亚	1
+B	词	selisih	差额、差距	2
+B	词	surplusnya	其顺差	1
+A	词	untungnya	幸好	1
+B	搭配	pesanan baru	新订单	1
+A	搭配	percaya diri	有信心、自信	1
+B	搭配	barang jadi	成品	1
+A	搭配	kabar baiknya	好消息是	1
+B	搭配	daya saing	竞争力	1
+A	搭配	cepat puas	过早自满	1
+B	搭配	di bawah tekanan	承受压力	1
+N	词	bhatti	人名（Usamah Bhatti）	1
+A	词	membeli	买	2
+B	词	perindustrian	工业（Kementerian Perindustrian 工业部）	1
+B	词	produk-produk	各种产品（复数）	1
+N	词	sarmuji	人名（Muhammad Sarmuji，工业部长）	1
+N	词	usamah	人名（Usamah Bhatti，标普全球经济学家）	1
+B	搭配	mencetak sejarah	创造历史	1
+C	搭配	zona hijau	“绿色区域”（价格上涨）	1
+B	搭配	investor asing	外国投资者	1
+C	搭配	sekretaris perusahaan	公司秘书	1
+B	搭配	stabilitas ekonomi	经济稳定	1
+B	搭配	kepercayaan investor	投资者信心	1
+C	搭配	titik terlemahnya	其最低点	1
+C	搭配	ketegangan geopolitik	地缘政治紧张局势	1
+B	词	analis	分析师	1
+N	词	antm	股票代码（Aneka Tambang，安塔姆）	1
+N	词	barito	公司名（Barito Renewables Energy，可再生能源公司）	1
+N	词	bren	股票代码（Barito Renewables Energy）	1
+N	词	energy	英语：能源（公司名的一部分）	1
+A	词	istilah	说法、术语	1
+N	词	kautsar	人名（Kautsar Primadi Nurahmad，印尼证交所公司秘书）	1
+B	词	menggambarkan	描绘、反映	1
+N	词	nckl	股票代码（Trimegah Bangun Persada）	1
+N	词	nurahmad	人名（Kautsar Primadi Nurahmad）	1
+N	词	persada	公司名（Trimegah Bangun Persada）的一部分	1
+N	词	primadi	人名（Kautsar Primadi Nurahmad）	1
+N	词	renewables	英语：可再生能源（公司名的一部分）	1
+B	词	saham-saham	各股票（复数）	1
+B	词	sahamnya	其股票	1
+B	词	transaksinya	其交易	1
+N	词	trimegah	公司名（Trimegah Bangun Persada，镍矿公司）	1
+B	词	kondisinya	其状况	1

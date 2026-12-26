@@ -74,10 +74,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-12-01",
   "added": "2026-12-08T23:34",
-  "summary": "2026 年 11 月印尼消费者价格指数环比下降 0.04%，主要因鸡肉、鸡蛋、辣椒降价；同比通胀为 3.01%，高于去年同期，食品饮料烟草是最大推手，北苏拉威西通胀最高。",
-  "summaryVi": "Tháng 11/2026, chỉ số giá tiêu dùng của Indonesia giảm 0,04% so với tháng trước, chủ yếu do giá thịt gà, trứng và ớt giảm; lạm phát so với cùng kỳ là 3,01%, cao hơn năm trước, nhóm thực phẩm – đồ uống – thuốc lá đóng góp nhiều nhất, Bắc Sulawesi có lạm phát cao nhất.",
-  "words": 119,
-  "keys": 11
+  "summary": "2026 年 11 月印尼物价环比下降 0.04%，主要因鸡肉、鸡蛋、小米辣和黄金首饰降价，机票则涨价；同比通胀为 3.01%，低于 10 月但高于去年同期，食品饮料烟草是最大推手，北苏拉威西最高（7.47%），雅加达最低（2.26%）。",
+  "summaryVi": "Tháng 11/2026, giá tiêu dùng Indonesia giảm 0,04% so với tháng trước, chủ yếu do thịt gà, trứng, ớt hiểm và vàng trang sức giảm giá, còn vé máy bay tăng; lạm phát theo năm 3,01%, thấp hơn tháng 10 nhưng cao hơn cùng kỳ; cao nhất ở Bắc Sulawesi (7,47%), thấp nhất ở Jakarta (2,26%).",
+  "words": 271,
+  "keys": 24
  },
  {
   "id": "bbm-desember-2026",
@@ -282,10 +282,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-11-02",
   "added": "2026-12-07T16:55",
-  "summary": "标普全球公布，2026 年 10 月印尼制造业 PMI 升至 2024 年 3 月以来最高，新出口订单增速创 2011 年有数据以来最快；但用工增长有限，生产成本上升。",
-  "summaryVi": "S&P Global công bố PMI sản xuất của Indonesia tháng 10/2026 tăng lên mức cao nhất kể từ tháng 3/2024, đơn hàng xuất khẩu mới tăng nhanh nhất kể từ khi có dữ liệu năm 2011; tuy nhiên tuyển dụng tăng ít và chi phí sản xuất tăng.",
-  "words": 107,
-  "keys": 10
+  "summary": "标普全球公布，2026 年 10 月印尼制造业 PMI 升至 54.0，为 2024 年 3 月以来最高；新订单增速五年来最快，新出口订单增速创 2011 年调查开始以来最快；但用工只略有增加，成本和售价都在上涨。",
+  "summaryVi": "S&P Global: PMI ngành chế tạo Indonesia tháng 10/2026 tăng lên 54,0, cao nhất kể từ tháng 3/2024; đơn hàng mới tăng nhanh nhất trong năm năm, đơn hàng xuất khẩu mới tăng nhanh nhất từ khi khảo sát bắt đầu năm 2011; nhưng lao động chỉ tăng nhẹ, chi phí và giá bán đều tăng.",
+  "words": 281,
+  "keys": 25
  },
  {
   "id": "bali-wisman-2026",
@@ -1098,10 +1098,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-06-02",
   "added": "2026-12-08T23:50",
-  "summary": "印尼统计局公布，2026 年 4 月贸易顺差仅 8910 万美元，为六年来最低；出口 253 亿美元，进口 252.1 亿美元，进口增速快于出口。不过印尼已连续 72 个月保持顺差，1–4 月累计顺差 56.4 亿美元。",
-  "summaryVi": "Cục Thống kê Indonesia công bố thặng dư thương mại tháng 4/2026 chỉ 89,1 triệu USD, thấp nhất trong sáu năm; xuất khẩu 25,30 tỷ USD, nhập khẩu 25,21 tỷ USD, nhập khẩu tăng nhanh hơn xuất khẩu. Tuy vậy Indonesia đã duy trì thặng dư 72 tháng liên tiếp, lũy kế tháng 1–4 thặng dư 5,64 tỷ USD.",
-  "words": 124,
-  "keys": 11
+  "summary": "2026 年 4 月印尼贸易顺差仅 8910 万美元，为六年来最低；进口增长 22.49%，其中油气进口激增 82.52%，出口增长 21.98%；印尼仍连续 72 个月保持顺差，但 1–4 月累计顺差 56.4 亿美元，约为去年同期的一半。",
+  "summaryVi": "Tháng 4/2026, thặng dư thương mại Indonesia chỉ còn 89,1 triệu USD, thấp nhất trong sáu năm; nhập khẩu tăng 22,49%, riêng dầu khí tăng vọt 82,52%, xuất khẩu tăng 21,98%; Indonesia vẫn thặng dư 72 tháng liên tiếp nhưng lũy kế 4 tháng chỉ đạt 5,64 tỷ USD, khoảng một nửa cùng kỳ.",
+  "words": 268,
+  "keys": 24
  },
  {
   "id": "java-jazz-2026",
@@ -1482,10 +1482,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-02-05",
   "added": "2026-12-07T16:55",
-  "summary": "印尼统计局公布，2025 年全年经济增长 5.11%，高于 2024 年；第四季度增速 5.39%，加工制造业是最大的增长来源，居民消费仍是主要支撑。",
-  "summaryVi": "Cục Thống kê Indonesia công bố kinh tế cả năm 2025 tăng 5,11%, cao hơn năm 2024; quý IV tăng 5,39%, công nghiệp chế biến là nguồn tăng trưởng lớn nhất, tiêu dùng hộ gia đình vẫn là trụ cột chính.",
-  "words": 114,
-  "keys": 10
+  "summary": "印尼统计局：2025 年全年经济增长 5.11%，高于 2024 年；第四季度增长 5.39%；人均国内生产总值 8370 万印尼盾，首次超过 5000 美元；居民消费仍是主要支柱，出口增长最快，只有采矿业下降。",
+  "summaryVi": "BPS: kinh tế Indonesia tăng 5,11% trong năm 2025, cao hơn năm 2024; quý IV tăng 5,39%; PDB bình quân đầu người 83,7 triệu rupiah, lần đầu vượt 5.000 đô la Mỹ; tiêu dùng hộ gia đình vẫn là trụ cột, xuất khẩu tăng nhanh nhất, chỉ ngành khai khoáng giảm.",
+  "words": 259,
+  "keys": 23
  },
  {
   "id": "neraca-dagang-2025",
@@ -1578,10 +1578,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-01-14",
   "added": "2026-12-07T16:55",
-  "summary": "2026 年 1 月 14 日，印尼雅加达综合指数（IHSG）收涨 0.94%，报 9,032.58 点，首次收于 9000 点上方，创历史新高；与此同时印尼盾却持续走弱。",
-  "summaryVi": "Ngày 14/1/2026, chỉ số tổng hợp IHSG của Indonesia đóng cửa tăng 0,94% lên 9.032,58 điểm, lần đầu tiên đóng cửa trên mốc 9.000 và lập kỷ lục mới; cùng lúc đó đồng rupiah lại tiếp tục suy yếu.",
-  "words": 94,
-  "keys": 8
+  "summary": "2026 年 1 月 14 日，雅加达综合指数（IHSG）收涨 0.94%，报 9,032.58 点，首次收于 9000 点上方；2025 年全年该指数上涨 22.10%。与此同时，印尼盾连跌八天后才小幅回升，仍接近历史最低点。",
+  "summaryVi": "Ngày 14/1/2026, chỉ số IHSG tăng 0,94%, đóng cửa ở 9.032,58, lần đầu trên mức 9.000; cả năm 2025 chỉ số tăng 22,10%. Trong khi đó, đồng rupiah chỉ nhích lên sau tám ngày giảm liên tiếp và vẫn gần mức thấp nhất lịch sử.",
+  "words": 257,
+  "keys": 23
  },
  {
   "id": "mobil-2025",
