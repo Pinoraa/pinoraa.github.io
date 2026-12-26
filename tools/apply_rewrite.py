@@ -3,7 +3,7 @@
   python3 tools/apply_rewrite.py rewrite.json [more.json ...]
 
 JSON fields (only "id" and "paras" are required):
-  id, paras: [{id, zh, vi}], title, titleZh, titleVi, summary, summaryVi, srcNote, srcNoteVi,
+  id, paras: [{id, zh, vi}], title, titleZh, titleVi, summary, summaryVi, srcNote, srcNoteVi, date,
   dict: {word: [zh, root, affix, 0, vi, affix_vi]}   new or corrected glosses
   phrases_add: [[text, zh, 0, vi]], phrases_drop: [text, ...]
 Own glosses and phrases that no longer occur in the title or text are removed, and the
@@ -14,12 +14,12 @@ import sys
 
 from sitelib import CATALOG_JS, load_article, load_js, render_tokens, save_article
 
-SYNC = ('title', 'titleZh', 'titleVi', 'summary', 'summaryVi')
+SYNC = ('title', 'titleZh', 'titleVi', 'summary', 'summaryVi', 'date')
 
 
 def apply(spec):
     a = load_article(spec['id'])
-    for f in ('title', 'titleZh', 'titleVi', 'summary', 'summaryVi', 'srcNote', 'srcNoteVi'):
+    for f in ('title', 'titleZh', 'titleVi', 'summary', 'summaryVi', 'srcNote', 'srcNoteVi', 'date'):
         if f in spec:
             a[f] = spec[f]
     a['paras'] = [{'id': p['id'], 'zh': p['zh'], 'vi': p['vi']} for p in spec['paras']]

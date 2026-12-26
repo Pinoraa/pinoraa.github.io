@@ -200,12 +200,12 @@ window.CATALOG=[
   "topicVi": "Tài chính · Cho vay trực tuyến",
   "cat": "fin",
   "level": "高级",
-  "date": "2026-11-05",
+  "date": "2026-11-16",
   "added": "2026-12-08T23:44",
-  "summary": "金融服务管理局称，截至 2026 年 9 月网络借贷余额为 106.48 万亿盾，同比增长 17.02%，但逾期 90 天以上的坏账率（TWP90）升至 5.36%，超过 5% 的安全线；19–34 岁借款人在坏账中占比最大。",
-  "summaryVi": "Cơ quan Dịch vụ Tài chính cho biết đến tháng 9/2026 dư nợ cho vay trực tuyến là 106.480 tỷ rupiah, tăng 17,02% so với cùng kỳ, nhưng tỷ lệ nợ quá hạn trên 90 ngày (TWP90) tăng lên 5,36%, vượt ngưỡng an toàn 5%; người vay 19–34 tuổi chiếm tỷ trọng lớn nhất trong nợ xấu.",
-  "words": 101,
-  "keys": 9
+  "summary": "金融服务管理局称，截至 2026 年 9 月网络借贷余额为 106.48 万亿盾，同比增长 17.02%，但逾期 90 天以上的违约率（TWP90）升至 5.36%，超过 5% 的安全线；19–34 岁借款人占个人坏账的 50.69%，8 月有 16 家平台超标。",
+  "summaryVi": "OJK cho biết đến tháng 9/2026 dư nợ cho vay trực tuyến là 106.480 tỷ rupiah, tăng 17,02% so với cùng kỳ, nhưng tỷ lệ nợ quá hạn trên 90 ngày (TWP90) tăng lên 5,36%, vượt ngưỡng an toàn 5%; người vay 19–34 tuổi chiếm 50,69% nợ xấu cá nhân, tháng 8 có 16 nền tảng vượt mức.",
+  "words": 401,
+  "keys": 36
  },
  {
   "id": "pengangguran-agustus-2026",
@@ -568,12 +568,12 @@ window.CATALOG=[
   "topicVi": "Thiên tai · Núi lửa",
   "cat": "env",
   "level": "高级",
-  "date": "2026-08-31",
+  "date": "2026-09-01",
   "added": "2026-12-08T23:34",
-  "summary": "北苏门答腊卡罗县的锡纳朋火山 8 月 31 日中午喷发，火山灰柱高约 3500 米，火山和地质灾害减灾中心随即把警戒级别从二级“警惕”升至三级“戒备”，615 名村民撤离，3 公里内禁止活动。",
-  "summaryVi": "Núi lửa Sinabung ở huyện Karo, Bắc Sumatra phun trào trưa 31/8, cột tro cao khoảng 3.500 m; Trung tâm Núi lửa và Giảm nhẹ Thiên tai Địa chất lập tức nâng cảnh báo từ cấp II lên cấp III, 615 người dân sơ tán, cấm hoạt động trong bán kính 3 km.",
-  "words": 113,
-  "keys": 10
+  "summary": "北苏门答腊卡罗县的锡纳朋火山 8 月 31 日上午 10:17 喷发，火山灰柱高约 3500 米，警戒级别当天 12:30 从二级升至三级；峰顶 3 公里、南—东南方向 6 公里内禁止活动，截至 9 月 1 日有 615 名村民撤离，瓜拉纳穆机场航班受影响。",
+  "summaryVi": "Núi lửa Sinabung ở huyện Karo, Bắc Sumatra phun trào lúc 10 giờ 17 sáng 31/8, cột tro cao khoảng 3.500 m; cảnh báo được nâng từ cấp II lên cấp III lúc 12 giờ 30 cùng ngày; cấm hoạt động trong bán kính 3 km và 6 km về hướng nam - đông nam; đến 1/9 có 615 người dân sơ tán, các chuyến bay tại sân bay Kualanamu bị ảnh hưởng.",
+  "words": 404,
+  "keys": 36
  },
  {
   "id": "labuan-bajo-2026",
@@ -1162,10 +1162,10 @@ window.CATALOG=[
   "level": "高级",
   "date": "2026-05-23",
   "added": "2026-12-08T23:47",
-  "summary": "万隆 Persib 在联赛最后一轮 0:0 战平 Persijap，以 79 分与婆罗洲队同分，凭相互交锋成绩优势夺冠，成为印尼现代联赛史上首支实现三连冠的球队。",
-  "summaryVi": "Persib Bandung hòa Persijap 0-0 ở vòng cuối, bằng 79 điểm với Borneo FC nhưng vô địch nhờ hơn về thành tích đối đầu, trở thành đội đầu tiên trong lịch sử giải vô địch hiện đại Indonesia ba lần liên tiếp đăng quang.",
-  "words": 118,
-  "keys": 11
+  "summary": "万隆 Persib 在联赛最后一轮 0:0 战平 Persijap，与 7:1 大胜的婆罗洲队同积 79 分，凭相互交锋成绩（3:1、1:1）占优夺冠，成为印尼现代联赛史上首支三连冠的球队；PSBS Biak、Semen Padang 和 Persis Solo 降级。",
+  "summaryVi": "Persib Bandung hòa Persijap 0-0 ở vòng cuối, cùng 79 điểm với Borneo FC (thắng 7-1) nhưng vô địch nhờ hơn về đối đầu (3-1, 1-1), trở thành đội đầu tiên ba lần liên tiếp vô địch trong lịch sử giải hiện đại Indonesia; PSBS Biak, Semen Padang và Persis Solo xuống hạng.",
+  "words": 404,
+  "keys": 36
  },
  {
   "id": "bi-rate-mei-2026",
