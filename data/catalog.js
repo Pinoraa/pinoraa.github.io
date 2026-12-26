@@ -138,10 +138,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-11-24",
   "added": "2026-12-07T16:55",
-  "summary": "各省在 2026 年 11 月 21 日截止日前后公布 2027 年省最低工资：雅加达涨 7.1% 至 6,136,941 印尼盾，全国最高；巴厘涨幅最大，达 42.15%；新标准 2027 年 1 月 1 日起实施。",
-  "summaryVi": "Các tỉnh công bố lương tối thiểu cấp tỉnh (UMP) 2027 quanh hạn chót 21/11/2026: Jakarta tăng 7,1% lên 6.136.941 rupiah, cao nhất cả nước; Bali tăng mạnh nhất, 42,15%; mức mới áp dụng từ 1/1/2027.",
-  "words": 110,
-  "keys": 10
+  "summary": "截至 2026 年 11 月 24 日，33 个省公布了 2027 年最低工资：雅加达涨 7.1% 至 6,136,941 盾，全国最高；东努沙登加拉最低（2,602,441 盾）；巴厘涨幅最大（42.15%），西爪哇涨 29.44%；2027 年 1 月 1 日起生效。",
+  "summaryVi": "Đến 24/11/2026, 33 tỉnh đã công bố lương tối thiểu 2027: Jakarta tăng 7,1% lên 6.136.941 rupiah, cao nhất cả nước; Đông Nusa Tenggara thấp nhất (2.602.441 rupiah); Bali tăng mạnh nhất (42,15%), Tây Java tăng 29,44%; có hiệu lực từ 1/1/2027.",
+  "words": 262,
+  "keys": 23
  },
  {
   "id": "mrt-2026",
@@ -218,10 +218,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-11-05",
   "added": "2026-12-08T23:34",
-  "summary": "印尼统计局公布，2026 年 8 月公开失业率为 4.75%，低于上年同期的 4.85%，失业人数 738 万；但就业改善主要来自非正规部门，半失业率上升，三分之一劳动者只有小学及以下学历。",
-  "summaryVi": "Cục Thống kê Indonesia công bố tỷ lệ thất nghiệp mở tháng 8/2026 là 4,75%, thấp hơn mức 4,85% cùng kỳ năm trước, với 7,38 triệu người thất nghiệp; nhưng cải thiện chủ yếu đến từ khu vực phi chính thức, tỷ lệ thiếu việc làm tăng, một phần ba lao động chỉ học hết tiểu học trở xuống.",
-  "words": 104,
-  "keys": 9
+  "summary": "印尼统计局：2026 年 8 月失业人数 738 万，公开失业率 4.75%，低于上年同期的 4.85%；但非正规就业占 57.93%，半失业率升至 8.68%，三分之一劳动者只有小学及以下学历。",
+  "summaryVi": "BPS: tháng 8/2026 có 7,38 triệu người thất nghiệp, tỷ lệ thất nghiệp mở 4,75%, thấp hơn mức 4,85% cùng kỳ; nhưng lao động phi chính thức chiếm 57,93%, tỷ lệ thiếu việc làm tăng lên 8,68%, một phần ba người lao động chỉ có trình độ tiểu học trở xuống.",
+  "words": 268,
+  "keys": 24
  },
  {
   "id": "ipm-2026",
@@ -698,10 +698,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-08-05",
   "added": "2026-12-08T23:47",
-  "summary": "印尼统计局公布，2026 年 3 月贫困人口为 2293 万，比 2025 年 9 月减少 43 万；贫困率降至 8.07%，城市 6.34%、农村 10.67%。贫困线升至每人每月 669,235 盾，但支出不平等程度有所上升。",
-  "summaryVi": "Cục Thống kê Indonesia công bố tháng 3/2026 có 22,93 triệu người nghèo, giảm 430.000 so với tháng 9/2025; tỷ lệ nghèo giảm còn 8,07%, thành thị 6,34%, nông thôn 10,67%. Chuẩn nghèo tăng lên 669.235 rupiah/người/tháng, nhưng mức bất bình đẳng chi tiêu tăng.",
-  "words": 107,
-  "keys": 10
+  "summary": "印尼统计局：2026 年 3 月贫困人口 2293 万，比 2025 年 9 月减少 43 万，贫困率降至 8.07%；农村（10.67%）仍高于城市（6.34%）；贫困线为每人每月 669,235 盾，约合每户 309 万盾；支出不平等程度有所上升。",
+  "summaryVi": "BPS: tháng 3/2026 có 22,93 triệu người nghèo, giảm 430 nghìn so với tháng 9/2025, tỷ lệ nghèo còn 8,07%; nông thôn (10,67%) vẫn cao hơn thành thị (6,34%); chuẩn nghèo là 669.235 rupiah/người/tháng, khoảng 3,09 triệu rupiah/hộ; bất bình đẳng chi tiêu tăng.",
+  "words": 275,
+  "keys": 25
  },
  {
   "id": "ekonomi-q2-2026",
@@ -1386,10 +1386,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-03-03",
   "added": "2026-12-07T16:55",
-  "summary": "印尼人力部发布通知：私企员工的宗教节日津贴（THR）最迟须在开斋节前 7 天全额发放，不得分期；工作满 12 个月的员工可领一个月工资。",
-  "summaryVi": "Bộ Nhân lực Indonesia ra thông tư: tiền thưởng lễ tôn giáo (THR) cho lao động doanh nghiệp tư nhân phải trả đủ chậm nhất 7 ngày trước lễ Idul Fitri, không được trả góp; người làm đủ 12 tháng được một tháng lương.",
-  "words": 118,
-  "keys": 11
+  "summary": "印尼人力部通知：私企员工的宗教节日津贴（THR）最迟须在开斋节前 7 天全额发放，不得分期；工作满一个月即可领取，满 12 个月领一个月工资，不满的按比例计算；逾期发放罚款 5%，可向投诉站举报。",
+  "summaryVi": "Bộ Nhân lực Indonesia: THR của lao động khu vực tư nhân phải trả đủ chậm nhất 7 ngày trước Lebaran, không được trả góp; làm việc từ một tháng là được nhận, đủ 12 tháng nhận một tháng lương, chưa đủ thì tính theo tỷ lệ; trả chậm bị phạt 5%, có thể báo cho trạm khiếu nại.",
+  "words": 262,
+  "keys": 24
  },
  {
   "id": "gerhana-bulan-2026",
@@ -1562,10 +1562,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-01-20",
   "added": "2026-12-07T15:57",
-  "summary": "免费营养餐计划实施一年，惠及 5550 万人，供餐厨房从 190 个增至 1.9 万多个；2026 年目标是覆盖 8290 万人。",
-  "summaryVi": "Sau một năm, chương trình Bữa ăn dinh dưỡng miễn phí đã đến với 55,5 triệu người thụ hưởng, số bếp ăn tăng từ 190 lên hơn 19.000; mục tiêu năm 2026 là 82,9 triệu người.",
-  "words": 123,
-  "keys": 11
+  "summary": "免费营养餐计划实施一年，惠及 5550 万人，发放约 37 亿份餐食，供餐厨房从 190 个增至 1.9 万多个，花费 55.2 万亿盾；2026 年目标是覆盖 8290 万人，并做到食品安全零事故。",
+  "summaryVi": "Sau một năm, chương trình Bữa ăn dinh dưỡng miễn phí đến với 55,5 triệu người, phát khoảng 3,7 tỷ suất ăn, số bếp tăng từ 190 lên hơn 19 nghìn, chi 55.200 tỷ rupiah; mục tiêu năm 2026 là 82,9 triệu người và không xảy ra sự cố an toàn thực phẩm.",
+  "words": 265,
+  "keys": 24
  },
  {
   "id": "ihsg-9000",
