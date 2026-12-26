@@ -680,12 +680,12 @@ window.CATALOG=[
   "topicVi": "Văn hóa · Lễ hội dân tộc",
   "cat": "culture",
   "level": "中级",
-  "date": "2026-08-07",
+  "date": "2026-08-11",
   "added": "2026-12-08T23:56",
-  "summary": "第 34 届巴列姆谷文化节 8 月 7 日至 8 日在山地巴布亚省查亚威查亚县举行，展示胡布拉族的集体舞、传统游戏、赛猪和“烧石”烹饪等习俗，免费向公众开放；旅游部将其列入 2026 年十大国家精品活动。",
-  "summaryVi": "Lễ hội Văn hóa Thung lũng Baliem lần thứ 34 diễn ra từ 7 đến 8/8 tại huyện Jayawijaya, tỉnh Papua Pegunungan, giới thiệu múa tập thể, trò chơi truyền thống, đua lợn và tục nấu ăn \"bakar batu\" của người Hubula, mở cửa miễn phí; Bộ Du lịch xếp vào top 10 sự kiện trọng điểm quốc gia năm 2026.",
-  "words": 123,
-  "keys": 11
+  "summary": "第 34 届巴列姆谷文化节 2026 年 8 月 7 日在山地巴布亚开幕，展示胡布拉族的舞蹈、猪赛跑和“烧石”传统，并设咖啡节和 noken 时装秀。第二天附近发生枪击、两人受伤，活动一度暂停，10 日恢复举行文化嘉年华。",
+  "summaryVi": "Lễ hội Văn hóa Thung lũng Baliem lần thứ 34 khai mạc ngày 7/8/2026 tại Papua Pegunungan, giới thiệu điệu múa, đua lợn và tục nướng đá của người Hubula, cùng lễ hội cà phê và trình diễn noken. Ngày thứ hai có vụ nổ súng gần đó làm hai người bị thương, sự kiện tạm dừng và nối lại bằng lễ hội đường phố ngày 10/8.",
+  "words": 257,
+  "keys": 23
  },
  {
   "id": "kemiskinan-maret-2026",
@@ -929,19 +929,19 @@ window.CATALOG=[
  },
  {
   "id": "stok-beras-2026",
-  "title": "Stok Beras Bulog Tembus 5,18 Juta Ton, Tertinggi Sepanjang Sejarah",
-  "titleZh": "国家粮食局大米库存突破 518 万吨，创历史新高",
-  "titleVi": "Tồn kho gạo của Bulog vượt 5,18 triệu tấn, cao nhất lịch sử",
+  "title": "Stok Beras Bulog Tembus 5,18 Juta Ton, tetapi Harga Masih Naik",
+  "titleZh": "国家粮食局大米库存突破 518 万吨，米价却仍在上涨",
+  "titleVi": "Tồn kho gạo của Bulog vượt 5,18 triệu tấn nhưng giá vẫn tăng",
   "topic": "粮食 · 大米库存",
   "topicVi": "Lương thực · Tồn kho gạo",
   "cat": "agri",
   "level": "中级",
   "date": "2026-07-03",
   "added": "2026-12-07T16:55",
-  "summary": "国家粮食物流局（Bulog）大米库存截至 2026 年 7 月 2 日达 518 万吨，创历史纪录；但同期中等大米零售价仍在上涨，6 月第三周全国均价为每公斤 14,402 印尼盾。",
-  "summaryVi": "Tồn kho gạo do Bulog quản lý tính đến 2/7/2026 đạt 5,18 triệu tấn, kỷ lục lịch sử; nhưng giá bán lẻ gạo loại trung bình vẫn tăng, trung bình cả nước tuần thứ ba tháng 6 là 14.402 rupiah/kg.",
-  "words": 114,
-  "keys": 10
+  "summary": "截至 2026 年 7 月 2 日，国家粮食局大米库存 518 万吨，处于历史高位，今年已收购 326 万吨；但中等大米均价仍涨到每公斤 14,402 盾，原因之一是稻谷价格高于政府收购价。国会方面提醒加快投放，避免存放过久。",
+  "summaryVi": "Đến ngày 2/7/2026, Bulog dự trữ 5,18 triệu tấn gạo, ở mức cao kỷ lục, năm nay đã thu mua 3,26 triệu tấn; nhưng giá gạo hạng trung vẫn tăng lên 14.402 rupiah/kg, một phần do giá thóc cao hơn giá thu mua của chính phủ. Quốc hội nhắc cần đẩy nhanh phân phối, tránh lưu kho quá lâu.",
+  "words": 252,
+  "keys": 23
  },
  {
   "id": "polusi-jakarta-2026",
@@ -1082,10 +1082,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-06-02",
   "added": "2026-12-08T23:37",
-  "summary": "印尼统计局公布，2026 年 4 月全国稻谷收获面积 140 万公顷，同比减少 15.47%，稻谷产量 763 万吨干谷，下降 16.03%；1–4 月累计仍小幅增长，但 1–7 月预计下降，厄尔尼诺是风险之一。",
-  "summaryVi": "Cục Thống kê Indonesia công bố diện tích thu hoạch lúa tháng 4/2026 là 1,40 triệu ha, giảm 15,47% so với cùng kỳ, sản lượng lúa 7,63 triệu tấn thóc khô, giảm 16,03%; lũy kế tháng 1–4 vẫn tăng nhẹ, nhưng tháng 1–7 dự kiến giảm, El Nino là một rủi ro.",
-  "words": 118,
-  "keys": 11
+  "summary": "印尼 2026 年 4 月稻谷产量 763 万吨，同比下降约 16%，主要因为收获面积缩小；1–4 月累计仍增 0.12%。统计局预计 1–7 月产量 3,811 万吨，下降 0.34%，并提醒病虫害、旱涝和厄尔尼诺可能改变结果。",
+  "summaryVi": "Sản lượng lúa tháng 4/2026 của Indonesia đạt 7,63 triệu tấn, giảm khoảng 16% do diện tích thu hoạch thu hẹp; lũy kế tháng 1–4 vẫn tăng 0,12%. BPS dự báo tháng 1–7 đạt 38,11 triệu tấn, giảm 0,34%, và lưu ý sâu bệnh, lũ hạn cùng El Nino có thể làm thay đổi kết quả.",
+  "words": 255,
+  "keys": 23
  },
  {
   "id": "neraca-april-2026",
@@ -1242,10 +1242,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-04-29",
   "added": "2026-12-08T23:56",
-  "summary": "海洋与渔业部称，尽管去年出现铯-137 污染事件，截至 2026 年 4 月 26 日，印尼已出口约 3400 个集装箱的虾，价值逾 11 万亿盾；美国是最大市场，2025 年对美出口占虾出口总额的六成以上。",
-  "summaryVi": "Bộ Biển và Thủy sản cho biết dù năm ngoái xảy ra vụ nhiễm cesium-137, đến 26/4/2026 Indonesia đã xuất khẩu khoảng 3.400 container tôm, trị giá hơn 11.000 tỷ rupiah; Mỹ là thị trường lớn nhất, năm 2025 chiếm hơn 60% kim ngạch xuất khẩu tôm.",
-  "words": 117,
-  "keys": 11
+  "summary": "印尼对美虾出口在铯-137 污染事件后恢复，截至 2026 年 4 月 26 日约 3,400 个集装箱，报告总值约 11 万亿盾。爪哇和楠榜的虾须持“不含铯-137”证书，由海洋与渔业部签发；2025 年虾出口额 18.7 亿美元，一半以上销往美国。",
+  "summaryVi": "Xuất khẩu tôm Indonesia sang Mỹ phục hồi sau vụ nhiễm cesium-137: đến 26/4/2026 khoảng 3.400 container, trị giá khoảng 11 nghìn tỷ rupiah theo báo cáo. Tôm từ Java và Lampung phải có giấy chứng nhận không nhiễm cesium-137 do KKP cấp; năm 2025 xuất khẩu tôm đạt 1,87 tỷ USD, hơn một nửa sang Mỹ.",
+  "words": 256,
+  "keys": 23
  },
  {
   "id": "piala-thomas-2026",
@@ -1306,10 +1306,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-04-20",
   "added": "2026-12-08T23:40",
-  "summary": "印尼咖啡出口商协会（AEKI）把 2026 年出口目标定为 33 万至 36 万吨咖啡豆；2025 年咖啡出口额 18.7 亿美元，增长 81.08%，美国是最大买家。印尼是世界第四大咖啡生产国。",
-  "summaryVi": "Hiệp hội Nhà xuất khẩu Cà phê Indonesia (AEKI) đặt mục tiêu xuất khẩu năm 2026 từ 330.000 đến 360.000 tấn cà phê nhân; năm 2025 kim ngạch xuất khẩu cà phê đạt 1,87 tỷ USD, tăng 81,08%, Mỹ là khách mua lớn nhất. Indonesia là nước sản xuất cà phê lớn thứ tư thế giới.",
-  "words": 107,
-  "keys": 10
+  "summary": "印尼咖啡出口商协会把 2026 年出口目标定为 33 万–36 万吨，比 2025 年的约 50.9 万吨低约三分之一，原因是天气、化肥成本和越南竞争。2025 年出口额约 25 亿美元，增长超过 50%；欧盟的可追溯要求是新的挑战。",
+  "summaryVi": "AEKI đặt mục tiêu xuất khẩu cà phê năm 2026 ở mức 330.000–360.000 tấn, thấp hơn khoảng một phần ba so với khoảng 508.800 tấn năm 2025, do thời tiết, chi phí phân bón và cạnh tranh từ Việt Nam. Kim ngạch 2025 khoảng 2,5 tỷ USD, tăng hơn 50%; yêu cầu truy xuất nguồn gốc của EU là thách thức mới.",
+  "words": 261,
+  "keys": 23
  },
  {
   "id": "mudik-2026",
