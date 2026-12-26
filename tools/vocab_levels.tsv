@@ -1112,7 +1112,7 @@ N	词	bhakti	（名称）Bhakti	1
 N	词	bi	印尼央行（Bank Indonesia 的缩写）	3
 N	词	bi-rate	印尼央行基准利率	1
 N	词	biak	（地名）比亚克	1
-B	词	bias	学龄儿童免疫月（BIAS）	1
+N	词	bias	学龄儿童免疫月（BIAS）	1
 A	词	biasa	普通、平常	1
 A	词	biasanya	通常、往常	4
 A	词	biaya	费用、成本	7
@@ -1247,7 +1247,7 @@ A	词	demam	发烧	2
 B	词	demi	为了（书面语）	2
 B	词	demikian	如此	7
 A	词	dengan	和；用、以	63
-C	词	dengue	登革热	1
+B	词	dengue	登革热	1
 N	词	denmark	丹麦	1
 N	词	denpasar	登巴萨（巴厘省首府）	1
 A	词	depan	前面；下一个	3
@@ -4414,3 +4414,147 @@ B	搭配	keamanan pangan	食品安全	1
 C	词	akreditasi	资质评定、评级	1
 B	词	bayaran	酬劳、报酬	1
 C	词	sertifikasi	认证	1
+B	搭配	provinsi yang terdampak	受影响的省份	1
+B	搭配	mudah menular	容易传染	1
+B	搭配	riwayat imunisasi	疫苗接种史	1
+B	搭配	cakupan imunisasi	疫苗接种率	1
+B	搭配	status imunisasi	接种情况	1
+B	搭配	stok vaksin	疫苗库存	1
+A	搭配	mencuci tangan	洗手	1
+A	搭配	tempat ramai	人多的地方	1
+A	搭配	tempat ibadah	宗教场所	1
+B	搭配	jumlah kasus	病例数	1
+A	搭配	lebih dari	超过	1
+A	搭配	oleh karena itu	因此	2
+A	词	berkumpul	聚集、团聚	1
+A	词	dibawa	被带、被送	2
+B	词	diimunisasi	被接种疫苗	1
+A	词	diingatkan	被提醒	1
+B	词	divaksin	被接种疫苗	1
+B	词	efektif	有效的	1
+B	词	gejala	症状；迹象	3
+A	词	jutaan	数百万	1
+A	词	keadaan	状态、情况	1
+A	词	khawatir	担心	1
+A	词	kulit	皮肤	1
+A	词	melengkapinya	补齐它	1
+B	词	menyebar	扩散、传播	1
+B	词	perlindungan	保护	1
+B	词	posyandu	母婴保健站（pos pelayanan terpadu 缩写）	2
+C	词	ruam	皮疹	1
+A	词	sabun	肥皂	1
+A	词	sakit	生病；疼	2
+N	词	sumatera	苏门答腊（岛）	1
+B	词	virus	病毒	2
+B	搭配	angka stunting	发育迟缓率	1
+B	搭配	kekurangan gizi	营养不良	1
+A	搭配	satu dari lima	五分之一、每五个中有一个	1
+B	搭配	masa-masa krusial	关键时期	1
+B	搭配	sejak dalam kandungan	从娘胎里起	1
+B	搭配	panjang badan	身长	1
+B	搭配	tantangan terbesar	最大的挑战	1
+A	搭配	tiga kali makan	三顿饭	1
+B	搭配	mengalami anemia	患贫血	1
+A	搭配	kurang dari	少于	1
+C	搭配	acuan kebijakan	政策依据	1
+B	搭配	secara rutin	定期地	1
+B	词	asi	母乳（air susu ibu 缩写）	1
+A	词	daerah-daerah	各地区	1
+A	词	ditimbang	被称重	1
+B	词	kelak	将来、日后	1
+A	词	mengalaminya	经历它、患有它	1
+B	词	pendampingan	陪同指导、帮扶	1
+A	词	usianya	其年龄	1
+A	词	vitamin	维生素	1
+B	搭配	tes cepat	快速检测	1
+B	搭配	alat rontgen	X 光机	1
+B	搭配	obat pencegahan	预防性药物	1
+A	搭配	minum obat	吃药	1
+A	搭配	di tengah jalan	中途、半路	1
+C	搭配	kebal terhadap obat	有耐药性	1
+A	搭配	berat badan	体重	1
+A	搭配	kehilangan pekerjaan	失去工作	1
+B	搭配	temuan kasus	发现的病例	1
+B	搭配	kasus global	全球病例	1
+B	搭配	secara teratur	按时、有规律地	1
+A	搭配	masalah besar	大问题	1
+B	搭配	tingkat desa	村一级	1
+C	搭配	eliminasi tbc	消除结核病	1
+A	词	batuk	咳嗽	1
+A	词	bercerita	讲述	1
+A	词	berkeringat	出汗	1
+A	词	dihentikan	被停止	1
+B	词	dilacak	被追踪	1
+B	词	disembuhkan	被治愈	1
+A	词	kira-kira	大约	1
+B	词	kuman	病菌、细菌	1
+A	词	lemas	没力气的、虚弱的	2
+N	词	malang	玛琅（东爪哇城市）	1
+A	词	mau	想要	1
+A	词	mengobati	治疗	1
+A	词	orang-orang	人们	1
+A	词	pengobatannya	其治疗	1
+A	词	penyakitnya	其疾病	1
+C	词	penyintas	康复者、幸存者	1
+A	词	sering	经常	1
+C	词	stigma	污名、偏见歧视	1
+C	词	tracing	（英语）追踪密切接触者	1
+A	搭配	tahap pertama	第一阶段	1
+A	搭配	tanpa biaya	不收费用	1
+B	搭配	cakupan vaksin	疫苗接种率	1
+B	搭配	secara nasional	在全国范围内	1
+C	搭配	komite imunisasi nasional	国家免疫委员会	1
+C	搭配	respons kekebalan	免疫反应	1
+A	搭配	jauh lebih tinggi	高得多	1
+A	搭配	lebih dulu	先	1
+A	搭配	bersamaan dengan	与……同时	1
+A	词	membawa	带、携带	1
+A	词	memberikannya	给予它	1
+A	词	mengapa	为什么	1
+B	词	menularkan	传染（给别人）	1
+A	词	menyusul	随后跟上	1
+A	词	mulut	嘴、口腔	1
+B	词	penyuntikan	注射、打针	1
+A	词	sebuah	一个	1
+B	词	singkatan	缩写	1
+A	词	tenggorokan	喉咙	1
+A	词	tubuh	身体	1
+B	词	virusnya	该病毒	1
+A	搭配	lebih rendah daripada	低于	1
+A	搭配	terbanyak kedua	第二多	1
+B	搭配	ancaman serius	严重威胁	1
+B	搭配	tingkat kematian	死亡率、病死率	1
+B	搭配	berkembang biak	繁殖	1
+B	搭配	genangan air	积水	1
+B	搭配	risiko penularan	传播风险	1
+A	搭配	demam tinggi	高烧	1
+A	搭配	sakit perut	肚子疼	1
+B	搭配	sarang nyamuk	蚊子孳生地	1
+B	搭配	tempat penampungan air	储水容器	1
+B	搭配	mendaur ulang	回收利用	1
+A	搭配	barang bekas	旧物品	1
+B	搭配	gigitan nyamuk	蚊虫叮咬	1
+B	搭配	obat antinyamuk	驱蚊剂	1
+B	搭配	waktu puncak	高峰时间	1
+N	词	aedes	Aedes aegypti，埃及伊蚊	1
+N	词	aegypti	Aedes aegypti，埃及伊蚊	1
+A	词	awalnya	最初的、起初	1
+A	词	berbahaya	危险的	1
+A	词	berbeda-beda	各不相同	1
+A	词	berhati-hati	小心	1
+B	词	ditularkan	被传播	1
+B	词	kelambu	蚊帐	1
+B	词	memberantas	根除、消灭	1
+A	词	mengira	以为	1
+A	词	menutup	盖上、关上	1
+A	词	muntah	呕吐	1
+B	词	pelengkap	补充物	1
+A	词	pengganti	替代物	1
+B	词	perdarahan	出血	1
+A	词	sembuh	痊愈	1
+A	词	tiba-tiba	突然	1
+A	搭配	malam hari	夜间	1
+A	搭配	lebih banyak	更多	1
+A	搭配	sekolah dasar negeri	公立小学	1
+A	搭配	ikut serta	参加	1
+A	搭配	dengan rapat	严严实实地	1

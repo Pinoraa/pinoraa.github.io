@@ -170,10 +170,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-11-19",
   "added": "2026-12-07T16:55",
-  "summary": "卫生部统计，2026 年 1–10 月全国登革出血热病例 98,946 例，265 人死亡；印尼是全球登革热病例第二多的国家，政府目标 2030 年实现零死亡，并呼吁民众清除蚊子孳生地。",
-  "summaryVi": "Bộ Y tế thống kê từ tháng 1 đến tháng 10/2026 có 98.946 ca sốt xuất huyết Dengue, 265 người tử vong; Indonesia có số ca dengue nhiều thứ hai thế giới, chính phủ đặt mục tiêu không còn tử vong vào năm 2030 và kêu gọi người dân diệt nơi sinh sản của muỗi.",
-  "words": 94,
-  "keys": 8
+  "summary": "印尼卫生部统计，2026 年 1–10 月登革出血热 98,946 例、265 人死亡，低于去年同期；印尼病例数居世界第二，2025 年约占全球登革热死亡的 17%。卫生部提醒雨季注意“3M Plus”防蚊，目标 2030 年零死亡。",
+  "summaryVi": "Bộ Y tế Indonesia ghi nhận 98.946 ca sốt xuất huyết, 265 ca tử vong từ tháng 1 đến tháng 10/2026, thấp hơn cùng kỳ; Indonesia có số ca nhiều thứ hai thế giới, chiếm khoảng 17% ca tử vong toàn cầu năm 2025. Bộ nhắc người dân diệt muỗi theo 3M Plus khi mùa mưa đến, mục tiêu không còn tử vong vào năm 2030.",
+  "words": 251,
+  "keys": 23
  },
  {
   "id": "qris-70-juta",
@@ -730,10 +730,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-08-04",
   "added": "2026-12-08T23:50",
-  "summary": "卫生部借 8 月“学龄儿童免疫月”（BIAS），开始在雅加达、日惹和巴厘为五年级男孩免费接种 HPV 疫苗；女孩接种自 2023 年起已在全国推行。卫生部称，越早接种保护效果越好，目标是消除宫颈癌。",
-  "summaryVi": "Bộ Y tế nhân \"Tháng tiêm chủng học đường\" (BIAS) tháng 8 bắt đầu tiêm miễn phí vắc-xin HPV cho bé trai lớp 5 tại Jakarta, Yogyakarta và Bali; việc tiêm cho bé gái đã triển khai toàn quốc từ năm 2023. Bộ Y tế cho biết tiêm càng sớm hiệu quả bảo vệ càng cao, mục tiêu là loại trừ ung thư cổ tử cung.",
-  "words": 123,
-  "keys": 11
+  "summary": "2026 年 8 月起，印尼在雅加达、日惹和巴厘为小学五年级男孩免费接种 HPV 疫苗；女孩接种自 2023 年起已在全国推行。条件是当地女孩接种率达到 90%；2027 年扩大到西爪哇、中爪哇和万丹，目标 2029 年覆盖全国。",
+  "summaryVi": "Từ tháng 8/2026, Indonesia tiêm miễn phí vắc-xin HPV cho bé trai lớp 5 ở Jakarta, Yogyakarta và Bali; bé gái đã được tiêm trên toàn quốc từ năm 2023. Điều kiện là tỷ lệ tiêm ở bé gái trong vùng đạt 90%; năm 2027 mở rộng sang Tây Java, Trung Java và Banten, mục tiêu cả nước vào năm 2029.",
+  "words": 250,
+  "keys": 22
  },
  {
   "id": "wisman-juni-2026",
@@ -906,10 +906,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-07-07",
   "added": "2026-12-08T23:40",
-  "summary": "卫生部调整结核病防控策略，要求对患者家人和密切接触者 100% 追踪检查。副部长称病例发现通报增加 31%，接受治疗人数增加 27%；印尼结核病例数居世界第二，目标 2030 年消除。",
-  "summaryVi": "Bộ Y tế điều chỉnh chiến lược phòng chống lao, yêu cầu truy vết, xét nghiệm 100% người nhà và người tiếp xúc gần với bệnh nhân. Thứ trưởng cho biết số ca được phát hiện tăng 31%, số người được điều trị tăng 27%; Indonesia đứng thứ hai thế giới về số ca lao, mục tiêu loại trừ vào năm 2030.",
-  "words": 110,
-  "keys": 10
+  "summary": "印尼卫生部调整结核病防控策略，要求对患者家人和密切接触者 100% 追踪检查，并为同住者提供预防性治疗。印尼病例数居世界第二，2024 年约 108 万人患病、12.6 万人死亡；近五年发现病例增加 31%，目标 2030 年消除结核病。",
+  "summaryVi": "Bộ Y tế Indonesia thay đổi chiến lược chống lao: truy vết 100% gia đình và người tiếp xúc gần, điều trị dự phòng cho người sống cùng nhà. Indonesia đứng thứ hai thế giới về số ca, năm 2024 khoảng 1,08 triệu người mắc, 126 nghìn người chết; trong năm năm số ca phát hiện tăng 31%; mục tiêu loại trừ bệnh lao năm 2030.",
+  "words": 253,
+  "keys": 23
  },
  {
   "id": "film-jangan-buang-ibu",
@@ -1210,10 +1210,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-05-18",
   "added": "2026-12-08T23:47",
-  "summary": "印尼儿童发育迟缓率为 19.8%，政府定下 2026 年降至 17.5%、2029 年降至 14.2% 的目标。卫生部称 12–24 个月是最关键时期，强调“零新增”，并为孕妇提供多种微量营养素补充剂。",
-  "summaryVi": "Tỷ lệ trẻ suy dinh dưỡng thấp còi ở Indonesia là 19,8%, chính phủ đặt mục tiêu giảm còn 17,5% năm 2026 và 14,2% năm 2029. Bộ Y tế cho biết giai đoạn 12–24 tháng là quan trọng nhất, nhấn mạnh \"không có ca mới\" và cung cấp vi chất dinh dưỡng đa thành phần cho phụ nữ mang thai.",
-  "words": 127,
-  "keys": 11
+  "summary": "印尼儿童发育迟缓率为 19.8%，政府目标是 2026 年降至 17.5%、2029 年降至 14.2%。卫生部称 12–24 个月是最关键时期，主因是动物蛋白摄入不足，并为孕妇提供多种微量营养素补充剂；80% 的病例集中在 16 个省。",
+  "summaryVi": "Tỷ lệ trẻ thấp còi ở Indonesia là 19,8%, mục tiêu giảm còn 17,5% năm 2026 và 14,2% năm 2029. Bộ Y tế cho biết giai đoạn 12–24 tháng là then chốt, nguyên nhân chính là thiếu đạm động vật; phụ nữ mang thai được phát viên đa vi chất; 80% số ca tập trung ở 16 tỉnh.",
+  "words": 257,
+  "keys": 23
  },
  {
   "id": "ekonomi-q1-2026",
@@ -1370,10 +1370,10 @@ window.CATALOG=[
   "level": "中级",
   "date": "2026-03-12",
   "added": "2026-12-08T23:37",
-  "summary": "截至 2026 年第 8 周，印尼记录麻疹疑似病例 10,453 例、确诊 8,372 例、死亡 6 例，45 起暴发分布在 11 个省；卫生部在 102 个县市为 9–59 个月儿童补种麻疹风疹疫苗，目标接种率 95%。",
-  "summaryVi": "Tính đến tuần thứ 8 năm 2026, Indonesia ghi nhận 10.453 ca nghi sởi, 8.372 ca xác nhận và 6 ca tử vong, 45 ổ dịch ở 11 tỉnh; Bộ Y tế tiêm vét vắc-xin sởi – rubella cho trẻ 9–59 tháng tuổi tại 102 huyện/thành phố, mục tiêu tỷ lệ tiêm chủng 95%.",
-  "words": 107,
-  "keys": 10
+  "summary": "截至 2026 年第 8 周，印尼记录麻疹疑似病例 10,453 例、确诊 8,372 例、死亡 6 例，11 个省发生 45 起暴发；卫生部 3 月在 102 个县市为 9–59 个月儿童补种麻疹风疹疫苗，目标接种率 95%，并提醒家长在开斋节返乡前补齐接种。",
+  "summaryVi": "Đến tuần thứ 8 năm 2026, Indonesia ghi nhận 10.453 ca nghi sởi, 8.372 ca xác nhận, 6 ca tử vong, 45 ổ dịch ở 11 tỉnh; trong tháng 3 Bộ Y tế tiêm bù vắc-xin sởi-rubella cho trẻ 9–59 tháng tại 102 huyện, thành phố, mục tiêu bao phủ 95%, và nhắc cha mẹ tiêm đủ cho con trước khi về quê.",
+  "words": 267,
+  "keys": 24
  },
  {
   "id": "thr-2026",
